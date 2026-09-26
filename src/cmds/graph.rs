@@ -66,7 +66,7 @@ fn project(db: std::path::PathBuf, out: std::path::PathBuf) -> anyhow::Result<()
     ttl.push_str(&format!("  dcterms:modified \"{}\"^^<http://www.w3.org/2001/XMLSchema#dateTime> .\n\n", ts));
 
     // Repositories
-    let mut stmt = conn.prepare("SELECT root, name, ecosystem, git_head FROM repositories LIMIT 500")?;
+    let mut stmt = conn.prepare("SELECT root, name, ecosystem, head FROM repositories LIMIT 500")?;
     let repos: Vec<(String, String, String, Option<String>)> = stmt.query_map([], |r| {
         Ok((r.get(0)?, r.get(1)?, r.get(2)?, r.get(3)?))
     })?.filter_map(|r| r.ok()).collect();

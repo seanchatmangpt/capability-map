@@ -67,7 +67,9 @@ fn test_catalog_ttl_validates_with_open_ontologies() {
 
     // Real boundary: open-ontologies must parse our Turtle
     let status = std::process::Command::new("open-ontologies")
+        .arg("ontology")
         .arg("validate")
+        .arg("--input")
         .arg(&ttl_path)
         .status()
         .expect("open-ontologies must be installed");
@@ -97,7 +99,7 @@ fn test_no_deletion_pass_when_no_files_removed() {
         entries.push(cpmp::models::FileEntry {
             path,
             hash,
-            size,
+            size: size as i64,
             language: "".to_string(),
         });
     }
@@ -163,7 +165,7 @@ fn test_symbols_extracted_from_fixture() {
 fn test_capabilities_detected_in_readme() {
     let fixture = fixture_path().join("README.md");
     let content = std::fs::read_to_string(&fixture).unwrap();
-    let caps = capability::detect_capabilities(&fixture, &content, &[]);
+    let caps = capability::detect_capabilities(&fixture, &content, "", &[]);
 
     let cap_names: Vec<_> = caps.iter().map(|c| c.capability.as_str()).collect();
     // README mentions open-ontologies, BLAKE3, Receipt

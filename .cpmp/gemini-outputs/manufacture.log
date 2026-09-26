@@ -18,3 +18,1046 @@
 [2026-05-27 21:58:06] ═══════════════════════════════════════════════════════════
 [2026-05-27 21:58:06] Starting Phase Discovery: Portfolio Capability Inventory
 [2026-05-27 21:58:06] ═══════════════════════════════════════════════════════════
+[2026-05-27 22:09:53] cpmp v30.1.1 Manufacture Starting
+[2026-05-27 22:09:53] Phases to run: phase-0
+[2026-05-27 22:09:53] Plan file: /Users/sac/.claude/plans/cpmp-v30-1-1-sharded-steele.md
+[2026-05-27 22:09:53] ✓ Discovery phase can run first to catalog ~/portfolio
+[2026-05-27 22:09:53]   Set SKIP_DISCOVERY=1 to skip, or run: scripts/cpmp-manufacture.sh --phase phase-discovery-portfolio
+[2026-05-27 22:09:53] ═══════════════════════════════════════════════════════════
+[2026-05-27 22:09:53] Starting Phase 0: Foundation (Compilation)
+[2026-05-27 22:09:53] ═══════════════════════════════════════════════════════════
+[2026-05-27 22:15:43] Completed Phase 0: Foundation (Compilation) → /Users/sac/capability-map/.cpmp/gemini-outputs/phase-0-foundation-output.md
+[2026-05-27 22:15:43] STDERR from phase:
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+MCP issues detected. Run /mcp list for status.
+Attempt 1 failed with status 429. Retrying with backoff... _GaxiosError: [{
+  "error": {
+    "code": 429,
+    "message": "No capacity available for model gemini-3.1-flash-lite on the server",
+    "errors": [
+      {
+        "message": "No capacity available for model gemini-3.1-flash-lite on the server",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "MODEL_CAPACITY_EXHAUSTED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "model": "gemini-3.1-flash-lite"
+        }
+      }
+    ]
+  }
+}
+]
+    at Gaxios._request (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:20961:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async _OAuth2Client.requestAsync (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:22924:17)
+    at async CodeAssistServer.requestStreamingPost (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:307155:17)
+    at async CodeAssistServer.generateContentStream (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:306953:23)
+    at async file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:307830:19
+    at async file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:283579:23
+    at async retryWithBackoff (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:304840:23)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:328251:28)
+    at async GeminiChat.streamWithRetries (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:328068:29) {
+  config: {
+    url: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse',
+    method: 'POST',
+    params: { alt: 'sse' },
+    headers: {
+      'Content-Type': 'application/json',
+      'User-Agent': 'GeminiCLI-tui/0.44.0/gemini-3.1-flash-lite-preview (darwin; arm64; terminal) google-api-nodejs-client/9.15.1',
+      Authorization: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+      'x-goog-api-client': 'gl-node/25.9.0'
+    },
+    responseType: 'stream',
+    body: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+    signal: AbortSignal { aborted: false },
+    retry: false,
+    paramsSerializer: [Function: paramsSerializer],
+    validateStatus: [Function: validateStatus],
+    errorRedactor: [Function: defaultErrorRedactor]
+  },
+  response: {
+    config: {
+      url: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse',
+      method: 'POST',
+      params: [Object],
+      headers: [Object],
+      responseType: 'stream',
+      body: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+      signal: [AbortSignal],
+      retry: false,
+      paramsSerializer: [Function: paramsSerializer],
+      validateStatus: [Function: validateStatus],
+      errorRedactor: [Function: defaultErrorRedactor]
+    },
+    data: '[{\n' +
+      '  "error": {\n' +
+      '    "code": 429,\n' +
+      '    "message": "No capacity available for model gemini-3.1-flash-lite on the server",\n' +
+      '    "errors": [\n' +
+      '      {\n' +
+      '        "message": "No capacity available for model gemini-3.1-flash-lite on the server",\n' +
+      '        "domain": "global",\n' +
+      '        "reason": "rateLimitExceeded"\n' +
+      '      }\n' +
+      '    ],\n' +
+      '    "status": "RESOURCE_EXHAUSTED",\n' +
+      '    "details": [\n' +
+      '      {\n' +
+      '        "@type": "type.googleapis.com/google.rpc.ErrorInfo",\n' +
+      '        "reason": "MODEL_CAPACITY_EXHAUSTED",\n' +
+      '        "domain": "cloudcode-pa.googleapis.com",\n' +
+      '        "metadata": {\n' +
+      '          "model": "gemini-3.1-flash-lite"\n' +
+      '        }\n' +
+      '      }\n' +
+      '    ]\n' +
+      '  }\n' +
+      '}\n' +
+      ']',
+    headers: {
+      'alt-svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000',
+      'content-length': '627',
+      'content-type': 'application/json; charset=UTF-8',
+      date: 'Thu, 28 May 2026 05:10:23 GMT',
+      server: 'ESF',
+      'server-timing': 'gfet4t7; dur=7934',
+      vary: 'Origin, X-Origin, Referer',
+      'x-cloudaicompanion-trace-id': 'f4d6690dff47f6ba',
+      'x-content-type-options': 'nosniff',
+      'x-frame-options': 'SAMEORIGIN',
+      'x-xss-protection': '0'
+    },
+    status: 429,
+    statusText: 'Too Many Requests',
+    request: {
+      responseURL: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse'
+    }
+  },
+  error: undefined,
+  status: 429,
+  Symbol(gaxios-gaxios-error): '6.7.1'
+}
+Attempt 1 failed with status 429. Retrying with backoff... _GaxiosError: [{
+  "error": {
+    "code": 429,
+    "message": "No capacity available for model gemini-3.1-flash-lite on the server",
+    "errors": [
+      {
+        "message": "No capacity available for model gemini-3.1-flash-lite on the server",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "MODEL_CAPACITY_EXHAUSTED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "model": "gemini-3.1-flash-lite"
+        }
+      }
+    ]
+  }
+}
+]
+    at Gaxios._request (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:20961:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async _OAuth2Client.requestAsync (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:22924:17)
+    at async CodeAssistServer.requestStreamingPost (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:307155:17)
+    at async CodeAssistServer.generateContentStream (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:306953:23)
+    at async file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:307830:19
+    at async file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:283579:23
+    at async retryWithBackoff (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:304840:23)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:328251:28)
+    at async GeminiChat.streamWithRetries (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:328068:29) {
+  config: {
+    url: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse',
+    method: 'POST',
+    params: { alt: 'sse' },
+    headers: {
+      'Content-Type': 'application/json',
+      'User-Agent': 'GeminiCLI-tui/0.44.0/gemini-3.1-flash-lite-preview (darwin; arm64; terminal) google-api-nodejs-client/9.15.1',
+      Authorization: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+      'x-goog-api-client': 'gl-node/25.9.0'
+    },
+    responseType: 'stream',
+    body: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+    signal: AbortSignal { aborted: false },
+    retry: false,
+    paramsSerializer: [Function: paramsSerializer],
+    validateStatus: [Function: validateStatus],
+    errorRedactor: [Function: defaultErrorRedactor]
+  },
+  response: {
+    config: {
+      url: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse',
+      method: 'POST',
+      params: [Object],
+      headers: [Object],
+      responseType: 'stream',
+      body: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+      signal: [AbortSignal],
+      retry: false,
+      paramsSerializer: [Function: paramsSerializer],
+      validateStatus: [Function: validateStatus],
+      errorRedactor: [Function: defaultErrorRedactor]
+    },
+    data: '[{\n' +
+      '  "error": {\n' +
+      '    "code": 429,\n' +
+      '    "message": "No capacity available for model gemini-3.1-flash-lite on the server",\n' +
+      '    "errors": [\n' +
+      '      {\n' +
+      '        "message": "No capacity available for model gemini-3.1-flash-lite on the server",\n' +
+      '        "domain": "global",\n' +
+      '        "reason": "rateLimitExceeded"\n' +
+      '      }\n' +
+      '    ],\n' +
+      '    "status": "RESOURCE_EXHAUSTED",\n' +
+      '    "details": [\n' +
+      '      {\n' +
+      '        "@type": "type.googleapis.com/google.rpc.ErrorInfo",\n' +
+      '        "reason": "MODEL_CAPACITY_EXHAUSTED",\n' +
+      '        "domain": "cloudcode-pa.googleapis.com",\n' +
+      '        "metadata": {\n' +
+      '          "model": "gemini-3.1-flash-lite"\n' +
+      '        }\n' +
+      '      }\n' +
+      '    ]\n' +
+      '  }\n' +
+      '}\n' +
+      ']',
+    headers: {
+      'alt-svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000',
+      'content-length': '627',
+      'content-type': 'application/json; charset=UTF-8',
+      date: 'Thu, 28 May 2026 05:11:11 GMT',
+      server: 'ESF',
+      'server-timing': 'gfet4t7; dur=6811',
+      vary: 'Origin, X-Origin, Referer',
+      'x-cloudaicompanion-trace-id': 'c026f04d8d35066f',
+      'x-content-type-options': 'nosniff',
+      'x-frame-options': 'SAMEORIGIN',
+      'x-xss-protection': '0'
+    },
+    status: 429,
+    statusText: 'Too Many Requests',
+    request: {
+      responseURL: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse'
+    }
+  },
+  error: undefined,
+  status: 429,
+  Symbol(gaxios-gaxios-error): '6.7.1'
+}
+Attempt 2 failed with status 429. Retrying with backoff... _GaxiosError: [{
+  "error": {
+    "code": 429,
+    "message": "No capacity available for model gemini-3.1-flash-lite on the server",
+    "errors": [
+      {
+        "message": "No capacity available for model gemini-3.1-flash-lite on the server",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "MODEL_CAPACITY_EXHAUSTED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "model": "gemini-3.1-flash-lite"
+        }
+      }
+    ]
+  }
+}
+]
+    at Gaxios._request (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:20961:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async _OAuth2Client.requestAsync (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:22924:17)
+    at async CodeAssistServer.requestStreamingPost (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:307155:17)
+    at async CodeAssistServer.generateContentStream (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:306953:23)
+    at async file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:307830:19
+    at async file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:283579:23
+    at async retryWithBackoff (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:304840:23)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:328251:28)
+    at async GeminiChat.streamWithRetries (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:328068:29) {
+  config: {
+    url: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse',
+    method: 'POST',
+    params: { alt: 'sse' },
+    headers: {
+      'Content-Type': 'application/json',
+      'User-Agent': 'GeminiCLI-tui/0.44.0/gemini-3.1-flash-lite-preview (darwin; arm64; terminal) google-api-nodejs-client/9.15.1',
+      Authorization: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+      'x-goog-api-client': 'gl-node/25.9.0'
+    },
+    responseType: 'stream',
+    body: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+    signal: AbortSignal { aborted: false },
+    retry: false,
+    paramsSerializer: [Function: paramsSerializer],
+    validateStatus: [Function: validateStatus],
+    errorRedactor: [Function: defaultErrorRedactor]
+  },
+  response: {
+    config: {
+      url: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse',
+      method: 'POST',
+      params: [Object],
+      headers: [Object],
+      responseType: 'stream',
+      body: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+      signal: [AbortSignal],
+      retry: false,
+      paramsSerializer: [Function: paramsSerializer],
+      validateStatus: [Function: validateStatus],
+      errorRedactor: [Function: defaultErrorRedactor]
+    },
+    data: '[{\n' +
+      '  "error": {\n' +
+      '    "code": 429,\n' +
+      '    "message": "No capacity available for model gemini-3.1-flash-lite on the server",\n' +
+      '    "errors": [\n' +
+      '      {\n' +
+      '        "message": "No capacity available for model gemini-3.1-flash-lite on the server",\n' +
+      '        "domain": "global",\n' +
+      '        "reason": "rateLimitExceeded"\n' +
+      '      }\n' +
+      '    ],\n' +
+      '    "status": "RESOURCE_EXHAUSTED",\n' +
+      '    "details": [\n' +
+      '      {\n' +
+      '        "@type": "type.googleapis.com/google.rpc.ErrorInfo",\n' +
+      '        "reason": "MODEL_CAPACITY_EXHAUSTED",\n' +
+      '        "domain": "cloudcode-pa.googleapis.com",\n' +
+      '        "metadata": {\n' +
+      '          "model": "gemini-3.1-flash-lite"\n' +
+      '        }\n' +
+      '      }\n' +
+      '    ]\n' +
+      '  }\n' +
+      '}\n' +
+      ']',
+    headers: {
+      'alt-svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000',
+      'content-length': '627',
+      'content-type': 'application/json; charset=UTF-8',
+      date: 'Thu, 28 May 2026 05:11:22 GMT',
+      server: 'ESF',
+      'server-timing': 'gfet4t7; dur=5656',
+      vary: 'Origin, X-Origin, Referer',
+      'x-cloudaicompanion-trace-id': '446a2c3c64320550',
+      'x-content-type-options': 'nosniff',
+      'x-frame-options': 'SAMEORIGIN',
+      'x-xss-protection': '0'
+    },
+    status: 429,
+    statusText: 'Too Many Requests',
+    request: {
+      responseURL: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse'
+    }
+  },
+  error: undefined,
+  status: 429,
+  Symbol(gaxios-gaxios-error): '6.7.1'
+}
+Attempt 1 failed with status 429. Retrying with backoff... _GaxiosError: [{
+  "error": {
+    "code": 429,
+    "message": "No capacity available for model gemini-3.1-flash-lite on the server",
+    "errors": [
+      {
+        "message": "No capacity available for model gemini-3.1-flash-lite on the server",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "MODEL_CAPACITY_EXHAUSTED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "model": "gemini-3.1-flash-lite"
+        }
+      }
+    ]
+  }
+}
+]
+    at Gaxios._request (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:20961:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async _OAuth2Client.requestAsync (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:22924:17)
+    at async CodeAssistServer.requestStreamingPost (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:307155:17)
+    at async CodeAssistServer.generateContentStream (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:306953:23)
+    at async file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:307830:19
+    at async file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:283579:23
+    at async retryWithBackoff (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:304840:23)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:328251:28)
+    at async GeminiChat.streamWithRetries (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:328068:29) {
+  config: {
+    url: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse',
+    method: 'POST',
+    params: { alt: 'sse' },
+    headers: {
+      'Content-Type': 'application/json',
+      'User-Agent': 'GeminiCLI-tui/0.44.0/gemini-3.1-flash-lite-preview (darwin; arm64; terminal) google-api-nodejs-client/9.15.1',
+      Authorization: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+      'x-goog-api-client': 'gl-node/25.9.0'
+    },
+    responseType: 'stream',
+    body: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+    signal: AbortSignal { aborted: false },
+    retry: false,
+    paramsSerializer: [Function: paramsSerializer],
+    validateStatus: [Function: validateStatus],
+    errorRedactor: [Function: defaultErrorRedactor]
+  },
+  response: {
+    config: {
+      url: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse',
+      method: 'POST',
+      params: [Object],
+      headers: [Object],
+      responseType: 'stream',
+      body: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+      signal: [AbortSignal],
+      retry: false,
+      paramsSerializer: [Function: paramsSerializer],
+      validateStatus: [Function: validateStatus],
+      errorRedactor: [Function: defaultErrorRedactor]
+    },
+    data: '[{\n' +
+      '  "error": {\n' +
+      '    "code": 429,\n' +
+      '    "message": "No capacity available for model gemini-3.1-flash-lite on the server",\n' +
+      '    "errors": [\n' +
+      '      {\n' +
+      '        "message": "No capacity available for model gemini-3.1-flash-lite on the server",\n' +
+      '        "domain": "global",\n' +
+      '        "reason": "rateLimitExceeded"\n' +
+      '      }\n' +
+      '    ],\n' +
+      '    "status": "RESOURCE_EXHAUSTED",\n' +
+      '    "details": [\n' +
+      '      {\n' +
+      '        "@type": "type.googleapis.com/google.rpc.ErrorInfo",\n' +
+      '        "reason": "MODEL_CAPACITY_EXHAUSTED",\n' +
+      '        "domain": "cloudcode-pa.googleapis.com",\n' +
+      '        "metadata": {\n' +
+      '          "model": "gemini-3.1-flash-lite"\n' +
+      '        }\n' +
+      '      }\n' +
+      '    ]\n' +
+      '  }\n' +
+      '}\n' +
+      ']',
+    headers: {
+      'alt-svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000',
+      'content-length': '627',
+      'content-type': 'application/json; charset=UTF-8',
+      date: 'Thu, 28 May 2026 05:12:19 GMT',
+      server: 'ESF',
+      'server-timing': 'gfet4t7; dur=6458',
+      vary: 'Origin, X-Origin, Referer',
+      'x-cloudaicompanion-trace-id': 'd300a3ae90977e64',
+      'x-content-type-options': 'nosniff',
+      'x-frame-options': 'SAMEORIGIN',
+      'x-xss-protection': '0'
+    },
+    status: 429,
+    statusText: 'Too Many Requests',
+    request: {
+      responseURL: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse'
+    }
+  },
+  error: undefined,
+  status: 429,
+  Symbol(gaxios-gaxios-error): '6.7.1'
+}
+Attempt 1 failed: You have exhausted your capacity on this model. Your quota will reset after 0s.. Retrying after 5013ms...
+Error executing tool replace: Error: Failed to edit, could not find the string to replace.
+Attempt 1 failed with status 429. Retrying with backoff... _GaxiosError: [{
+  "error": {
+    "code": 429,
+    "message": "No capacity available for model gemini-3.1-flash-lite on the server",
+    "errors": [
+      {
+        "message": "No capacity available for model gemini-3.1-flash-lite on the server",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "MODEL_CAPACITY_EXHAUSTED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "model": "gemini-3.1-flash-lite"
+        }
+      }
+    ]
+  }
+}
+]
+    at Gaxios._request (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:20961:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async _OAuth2Client.requestAsync (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:22924:17)
+    at async CodeAssistServer.requestStreamingPost (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:307155:17)
+    at async CodeAssistServer.generateContentStream (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:306953:23)
+    at async file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:307830:19
+    at async file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:283579:23
+    at async retryWithBackoff (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:304840:23)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:328251:28)
+    at async GeminiChat.streamWithRetries (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:328068:29) {
+  config: {
+    url: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse',
+    method: 'POST',
+    params: { alt: 'sse' },
+    headers: {
+      'Content-Type': 'application/json',
+      'User-Agent': 'GeminiCLI-tui/0.44.0/gemini-3.1-flash-lite-preview (darwin; arm64; terminal) google-api-nodejs-client/9.15.1',
+      Authorization: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+      'x-goog-api-client': 'gl-node/25.9.0'
+    },
+    responseType: 'stream',
+    body: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+    signal: AbortSignal { aborted: false },
+    retry: false,
+    paramsSerializer: [Function: paramsSerializer],
+    validateStatus: [Function: validateStatus],
+    errorRedactor: [Function: defaultErrorRedactor]
+  },
+  response: {
+    config: {
+      url: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse',
+      method: 'POST',
+      params: [Object],
+      headers: [Object],
+      responseType: 'stream',
+      body: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+      signal: [AbortSignal],
+      retry: false,
+      paramsSerializer: [Function: paramsSerializer],
+      validateStatus: [Function: validateStatus],
+      errorRedactor: [Function: defaultErrorRedactor]
+    },
+    data: '[{\n' +
+      '  "error": {\n' +
+      '    "code": 429,\n' +
+      '    "message": "No capacity available for model gemini-3.1-flash-lite on the server",\n' +
+      '    "errors": [\n' +
+      '      {\n' +
+      '        "message": "No capacity available for model gemini-3.1-flash-lite on the server",\n' +
+      '        "domain": "global",\n' +
+      '        "reason": "rateLimitExceeded"\n' +
+      '      }\n' +
+      '    ],\n' +
+      '    "status": "RESOURCE_EXHAUSTED",\n' +
+      '    "details": [\n' +
+      '      {\n' +
+      '        "@type": "type.googleapis.com/google.rpc.ErrorInfo",\n' +
+      '        "reason": "MODEL_CAPACITY_EXHAUSTED",\n' +
+      '        "domain": "cloudcode-pa.googleapis.com",\n' +
+      '        "metadata": {\n' +
+      '          "model": "gemini-3.1-flash-lite"\n' +
+      '        }\n' +
+      '      }\n' +
+      '    ]\n' +
+      '  }\n' +
+      '}\n' +
+      ']',
+    headers: {
+      'alt-svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000',
+      'content-length': '627',
+      'content-type': 'application/json; charset=UTF-8',
+      date: 'Thu, 28 May 2026 05:13:12 GMT',
+      server: 'ESF',
+      'server-timing': 'gfet4t7; dur=5909',
+      vary: 'Origin, X-Origin, Referer',
+      'x-cloudaicompanion-trace-id': 'd95c011ef7aa6831',
+      'x-content-type-options': 'nosniff',
+      'x-frame-options': 'SAMEORIGIN',
+      'x-xss-protection': '0'
+    },
+    status: 429,
+    statusText: 'Too Many Requests',
+    request: {
+      responseURL: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse'
+    }
+  },
+  error: undefined,
+  status: 429,
+  Symbol(gaxios-gaxios-error): '6.7.1'
+}
+Attempt 2 failed with status 429. Retrying with backoff... _GaxiosError: [{
+  "error": {
+    "code": 429,
+    "message": "No capacity available for model gemini-3.1-flash-lite on the server",
+    "errors": [
+      {
+        "message": "No capacity available for model gemini-3.1-flash-lite on the server",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "MODEL_CAPACITY_EXHAUSTED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "model": "gemini-3.1-flash-lite"
+        }
+      }
+    ]
+  }
+}
+]
+    at Gaxios._request (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:20961:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async _OAuth2Client.requestAsync (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:22924:17)
+    at async CodeAssistServer.requestStreamingPost (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:307155:17)
+    at async CodeAssistServer.generateContentStream (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:306953:23)
+    at async file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:307830:19
+    at async file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:283579:23
+    at async retryWithBackoff (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:304840:23)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:328251:28)
+    at async GeminiChat.streamWithRetries (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:328068:29) {
+  config: {
+    url: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse',
+    method: 'POST',
+    params: { alt: 'sse' },
+    headers: {
+      'Content-Type': 'application/json',
+      'User-Agent': 'GeminiCLI-tui/0.44.0/gemini-3.1-flash-lite-preview (darwin; arm64; terminal) google-api-nodejs-client/9.15.1',
+      Authorization: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+      'x-goog-api-client': 'gl-node/25.9.0'
+    },
+    responseType: 'stream',
+    body: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+    signal: AbortSignal { aborted: false },
+    retry: false,
+    paramsSerializer: [Function: paramsSerializer],
+    validateStatus: [Function: validateStatus],
+    errorRedactor: [Function: defaultErrorRedactor]
+  },
+  response: {
+    config: {
+      url: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse',
+      method: 'POST',
+      params: [Object],
+      headers: [Object],
+      responseType: 'stream',
+      body: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+      signal: [AbortSignal],
+      retry: false,
+      paramsSerializer: [Function: paramsSerializer],
+      validateStatus: [Function: validateStatus],
+      errorRedactor: [Function: defaultErrorRedactor]
+    },
+    data: '[{\n' +
+      '  "error": {\n' +
+      '    "code": 429,\n' +
+      '    "message": "No capacity available for model gemini-3.1-flash-lite on the server",\n' +
+      '    "errors": [\n' +
+      '      {\n' +
+      '        "message": "No capacity available for model gemini-3.1-flash-lite on the server",\n' +
+      '        "domain": "global",\n' +
+      '        "reason": "rateLimitExceeded"\n' +
+      '      }\n' +
+      '    ],\n' +
+      '    "status": "RESOURCE_EXHAUSTED",\n' +
+      '    "details": [\n' +
+      '      {\n' +
+      '        "@type": "type.googleapis.com/google.rpc.ErrorInfo",\n' +
+      '        "reason": "MODEL_CAPACITY_EXHAUSTED",\n' +
+      '        "domain": "cloudcode-pa.googleapis.com",\n' +
+      '        "metadata": {\n' +
+      '          "model": "gemini-3.1-flash-lite"\n' +
+      '        }\n' +
+      '      }\n' +
+      '    ]\n' +
+      '  }\n' +
+      '}\n' +
+      ']',
+    headers: {
+      'alt-svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000',
+      'content-length': '627',
+      'content-type': 'application/json; charset=UTF-8',
+      date: 'Thu, 28 May 2026 05:13:24 GMT',
+      server: 'ESF',
+      'server-timing': 'gfet4t7; dur=5694',
+      vary: 'Origin, X-Origin, Referer',
+      'x-cloudaicompanion-trace-id': '59b78efe686af3',
+      'x-content-type-options': 'nosniff',
+      'x-frame-options': 'SAMEORIGIN',
+      'x-xss-protection': '0'
+    },
+    status: 429,
+    statusText: 'Too Many Requests',
+    request: {
+      responseURL: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse'
+    }
+  },
+  error: undefined,
+  status: 429,
+  Symbol(gaxios-gaxios-error): '6.7.1'
+}
+Error executing tool replace: Error: Failed to edit, could not find the string to replace.
+Error executing tool replace: Error: Failed to edit, could not find the string to replace.
+Error executing tool replace: Error: Failed to edit, could not find the string to replace.
+Attempt 1 failed with status 429. Retrying with backoff... _GaxiosError: [{
+  "error": {
+    "code": 429,
+    "message": "No capacity available for model gemini-3.1-flash-lite on the server",
+    "errors": [
+      {
+        "message": "No capacity available for model gemini-3.1-flash-lite on the server",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "MODEL_CAPACITY_EXHAUSTED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "model": "gemini-3.1-flash-lite"
+        }
+      }
+    ]
+  }
+}
+]
+    at Gaxios._request (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:20961:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async _OAuth2Client.requestAsync (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:22924:17)
+    at async CodeAssistServer.requestStreamingPost (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:307155:17)
+    at async CodeAssistServer.generateContentStream (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:306953:23)
+    at async file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:307830:19
+    at async file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:283579:23
+    at async retryWithBackoff (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:304840:23)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:328251:28)
+    at async GeminiChat.streamWithRetries (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:328068:29) {
+  config: {
+    url: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse',
+    method: 'POST',
+    params: { alt: 'sse' },
+    headers: {
+      'Content-Type': 'application/json',
+      'User-Agent': 'GeminiCLI-tui/0.44.0/gemini-3.1-flash-lite-preview (darwin; arm64; terminal) google-api-nodejs-client/9.15.1',
+      Authorization: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+      'x-goog-api-client': 'gl-node/25.9.0'
+    },
+    responseType: 'stream',
+    body: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+    signal: AbortSignal { aborted: false },
+    retry: false,
+    paramsSerializer: [Function: paramsSerializer],
+    validateStatus: [Function: validateStatus],
+    errorRedactor: [Function: defaultErrorRedactor]
+  },
+  response: {
+    config: {
+      url: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse',
+      method: 'POST',
+      params: [Object],
+      headers: [Object],
+      responseType: 'stream',
+      body: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+      signal: [AbortSignal],
+      retry: false,
+      paramsSerializer: [Function: paramsSerializer],
+      validateStatus: [Function: validateStatus],
+      errorRedactor: [Function: defaultErrorRedactor]
+    },
+    data: '[{\n' +
+      '  "error": {\n' +
+      '    "code": 429,\n' +
+      '    "message": "No capacity available for model gemini-3.1-flash-lite on the server",\n' +
+      '    "errors": [\n' +
+      '      {\n' +
+      '        "message": "No capacity available for model gemini-3.1-flash-lite on the server",\n' +
+      '        "domain": "global",\n' +
+      '        "reason": "rateLimitExceeded"\n' +
+      '      }\n' +
+      '    ],\n' +
+      '    "status": "RESOURCE_EXHAUSTED",\n' +
+      '    "details": [\n' +
+      '      {\n' +
+      '        "@type": "type.googleapis.com/google.rpc.ErrorInfo",\n' +
+      '        "reason": "MODEL_CAPACITY_EXHAUSTED",\n' +
+      '        "domain": "cloudcode-pa.googleapis.com",\n' +
+      '        "metadata": {\n' +
+      '          "model": "gemini-3.1-flash-lite"\n' +
+      '        }\n' +
+      '      }\n' +
+      '    ]\n' +
+      '  }\n' +
+      '}\n' +
+      ']',
+    headers: {
+      'alt-svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000',
+      'content-length': '627',
+      'content-type': 'application/json; charset=UTF-8',
+      date: 'Thu, 28 May 2026 05:15:10 GMT',
+      server: 'ESF',
+      'server-timing': 'gfet4t7; dur=6213',
+      vary: 'Origin, X-Origin, Referer',
+      'x-cloudaicompanion-trace-id': '1e6a20dc54677c4d',
+      'x-content-type-options': 'nosniff',
+      'x-frame-options': 'SAMEORIGIN',
+      'x-xss-protection': '0'
+    },
+    status: 429,
+    statusText: 'Too Many Requests',
+    request: {
+      responseURL: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse'
+    }
+  },
+  error: undefined,
+  status: 429,
+  Symbol(gaxios-gaxios-error): '6.7.1'
+}
+Attempt 2 failed with status 429. Retrying with backoff... _GaxiosError: [{
+  "error": {
+    "code": 429,
+    "message": "No capacity available for model gemini-3.1-flash-lite on the server",
+    "errors": [
+      {
+        "message": "No capacity available for model gemini-3.1-flash-lite on the server",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "MODEL_CAPACITY_EXHAUSTED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "model": "gemini-3.1-flash-lite"
+        }
+      }
+    ]
+  }
+}
+]
+    at Gaxios._request (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:20961:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async _OAuth2Client.requestAsync (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:22924:17)
+    at async CodeAssistServer.requestStreamingPost (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:307155:17)
+    at async CodeAssistServer.generateContentStream (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:306953:23)
+    at async file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:307830:19
+    at async file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:283579:23
+    at async retryWithBackoff (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:304840:23)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:328251:28)
+    at async GeminiChat.streamWithRetries (file:///Users/sac/.npm/_npx/d07ada7b4a99c96e/node_modules/@google/gemini-cli/bundle/chunk-BE42OOYM.js:328068:29) {
+  config: {
+    url: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse',
+    method: 'POST',
+    params: { alt: 'sse' },
+    headers: {
+      'Content-Type': 'application/json',
+      'User-Agent': 'GeminiCLI-tui/0.44.0/gemini-3.1-flash-lite-preview (darwin; arm64; terminal) google-api-nodejs-client/9.15.1',
+      Authorization: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+      'x-goog-api-client': 'gl-node/25.9.0'
+    },
+    responseType: 'stream',
+    body: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+    signal: AbortSignal { aborted: false },
+    retry: false,
+    paramsSerializer: [Function: paramsSerializer],
+    validateStatus: [Function: validateStatus],
+    errorRedactor: [Function: defaultErrorRedactor]
+  },
+  response: {
+    config: {
+      url: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse',
+      method: 'POST',
+      params: [Object],
+      headers: [Object],
+      responseType: 'stream',
+      body: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+      signal: [AbortSignal],
+      retry: false,
+      paramsSerializer: [Function: paramsSerializer],
+      validateStatus: [Function: validateStatus],
+      errorRedactor: [Function: defaultErrorRedactor]
+    },
+    data: '[{\n' +
+      '  "error": {\n' +
+      '    "code": 429,\n' +
+      '    "message": "No capacity available for model gemini-3.1-flash-lite on the server",\n' +
+      '    "errors": [\n' +
+      '      {\n' +
+      '        "message": "No capacity available for model gemini-3.1-flash-lite on the server",\n' +
+      '        "domain": "global",\n' +
+      '        "reason": "rateLimitExceeded"\n' +
+      '      }\n' +
+      '    ],\n' +
+      '    "status": "RESOURCE_EXHAUSTED",\n' +
+      '    "details": [\n' +
+      '      {\n' +
+      '        "@type": "type.googleapis.com/google.rpc.ErrorInfo",\n' +
+      '        "reason": "MODEL_CAPACITY_EXHAUSTED",\n' +
+      '        "domain": "cloudcode-pa.googleapis.com",\n' +
+      '        "metadata": {\n' +
+      '          "model": "gemini-3.1-flash-lite"\n' +
+      '        }\n' +
+      '      }\n' +
+      '    ]\n' +
+      '  }\n' +
+      '}\n' +
+      ']',
+    headers: {
+      'alt-svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000',
+      'content-length': '627',
+      'content-type': 'application/json; charset=UTF-8',
+      date: 'Thu, 28 May 2026 05:15:20 GMT',
+      server: 'ESF',
+      'server-timing': 'gfet4t7; dur=5892',
+      vary: 'Origin, X-Origin, Referer',
+      'x-cloudaicompanion-trace-id': '5c78d2217ef6cc7a',
+      'x-content-type-options': 'nosniff',
+      'x-frame-options': 'SAMEORIGIN',
+      'x-xss-protection': '0'
+    },
+    status: 429,
+    statusText: 'Too Many Requests',
+    request: {
+      responseURL: 'https://cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse'
+    }
+  },
+  error: undefined,
+  status: 429,
+  Symbol(gaxios-gaxios-error): '6.7.1'
+}
+[2026-05-27 22:15:43] ═══════════════════════════════════════════════════════════
+[2026-05-27 22:15:43] Manufacture Complete
+[2026-05-27 22:15:43] All outputs: /Users/sac/capability-map/.cpmp/gemini-outputs
+[2026-05-27 22:15:43] Verify with: cargo check && cargo test
+[2026-05-27 22:15:43] ═══════════════════════════════════════════════════════════
+[2026-05-28 08:38:08] cpmp v30.1.1 Manufacture Starting
+[2026-05-28 08:38:08] Phases to run: phase-1
+[2026-05-28 08:38:08] Plan file: /Users/sac/.claude/plans/cpmp-v30-1-1-sharded-steele.md
+[2026-05-28 08:38:08] ✓ Discovery phase can run first to catalog ~/portfolio
+[2026-05-28 08:38:08]   Set SKIP_DISCOVERY=1 to skip, or run: scripts/cpmp-manufacture.sh --phase phase-discovery-portfolio
+[2026-05-28 08:38:08] ═══════════════════════════════════════════════════════════
+[2026-05-28 08:38:08] Starting Phase 1: Frozen Canon Registry
+[2026-05-28 08:38:08] ═══════════════════════════════════════════════════════════
+[2026-05-28 08:38:08] Completed Phase 1: Frozen Canon Registry → /Users/sac/capability-map/.cpmp/gemini-outputs/phase-1-canon-output.md
+[2026-05-28 08:38:08] ═══════════════════════════════════════════════════════════
+[2026-05-28 08:38:08] Manufacture Complete
+[2026-05-28 08:38:08] All outputs: /Users/sac/capability-map/.cpmp/gemini-outputs
+[2026-05-28 08:38:08] Verify with: cargo check && cargo test
+[2026-05-28 08:38:08] ═══════════════════════════════════════════════════════════
+[2026-05-28 08:38:11] cpmp v30.1.1 Manufacture Starting
+[2026-05-28 08:38:11] Phases to run: phase-1
+[2026-05-28 08:38:11] Plan file: /Users/sac/.claude/plans/cpmp-v30-1-1-sharded-steele.md
+[2026-05-28 08:38:11] ✓ Discovery phase can run first to catalog ~/portfolio
+[2026-05-28 08:38:11]   Set SKIP_DISCOVERY=1 to skip, or run: scripts/cpmp-manufacture.sh --phase phase-discovery-portfolio
+[2026-05-28 08:38:11] ═══════════════════════════════════════════════════════════
+[2026-05-28 08:38:11] Starting Phase 1: Frozen Canon Registry
+[2026-05-28 08:38:11] ═══════════════════════════════════════════════════════════
+[2026-05-28 08:44:13] cpmp v30.1.1 Manufacture Starting
+[2026-05-28 08:44:13] Phases to run: phase-1
+[2026-05-28 08:44:13] Plan file: /Users/sac/.claude/plans/cpmp-v30-1-1-sharded-steele.md
+[2026-05-28 08:44:13] ✓ Discovery phase can run first to catalog ~/portfolio
+[2026-05-28 08:44:13]   Set SKIP_DISCOVERY=1 to skip, or run: scripts/cpmp-manufacture.sh --phase phase-discovery-portfolio
+[2026-05-28 08:44:13] ═══════════════════════════════════════════════════════════
+[2026-05-28 08:44:13] Starting Phase 1: Frozen Canon Registry
+[2026-05-28 08:44:13] ═══════════════════════════════════════════════════════════
+[2026-05-28 08:59:03] cpmp v30.1.1 Manufacture Starting
+[2026-05-28 08:59:03] Phases to run: phase-1
+[2026-05-28 08:59:03] Plan file: /Users/sac/.claude/plans/cpmp-v30-1-1-sharded-steele.md
+[2026-05-28 08:59:03] ✓ Discovery phase can run first to catalog ~/portfolio
+[2026-05-28 08:59:03]   Set SKIP_DISCOVERY=1 to skip, or run: scripts/cpmp-manufacture.sh --phase phase-discovery-portfolio
+[2026-05-28 08:59:03] ═══════════════════════════════════════════════════════════
+[2026-05-28 08:59:03] Starting Phase 1: Frozen Canon Registry
+[2026-05-28 08:59:03] ═══════════════════════════════════════════════════════════
+[2026-05-28 08:59:12] Completed Phase 1: Frozen Canon Registry → /Users/sac/capability-map/.cpmp/gemini-outputs/phase-1-canon-output.md
+[2026-05-28 08:59:12] ═══════════════════════════════════════════════════════════
+[2026-05-28 08:59:12] Manufacture Complete
+[2026-05-28 08:59:12] All outputs: /Users/sac/capability-map/.cpmp/gemini-outputs
+[2026-05-28 08:59:12] Verify with: cargo check && cargo test
+[2026-05-28 08:59:12] ═══════════════════════════════════════════════════════════
+[2026-05-28 09:15:01] cpmp v30.1.1 Manufacture Starting
+[2026-05-28 09:15:01] Phases to run: phase-1
+[2026-05-28 09:15:01] Plan file: /Users/sac/.claude/plans/cpmp-v30-1-1-sharded-steele.md
+[2026-05-28 09:15:01] ✓ Discovery phase can run first to catalog ~/portfolio
+[2026-05-28 09:15:01]   Set SKIP_DISCOVERY=1 to skip, or run: scripts/cpmp-manufacture.sh --phase phase-discovery-portfolio
+[2026-05-28 09:15:01] ═══════════════════════════════════════════════════════════
+[2026-05-28 09:15:01] Starting Phase 1: Frozen Canon Registry
+[2026-05-28 09:15:01] ═══════════════════════════════════════════════════════════
+[2026-05-28 09:15:05] Completed Phase 1: Frozen Canon Registry → /Users/sac/capability-map/.cpmp/gemini-outputs/phase-1-canon-output.md
+[2026-05-28 09:15:05] ═══════════════════════════════════════════════════════════
+[2026-05-28 09:15:05] Manufacture Complete
+[2026-05-28 09:15:05] All outputs: /Users/sac/capability-map/.cpmp/gemini-outputs
+[2026-05-28 09:15:05] Verify with: cargo check && cargo test
+[2026-05-28 09:15:05] ═══════════════════════════════════════════════════════════
+[2026-05-28 09:15:41] cpmp v30.1.1 Manufacture Starting
+[2026-05-28 09:15:41] Phases to run: phase-1
+[2026-05-28 09:15:41] Plan file: /Users/sac/.claude/plans/cpmp-v30-1-1-sharded-steele.md
+[2026-05-28 09:15:41] ✓ Discovery phase can run first to catalog ~/portfolio
+[2026-05-28 09:15:41]   Set SKIP_DISCOVERY=1 to skip, or run: scripts/cpmp-manufacture.sh --phase phase-discovery-portfolio
+[2026-05-28 09:15:41] ═══════════════════════════════════════════════════════════
+[2026-05-28 09:15:41] Starting Phase 1: Frozen Canon Registry
+[2026-05-28 09:15:41] ═══════════════════════════════════════════════════════════
+[2026-05-28 09:15:43] Completed Phase 1: Frozen Canon Registry → /Users/sac/capability-map/.cpmp/gemini-outputs/phase-1-canon-output.md
+[2026-05-28 09:15:43] ═══════════════════════════════════════════════════════════
+[2026-05-28 09:15:43] Manufacture Complete
+[2026-05-28 09:15:43] All outputs: /Users/sac/capability-map/.cpmp/gemini-outputs
+[2026-05-28 09:15:43] Verify with: cargo check && cargo test
+[2026-05-28 09:15:43] ═══════════════════════════════════════════════════════════
+[2026-05-28 09:16:20] cpmp v30.1.1 Manufacture Starting
+[2026-05-28 09:16:20] Phases to run: phase-1
+[2026-05-28 09:16:20] Plan file: /Users/sac/.claude/plans/cpmp-v30-1-1-sharded-steele.md
+[2026-05-28 09:16:20] ✓ Discovery phase can run first to catalog ~/portfolio
+[2026-05-28 09:16:20]   Set SKIP_DISCOVERY=1 to skip, or run: scripts/cpmp-manufacture.sh --phase phase-discovery-portfolio
+[2026-05-28 09:16:20] ═══════════════════════════════════════════════════════════
+[2026-05-28 09:16:20] Starting Phase 1: Frozen Canon Registry
+[2026-05-28 09:16:20] ═══════════════════════════════════════════════════════════
+[2026-05-28 09:16:25] Completed Phase 1: Frozen Canon Registry → /Users/sac/capability-map/.cpmp/gemini-outputs/phase-1-canon-output.md
+[2026-05-28 09:16:25] ═══════════════════════════════════════════════════════════
+[2026-05-28 09:16:25] Manufacture Complete
+[2026-05-28 09:16:25] All outputs: /Users/sac/capability-map/.cpmp/gemini-outputs
+[2026-05-28 09:16:25] Verify with: cargo check && cargo test
+[2026-05-28 09:16:25] ═══════════════════════════════════════════════════════════
+[2026-05-28 09:17:03] cpmp v30.1.1 Manufacture Starting
+[2026-05-28 09:17:03] Phases to run: phase-1
+[2026-05-28 09:17:03] Plan file: /Users/sac/.claude/plans/cpmp-v30-1-1-sharded-steele.md
+[2026-05-28 09:17:03] ✓ Discovery phase can run first to catalog ~/portfolio
+[2026-05-28 09:17:03]   Set SKIP_DISCOVERY=1 to skip, or run: scripts/cpmp-manufacture.sh --phase phase-discovery-portfolio
+[2026-05-28 09:17:03] ═══════════════════════════════════════════════════════════
+[2026-05-28 09:17:03] Starting Phase 1: Frozen Canon Registry
+[2026-05-28 09:17:03] ═══════════════════════════════════════════════════════════
+[2026-05-28 09:17:17] Completed Phase 1: Frozen Canon Registry → /Users/sac/capability-map/.cpmp/gemini-outputs/phase-1-canon-output.md
+[2026-05-28 09:17:17] ═══════════════════════════════════════════════════════════
+[2026-05-28 09:17:17] Manufacture Complete
+[2026-05-28 09:17:17] All outputs: /Users/sac/capability-map/.cpmp/gemini-outputs
+[2026-05-28 09:17:17] Verify with: cargo check && cargo test
+[2026-05-28 09:17:17] ═══════════════════════════════════════════════════════════

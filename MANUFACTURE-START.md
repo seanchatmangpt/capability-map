@@ -14,7 +14,7 @@ This runs:
 5. **Phase 3** — Builds Capability Cells + 10-layer GALL-CAP evaluator
 6. **Phase 4** — Creates Consequence Manifolds (capability topology)
 
-All phases use Gemini API with **gemini-3.1-flash-lite-preview** for token efficiency (~20K tokens total).
+All phases use Groq API with **openai/gpt-oss-20b** for token efficiency (~50K tokens total).
 
 ## Outputs
 
@@ -28,7 +28,7 @@ All phases use Gemini API with **gemini-3.1-flash-lite-preview** for token effic
   PORTFOLIO_STATUS.md       (summary stats)
   manufacturing.log         (progress log)
 
-src/                        (cpmp v30.1.1 implemented by Gemini)
+src/                        (cpmp v30.1.1 implemented by Groq)
   canon.rs                  (Frozen Canon Registry)
   gall_cap.rs              (GALL-CAP evaluator)
   manifold.rs              (Consequence Manifolds)
@@ -68,14 +68,14 @@ cat /tmp/my-portfolio/PORTFOLIO_CAPABILITY_INVENTORY.md
 ./scripts/cpmp-manufacture.sh --phase phase-1
 # etc.
 
-# Dry run (no Gemini calls, show what would run)
+# Dry run (no Groq calls, show what would run)
 CPMP_GEMINI_DRY_RUN=1 ./scripts/cpmp-manufacture.sh --all
 ```
 
 ## Documentation
 
 Full details in:
-- `.cpmp/GEMINI-MANUFACTURE.md` — Architecture, prompts, token budget
+- `.cpmp/GROQ-MANUFACTURE.md` — Architecture, prompts, token budget
 - `/Users/sac/.claude/plans/cpmp-v30-1-1-sharded-steele.md` — Implementation plan (13 DoD gates)
 
 ## Key Concepts

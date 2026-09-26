@@ -1,148 +1,176 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to Claude Code when working with code in this repository.
 
-## Project Overview
+---
 
-`cpmp` (Computer Project Mapping Protocol) is a local, non-destructive code capability surveyor. It scans a filesystem, extracts files, symbols, capabilities, and dependencies, then outputs:
-1. **RDF graphs** (Turtle and N-Quads) using public vocabularies (PROV-O, DCAT, SPDX, SKOS)
-2. **SQLite database** for rapid local queries
-3. **Markdown reports** and BLAKE3 hash receipts
+# capability-map (cpmp) — Portfolio Capability Intelligence Layer
 
-The project enforces "hard laws": non-deletion, public vocabulary only, real BLAKE3 hashes, and gate-based admission to the RDF graph store.
+`cpmp` is the capability intelligence CLI for the speckit-ralph portfolio OS. It scans 30+ repos under `/Users/sac/`, extracts capabilities, symbols, and dependencies, loads them into an Oxigraph RDF graph store (via `open-ontologies`), and surfaces conformance, gaps, and obligations back to the portfolio kernel. It is a T2 cell in `.portfolio/registry.yaml`.
 
-## Build & Development Commands
+Current size: ~20,000+ lines of Rust, 20+ top-level commands.
+
+---
+
+## Build & Install
 
 ```bash
-# Build the binary
-cargo build
-
-# Build in release mode
-cargo build --release
-
-# Run the CLI
-cargo run -- computer discover <path> --out <dir>
-cargo run -- verify-no-deletion --before <before.toml> --after <after.toml>
-
-# Run all tests (8 integration tests, must hit real boundaries: filesystem, oxigraph, sqlite)
-cargo test
-
-# Run a specific test
-cargo test test_scan_produces_files_and_receipt -- --nocapture
-
-# Check for compilation errors without building
-cargo check
-
-# Install binary to ~/.cargo/bin/
-cargo install --path .
+cargo build                              # debug (used by smoke.sh)
+cargo build --release                    # release
+cp target/release/cpmp ~/.local/bin/cpmp # install
+cargo run -- self-update                 # build release + install in one step
 ```
 
-## Architecture
-
-### Data Flow
-```
-Scanner → Files, Symbols, Capabilities, Receipts →
-  ├── RDF Builder (rdf.rs) → cpmp-catalog.ttl, cpmp-shapes.ttl, cpmp-catalog.nq
-  ├── SQLite Writer (db.rs) → workspace.sqlite (11 required tables)
-  └── Report Writer (report.rs) → Markdown reports, TOML receipts
+**Always run before committing:**
+```bash
+bash scripts/smoke.sh                    # 7 checks: build, scan, outputs, caps, receipt, no-deletion, enterprise doctor
+cargo test                               # unit + integration tests (fixture: fixtures/tiny-repo/)
 ```
 
-### Core Modules
+---
+
+## Architecture: Key Modules
 
 | Module | Purpose |
-|--------|---------|
-| `scanner.rs` | Filesystem traversal using `walkdir`, entry point for the entire pipeline |
-| `symbol.rs` | Regex-based symbol extraction (functions, classes, etc.) |
-| `capability.rs` | Keyword-based capability detection and taxonomy classification |
-| `models.rs` | Serializable domain models: `FileEntry`, `Symbol`, `DetectedCapability`, `ScanReceipt` |
-| `receipt.rs` | BLAKE3 hashing and no-deletion verification |
-| `rdf.rs` | RDF graph building with prefix formatting, Turtle/N-Quads serialization via `oxigraph` |
-| `db.rs` | SQLite caching: 11 tables (repositories, files, symbols, dependencies, tests, docs, capabilities, patterns, classifications, receipts, scan_runs) |
-| `projection.rs` | Projection logic (data transformation layer) |
-| `gates.rs` | Open Ontologies integration (validate, load, SHACL, version commands) |
-| `policy.rs` | Policy compliance checking |
-| `report.rs` | Markdown report generation |
-| `cmds/` | CLI command handlers (computer, graph, policy, receipt, audit, enterprise, capability, report, summary) |
+|---|---|
+| `scanner.rs` | Filesystem walk (`ignore` crate, respects `.gitignore`), BLAKE3 hashing, binary skip, incremental mode, OCEL emission, graph store load |
+| `capability.rs` | Keyword detection from static taxonomy + optional Groq LLM augmentation (`GROQ_API_KEY`) |
+| `rdf.rs` | Oxigraph triple emission: SPDX files, SKOS capabilities, PROV-O scan activity. Contains `CAPABILITY_TAXONOMY` static slice and `file_iri()` |
+| `mem.rs` | `open-ontologies` CLI wrapper: `load_ttl()`, `sparql()`, `bindings()`, `stats()`, `default_data_dir()` |
+| `db.rs` | SQLite (`rusqlite` bundled): 11 tables — `files`, `symbols`, `capabilities`, `scan_runs`, `receipts`, `repositories`, `capability_transitions`, `ocel_events`, `dependencies`, `tests`, `docs`, `patterns`, `classifications` |
+| `chain_mine.rs` | speckit-ralph `chain.json` → OCEL 2.0 JSON → pm4py conformance |
+| `conformance.rs` | pm4py POWL discovery + token-based replay via Python subprocess; writes fitness scores back to SQLite + graph store |
+| `cpk.rs` | DfLSS Cpk indices: USL=1.0, LSL=0.5; sigma_level = 3×Cpk; capable = Cpk ≥ 1.33 |
+| `search.rs` | Groq semantic search over capability graph; keyword fallback when `GROQ_API_KEY` absent |
+| `ci.rs` | CI gate: 5 checks (freshness, regression, conformance, gaps, lost caps) → exit 0/1 |
+| `obligation.rs` | `portfolio.obligation.v2` JSON writer → speckit-ralph queue |
+| `recommend.rs` | 5-rule ranked recommendations: gaps, missing replay, stale scans, capped repos, missing cells |
+| `dashboard.rs` | Single-command portfolio overview: graph stats, scan quality, top capabilities, co-occurrence |
+| `watch.rs` | mtime polling auto-rescan with optional `--groq` augmentation |
+| `export.rs` | CSV/JSONL/JSON export: `capabilities | portfolio | ocel` |
+| `receipt.rs` / `report.rs` | BLAKE3 receipt generation, no-deletion verification, Markdown reports |
+| `cpk.rs` | DfLSS Cpk process capability indices |
+| `cmds/` | Subcommand handlers: `computer`, `graph`, `capability`, `summary`, `report`, `enterprise`, `portfolio`, `serve` (MCP server, stdio + HTTP) |
 
-### Key Constraints & Patterns
+---
 
-1. **Non-deletion**: Scanner is read-only; no writes to scanned directories
-2. **Public vocabulary only**: All RDF predicates must use PROV-O, DCAT, SPDX, SKOS, DCTerms, DOAP, or W3C standards
-3. **Real hashes**: All BLAKE3 checksums are computed from actual file bytes
-4. **Interface contracts**:
-   - Scanner → Database: passes arrays of `FileEntry`, `Symbol`, `DetectedCapability`, `ScanReceipt` to `db::insert_*` functions
-   - Scanner → RDF: `rdf::build_and_emit` takes file entries, capabilities, receipt, outputs Turtle/N-Quads with standardized predicates
-5. **Output structure**: `~/.cpmp/` contains `catalog/`, `receipts/`, `reports/` subdirectories
+## Command Surface (20+ commands)
 
-### Dependency Notes
+```
+cpmp computer discover <paths> [--out .cpmp] [--groq] [--incremental] [--max-files N]
+cpmp receipt <args>            # list, verify-no-deletion
+cpmp graph <args>              # validate, load, query, version, drift
+cpmp capability <args>         # detect, audit, gap, taxonomy
+cpmp summary <args>            # catalog statistics
+cpmp report <args>             # Markdown generation
+cpmp enterprise <args>         # doctor, health checks
+cpmp portfolio <args>          # cross-repo operations
+cpmp serve [--http] [--port N] # MCP server (JSON-RPC 2.0)
+cpmp search "<query>" [--files] [--limit N]
+cpmp watch <path> [--groq]
+cpmp export capabilities|portfolio|ocel [--format csv|jsonl|json]
+cpmp self-update               # cargo build --release + install
+cpmp scan-quality [--manifest .cpmp/portfolio.toml]
+cpmp chain-mine <chain.json> [--replay] [--check-declared] [--verbose]
+cpmp recommend [--high-only]
+cpmp dashboard
+cpmp graph-refresh [--include-fitness-placeholders]
+cpmp obligation-push gaps|conformance|recommend|all [--dry-run]
+cpmp ci <path> [--min-conformance 70] [--strict] [--chain <path>]
+```
 
-- **oxigraph** (0.4): In-memory RDF store; handles Turtle/N-Quads serialization, IRI validation
-- **open-ontologies**: External CLI tool (must be installed separately); validates graphs, runs SHACL, versions datasets
-- **blake3**: Cryptographic file hashing for receipts and no-deletion verification
-- **rusqlite**: SQLite with bundled library; all schema must support the 11 required tables
-- **walkdir** / **ignore**: Filesystem traversal; respects `.gitignore` patterns
+---
 
-## Testing Strategy
+## Hard Invariants
 
-Tests are integration tests that cross real boundaries:
-1. **Filesystem scanning** → real files via `fixtures/tiny-repo/`
-2. **RDF graph generation** → oxigraph serialization
-3. **SQLite operations** → real database writes
-4. **Receipts** → actual BLAKE3 hashes
+1. **Never write `chain.json` directly** — pipe through `chain-append.sh` in speckit-ralph.
+2. **`--groq` requires `GROQ_API_KEY`** — read from environment (no auto-load from `~/.env`; caller must export it). Falls back to keyword search if absent.
+3. **Graph store path uses absolute HOME expansion** — always call `mem::default_data_dir()` or `mem::expand_data_dir()`, never pass raw `~/.open-ontologies`.
+4. **Binary files are skipped** — `is_likely_binary(path, &first_bytes)` in `scanner.rs` must remain the gate; never remove it.
+5. **All `file://` IRIs must use `file_iri()`** — percent-encodes spaces and special chars in `rdf.rs:326`.
+6. **`mem::sparql()` returns custom open-ontologies format** — use `mem::bindings()` to parse, not raw JSON indexing. Handles both custom `{"results":[...]}` and SPARQL 1.1 `{"results":{"bindings":[...]}}`.
+7. **Non-deletion**: scanner is read-only; no writes to scanned directories.
+8. **Public vocabulary only**: RDF predicates use PROV-O, DCAT, SPDX, SKOS, DCTerms, DOAP.
 
-Use `tempfile::TempDir` for isolated test output directories. Tests verify:
-- File count and discovery
-- Receipt generation and structure
-- Turtle/N-Quads catalog content
-- Symbol and capability extraction
-- No-deletion verification
+---
 
-## Key Files to Know
+## Common Development Patterns
+
+**Add a new command:**
+1. Add variant to `Commands` enum in `src/main.rs`
+2. Add dispatch arm in `main()`
+3. Implement in `src/cmds/<name>.rs` or `src/<name>.rs`
+4. If new module under `src/`: add `pub mod name;` to `src/lib.rs`
+
+**Add a capability to the taxonomy:**
+1. Add a `CapabilityHint` entry to `CAPABILITY_TAXONOMY` in `src/rdf.rs` — all 6 fields required: `name`, `description`, `agent_hint`, `mcp_tool`, `a2a_verb`, plus keyword list
+2. Run `cpmp graph-refresh` to push routing triples to the graph store
+3. Re-scan affected repos: `cpmp computer discover <path>`
+
+**Debug graph store queries:**
+```bash
+cpmp graph-store-status                                  # path, existence, triple count
+open-ontologies ontology sparql \
+  --data_dir "$HOME/.open-ontologies" \
+  --sparql_query "SELECT ?s ?p ?o WHERE { ?s ?p ?o } LIMIT 5"
+```
+
+**Debug a failing scan:**
+```bash
+cargo run -- computer discover fixtures/tiny-repo --out /tmp/cpmp-debug
+cat /tmp/cpmp-debug/reports/capability_inventory.json | python3 -m json.tool | head -40
+```
+
+**Run conformance replay manually:**
+```bash
+cpmp chain-mine /Users/sac/speckit-ralph/.portfolio/chain.json \
+  --out /tmp/chain-events.jsonocel --replay --verbose
+```
+
+---
+
+## Graph Store
+
+- **Location:** `~/.open-ontologies/oxigraph/`
+- **Managed by:** `open-ontologies` CLI at `~/.local/bin/open-ontologies` (v5.6.2+)
+- **Queries:** `cpmp` shells out to `open-ontologies ontology sparql --data_dir <abs-path>`
+- **Load:** each `cpmp computer discover` run calls `mem::load_ttl()` to accumulate triples cross-session
+- **Current scale:** ~1.1M triples from 10 portfolio repos
+
+---
+
+## Portfolio Integration
+
+- **Adapter:** `/Users/sac/speckit-ralph/adapters/capability-map.sh`
+- **Registry:** T2 cell — `id: capability-map` in `.portfolio/registry.yaml`
+- **Push obligations:** `cpmp obligation-push conformance --queue-dir /Users/sac/speckit-ralph/.portfolio/queue/pending`
+- **CI gate:** `cpmp ci /path/to/repo --chain /Users/sac/speckit-ralph/.portfolio/chain.json`
+
+---
+
+## Testing
+
+```bash
+bash scripts/smoke.sh        # 7-step integration smoke (uses fixtures/tiny-repo/)
+cargo test                   # unit + integration tests
+cargo test -- --nocapture    # verbose test output
+```
+
+Tests use `tempfile::TempDir` for isolation. Fixture at `fixtures/tiny-repo/` contains real code with Receipt and Refusal patterns that smoke.sh checks for.
+
+---
+
+## Key Files
 
 | File | Role |
-|------|------|
-| `src/main.rs` | CLI dispatcher; routes commands to subcommand handlers |
-| `src/scanner.rs` | Entry point; orchestrates scan, receipt generation, RDF/DB writing |
-| `src/models.rs` | All serializable types; shared across modules |
-| `src/rdf.rs` | Complex RDF building logic; manages prefix formatting for Turtle output |
-| `fixtures/tiny-repo/` | Test fixture with real code samples for integration tests |
-| `README.md` | User-facing documentation; includes CLI reference and output formats |
-| `PROJECT.md` | Milestones and scope (6 major milestones: Fix Compilation, Complete SQLite, Align CLI, RDF Prefixes, Generate Docs, E2E Verification) |
-
-## Common Workflows
-
-**Add a new capability keyword**:
-1. Edit `src/capability.rs` (keyword matching logic)
-2. Update models if needed (`src/models.rs`)
-3. Add test case to integration tests
-
-**Add a new CLI command**:
-1. Create handler in `src/cmds/<command>.rs`
-2. Wire it in `src/cmds/mod.rs`
-3. Add to CLI enum in `src/main.rs`
-4. Test with `cargo run -- <command>`
-
-**Debug RDF output**:
-1. Run scan: `cargo run -- computer discover . --out test-out`
-2. Inspect `test-out/catalog/cpmp-catalog.ttl`
-3. Check prefixes in `rdf.rs` if terms are missing or malformed
-
-**Verify no-deletion**:
-1. Generate baseline: `cargo run -- receipt emit <path>`
-2. Modify or delete files
-3. Generate new receipt
-4. Verify: `cargo run -- verify-no-deletion --before baseline.toml --after current.toml`
-
-## Performance Considerations
-
-- **Large directories**: `walkdir` is lazy-iterating; performance is linear in file count
-- **RDF serialization**: oxigraph 0.4 can handle graphs with thousands of triples but consider memory for very large codebases
-- **SQLite**: 11 tables with indexed foreign keys; queries should use indexes on file_id, symbol_id
-- **Hashing**: BLAKE3 is parallelized; filesystem I/O is the bottleneck, not crypto
-
-## Entry Points for New Features
-
-- **Graph queries**: Extend `src/cmds/graph.rs` (currently has validate, load, query, version, drift)
-- **Policy enforcement**: Extend `src/policy.rs` (currently has check logic)
-- **Audit trails**: Extend `src/cmds/receipt.rs` or add new audit module
-- **Enterprise features**: Extend `src/cmds/enterprise.rs` (diagnostic surface)
+|---|---|
+| `src/main.rs` | CLI dispatcher; all `Commands` variants and dispatch arms |
+| `src/lib.rs` | Public module declarations |
+| `src/scanner.rs` | Core scan pipeline orchestrator |
+| `src/rdf.rs` | `CAPABILITY_TAXONOMY`, `file_iri()`, all RDF emission |
+| `src/mem.rs` | open-ontologies integration, `bindings()` parser |
+| `src/db.rs` | SQLite schema (11 tables), `ocel_events` Jidoka conformance table |
+| `src/conformance.rs` | pm4py POWL replay subprocess |
+| `src/cpk.rs` | DfLSS Cpk with USL=1.0, LSL=0.5 |
+| `fixtures/tiny-repo/` | Smoke + integration test fixture |
+| `scripts/smoke.sh` | Pre-commit gate (run before every commit) |

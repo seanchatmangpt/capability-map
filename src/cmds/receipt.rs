@@ -1,5 +1,6 @@
 use clap::{Args, Subcommand};
 use std::path::PathBuf;
+use crate::models::ScanReceipt;
 
 #[derive(Args)]
 pub struct ReceiptArgs {
@@ -16,11 +17,9 @@ pub enum ReceiptCmd {
     },
     /// Verify no files were deleted between two receipts
     VerifyNoDeletion {
-        /// Path to the earlier receipt TOML
-        #[arg(long)]
+        /// Path to the earlier receipt TOML/JSON
         before: PathBuf,
-        /// Path to the later receipt TOML
-        #[arg(long)]
+        /// Path to the later receipt TOML/JSON
         after: PathBuf,
     },
 }
@@ -49,9 +48,9 @@ fn list(db: PathBuf) -> anyhow::Result<()> {
 
     println!("{:<40} {:<30} {:>10} {}", "RECEIPT_ID", "TIMESTAMP", "FILES", "ROOTS");
     println!("{}", "─".repeat(100));
-    for (id, ts, files, roots) in &receipts {
-        let id_short = id.chars().take(36).collect::<String>();
-        println!("{:<40} {:<30} {:>10} {}", id_short, ts, files, roots);
+    for rec in &receipts {
+        let id_short = rec.id.chars().take(36).collect::<String>();
+        println!("{:<40} {:<30} {:>10} {}", id_short, rec.timestamp, rec.file_count, rec.root_hash);
     }
     Ok(())
 }
@@ -65,9 +64,9 @@ fn verify(before_path: PathBuf, after_path: PathBuf) -> anyhow::Result<()> {
     }
 
     // For full file comparison we need to scan. Here we compare root hashes and metadata.
-    let before = crate::receipt::ScanReceipt::load(&before_path)
+    let before = ScanReceipt::load(&before_path)
         .map_err(|e| anyhow::anyhow!("Failed to load before receipt: {}", e))?;
-    let after = crate::receipt::ScanReceipt::load(&after_path)
+    let after = ScanReceipt::load(&after_path)
         .map_err(|e| anyhow::anyhow!("Failed to load after receipt: {}", e))?;
 
     println!("verify-no-deletion");

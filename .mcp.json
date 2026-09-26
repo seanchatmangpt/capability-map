@@ -11,6 +11,12 @@
       "command": "ggen",
       "args": ["mcp", "start"],
       "env": {}
+    },
+    "cpmp": {
+      "type": "stdio",
+      "command": "/Users/sac/capability-map/target/release/cpmp",
+      "args": ["serve"],
+      "env": {}
     }
   }
 }

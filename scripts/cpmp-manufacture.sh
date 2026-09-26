@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# cpmp-manufacture.sh — Master orchestration for v30.1.1 implementation via Gemini
-# Manufactures Phase 0-4 implementation using Gemini API as the coding engine
-# Token budget: gemini-3.1-flash-lite-preview for Phases 0,1,4; flash for 2; pro for 3
+# cpmp-manufacture.sh — Master orchestration for v30.1.1 implementation via Groq
+# Manufactures Phase 0-4 implementation using Groq API (openai/gpt-oss-20b) as the coding engine
+# Token budget: ~50K tokens total across all phases
 
 set -euo pipefail
 
