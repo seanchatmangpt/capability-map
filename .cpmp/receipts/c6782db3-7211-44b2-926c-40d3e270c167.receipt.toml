@@ -1,0 +1,179 @@
+id = "c6782db3-7211-44b2-926c-40d3e270c167"
+timestamp = "2026-05-29T07:19:34.781644+00:00"
+root_hash = "9572416b4286eb1e91cd432df144c0eb6a31db55a9e6b24a7e71960a11a0706c"
+file_count = 29
+total_bytes = 235720
+
+[[files]]
+path = "/Users/sac/capability-map/src/gates.rs"
+hash = "c2fbfd2b0b4d77e868dd1ba45d2072b42b3b8a121aad5d329346890b04ac7075"
+size = 2462
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/symbol.rs"
+hash = "844311cc60960167006018da4cecf8d47357220db09476d5f2b9abdac8876dfa"
+size = 591
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/policy.rs"
+hash = "5a1f2b1260b53b4e6514eb276c2f269e4461633a80b54dd35cf3308d9e4446fc"
+size = 5260
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/error.rs"
+hash = "58201351f0e5ded410253ff215d1e1f5fb4a3f2167ad50c0b0869d3dce3c4f7a"
+size = 94
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/classification.rs"
+hash = "ff4414aa9cda72cbca3cbeeeb0f315896a73194602da6317fc9ed8d5de0b1c30"
+size = 20
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/lib.rs"
+hash = "5f82da427352a23573418efa21db2325cea0e18da6d583783d83a06194c43c72"
+size = 294
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/models.rs"
+hash = "dab286caa6affb79cb4999d4ab8dd3a4b4903d18d3bf5c682032e8cc25e3e7ca"
+size = 1089
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/cmds/serve.rs"
+hash = "8623ca366c85b504fcbcb03ee7fc6ac909f59ac7f6374dd98e580d17561eb09a"
+size = 18233
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/cmds/computer.rs"
+hash = "f20e7167cf0fa0529b1224cecdf80f906b50bfafd936714ae399acaf0260d8be"
+size = 3703
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/cmds/graph.rs"
+hash = "cedafca996c6fac96e80e0a04f281400a73312cf1be95949eb93375811425490"
+size = 6853
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/cmds/report.rs"
+hash = "986a10f75248503e2568bbebe60c388ea393ed77833df3d9b2ad0c5c1a0b8d32"
+size = 17277
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/cmds/portfolio.rs"
+hash = "a12bf1b44f3c36fc8d6f82ecc42aba16d7337010a7d0f39bad0d9b59aa02b49f"
+size = 19463
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/cmds/mod.rs"
+hash = "3da66ac01fb815ce73d0644878dcb9579aa1710cdaa75ad2a7d44d203c87a9de"
+size = 157
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/cmds/enterprise.rs"
+hash = "9e3ba28b4d9ea29a8d5fb7a5099cc7b050ef9748e750798b69515e42c52a8cd9"
+size = 3173
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/cmds/receipt.rs"
+hash = "1ed0ef5005385858fed07bbd4250c1359c6b82111e38eeebca69b3a74ed7ed40"
+size = 3608
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/cmds/summary.rs"
+hash = "c4fd41e27edec7d20867b0854bc205911a7a8196707f0f448b554c34d0ac66b4"
+size = 1233
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/cmds/capability.rs"
+hash = "0cc6112dc0a3c286ec6f435fc179da65f3c75ca6445562a72855dabb3901cc7f"
+size = 39221
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/scanner.rs"
+hash = "c44c93b5a2ab3a30ef90c569094b6f109dd018ebd06f7313b7d773c072784dc3"
+size = 10018
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/db.rs"
+hash = "b2821b464a8f0ce56dda57e9ff7c6d1200e134d16128ec9a689e91d33c1f48cd"
+size = 9146
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/report.rs"
+hash = "48d861843fc1622d8735494c7099b594d38f2a1a1f2907c16b109e182c7adc56"
+size = 5041
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/projection.rs"
+hash = "cc0730e3cac6b2fdd792ea46694458473b1345cf84f311c98e66c1fa2cf1d5e7"
+size = 2381
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/main.rs"
+hash = "78c8fae732d26ee716fd741de269cc4387f699b9846cdbf9d49324198d519aad"
+size = 3063
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/rdf.rs"
+hash = "1723431f60f17def2d259afbb09565dae8e434fa7d39acfb9ee4e61e555a7c53"
+size = 30775
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/receipt.rs"
+hash = "513db428b459309e0ed1ad5051979756492073abadb5bfc239e647678e8ced92"
+size = 1407
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/search.rs"
+hash = "40049d3d7204d726ae1ddbed0f8bb3e836a23f73fa930ffc45cb398610122f06"
+size = 12048
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/conformance.rs"
+hash = "8bb7765c23b0874d5434d9b635562657429a494c576bcb3d97c349d7849e89a9"
+size = 18120
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/cpk.rs"
+hash = "a063a3ee9832e253562c7124cdfa1b7a6799d73c71c3f9788ea119ef4bec5e45"
+size = 5658
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/mem.rs"
+hash = "39fac6f7a1d0c6ea977ddb08cc85429f55281889ecccdea5f2a68211d067ec85"
+size = 10483
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/src/capability.rs"
+hash = "64ec792ebcdea54c49f988442d5c7b0cba344b63a5fe4ee1edf374012e4109e4"
+size = 4849
+language = "rust"

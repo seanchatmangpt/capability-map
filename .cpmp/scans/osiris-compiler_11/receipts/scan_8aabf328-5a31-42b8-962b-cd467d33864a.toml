@@ -1,0 +1,587 @@
+id = "8aabf328-5a31-42b8-962b-cd467d33864a"
+timestamp = "2026-05-28T05:19:50.131447+00:00"
+root_hash = "362dce04b7344c2e322bf869080d117fac736d1186de524c7de204dbe6c46a0a"
+file_count = 97
+total_bytes = 1518184
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/Cargo.toml"
+hash = "000ce48d418e3607fdbb1665a790e0800add4200d0bb5cf10c85bc9b2ef09e63"
+size = 2779
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/AUDIT_LOGGING.md"
+hash = "cd5100b5ab3969bd23af179bd9c94640cc9ee7c65de92f5c0fdc276713de1102"
+size = 13744
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/WORKFLOW_KERNEL.md"
+hash = "bcaa6fb52d41fa615e47bfe2f9345572b311e72112ea4af1790d67a76aec142a"
+size = 12558
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/IMPLEMENTATION_SUMMARY.md"
+hash = "51a54cd95e80bde3995c231b887dde11060c5d18f1c8c0934bbbd6adf4800f73"
+size = 11028
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/WORKFLOW_STORE_QUICK_START.md"
+hash = "79736d58a3a37446eea4a5b553abaab59fed014a4c2b73d444682774913c9bfe"
+size = 8638
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/Q_INVARIANT_VERIFIER.md"
+hash = "1333d6abe8b7ba1120af9e2205d7c7692f40c4873b7a5e1867223bee40b26eb6"
+size = 12597
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/BOUNDED_WRITER.md"
+hash = "d6bb8354377c8efb593f754a00845fd48c2f89a41bc7d8d572c295e7e3dd2db8"
+size = 8225
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/docs/CIRCUIT_BREAKER.md"
+hash = "7b0b6c7b4cca4a844316678d1acdba8531f44693171ef69fd51d84293207fa93"
+size = 9381
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/docs/GRPC_TRANSPORT.md"
+hash = "16460c855328fde86e76bf1982e678da209d8508f41e3108d9cae0b6262eb5b2"
+size = 8977
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/docs/VAN_DER_AALST_PATTERNS_21_30.md"
+hash = "c8da6922cfc13f20c667a81743ef80158c3e08209578aff0a86420964afcacfb"
+size = 14279
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/docs/VAN_DER_AALST_PATTERNS_10_20.md"
+hash = "c6f514c20f568236b06b3f13b261c916a6266833858b6cd2ab3f3721889d7532"
+size = 16015
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/docs/PATTERNS_10_20_IMPLEMENTATION_GUIDE.md"
+hash = "503bcc5c7e259358d8fc2530e733ee897ac9cef3979cc0828b2907c4ea0eea47"
+size = 17111
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/docs/WORKFLOW_PERSISTENCE.md"
+hash = "79bc7b8bc24a0521359008de06c0e407ecb361870f35977a6261aff45a1a5772"
+size = 12286
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/A2A_ORCHESTRATOR.md"
+hash = "046743dd4e8def8057c1a97df90f211d792eb44e3657f2e0761c84b750431b54"
+size = 11681
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/RECEIPTS.md"
+hash = "0e75180a217780cd16d20f827c7027472401b621d2aeb4a5a80a133641ff9e3f"
+size = 8803
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/PATTERNS_10_20_INDEX.md"
+hash = "988c53ac6cd942606d2aaeba06a4f744a1dbb9e92cdc56694dbeccf4bd92e139"
+size = 10822
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/examples/bounded_writer_example.rs"
+hash = "823f4255bd6364fb7dcd67a06e08624ac9dc4daee00e942c686953c9f6fc6532"
+size = 5393
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/examples/receipt_demo.rs"
+hash = "5327100066c13c544c1b31a64ca25fd0e5c78b7fea9244406089fdb541cf009f"
+size = 5474
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/examples/packet_verification.rs"
+hash = "29f76fb1be9b2688201f5b70c33dfe9cd25ef19c198181d0396afab953f2a4a5"
+size = 9039
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/examples/merkle_receipt_storage.rs"
+hash = "ea5818101837bcba047b92677fe96d038636b150065c7f234b8e1034f1d6a513"
+size = 6890
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/examples/q_invariant_demo.rs"
+hash = "e338b9db82af0ef7ab146e17c53eefc81c7dcb60296a799bfb20de90b77f0953"
+size = 9596
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/examples/grpc_transport_demo.rs"
+hash = "649c68f8f2a56329e108c05a47c1232c2075df1626ced8b2a421b405e2b3d94e"
+size = 7898
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/examples/workflow_dsl_full_example.rs"
+hash = "93c275f8fafc5d0ea3573dd33c84576d610e136e2d7f9f06e7228408b191f61d"
+size = 26891
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/examples/workflow_json_parser.rs"
+hash = "a13009e62084eac0992594cf6dc1896c5633d0b718bacbac449e0c92fa2fb599"
+size = 15290
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/WORKFLOW_PATTERNS_SUMMARY.md"
+hash = "1e7df07d4da906bb1c3959e1fc8ab671259eeda0516ac8bfbec6195c9eabdb6a"
+size = 10248
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/WORKFLOW_PERSISTENCE_IMPLEMENTATION.md"
+hash = "bc9eb2802c15f3f8c38d0809a1388e29ed6c6cad36e490628fe28e3f78f27020"
+size = 14502
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/HTTP_HANDLERS.md"
+hash = "bc0b559f3b4332f2ae2c02d1c5bd3da525694a5cac2012277f93676887e733c2"
+size = 8056
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/QUICK_START.md"
+hash = "0ac09d56b2443e5b2aa38fcf6675818edb55b1b1c40aba28d78f9f0c5c6140e8"
+size = 11014
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/IMPLEMENTATION_COMPLETE.txt"
+hash = "ca7579647e352f2886d3236e3e81c8ec51fbabeb3a729888b165b4ad1f284bea"
+size = 15326
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/lib.rs"
+hash = "5ced2014c77597ae3862e808801a4df09501c755388ce36e2036c573a6a06c21"
+size = 8184
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/workspace_publisher.rs"
+hash = "7e89e6d59ea3d42500e8c3c2b976aeab8241520a6bdb9ed638667374239774dc"
+size = 21589
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/gcs_receipt_storage.rs"
+hash = "7b4b2a1956bcd1762402138c5365187e1701dbee32aafb62d7f721f31ba1dc19"
+size = 14788
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/workflow_kernel.rs.bak"
+hash = "27537449eaad73d65aaa2187631a11eeba3ed0d7863832948c03c88f239f5f8e"
+size = 141396
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/receipt_storage.rs"
+hash = "a44d8661ac3365d03875af9ff533561a9a74322b244cbd188546587646c4ea57"
+size = 15846
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/kms_signer.rs"
+hash = "764e2b6fc3a167c50824d6502bd546e08800c9797f53d45244eb8b77ebd94acd"
+size = 8804
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/workflow_persistence.rs"
+hash = "654356b7f0aec49df3096b121ebe0a6aa079c4a6639fd916d19629f3ad467b49"
+size = 24536
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/workflow_kernel.rs.bak2"
+hash = "27537449eaad73d65aaa2187631a11eeba3ed0d7863832948c03c88f239f5f8e"
+size = 141396
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/receipt_builder.rs"
+hash = "452c85499932cc6b9460a35afbcba768052b7f1f77a8e597266d392e50065008"
+size = 11293
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/a2a_orchestrator.rs"
+hash = "4bcefa5bf488a601d40aedbeed0ff8ed545f295c89aeb68b77bec648076c7432"
+size = 21237
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/cloud_tasks_queue.rs"
+hash = "4406a31155745683d54c3e7a390e1924eabf98ee859fc991310683fc10c23110"
+size = 19044
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/backup.rs"
+hash = "aa6c480e0016a7d24dd16acabf3a2b295507c67655f86839a7b080183c8f7d7c"
+size = 20127
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/mod.rs"
+hash = "1067575c4ba9e6642a54704270704bf70b8a5867ae19c273e369995098afde3a"
+size = 2940
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/bpmn_compiler.rs"
+hash = "9fc335ef0b66e9d91e36e0a60339585af68ba67b2e6d5dd98502c65b6aea4e99"
+size = 31999
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/in_memory_writer.rs"
+hash = "444e907f1d931c6212373e06b8fa0c68385d273a863b3b2f2b960d47aff04b82"
+size = 7316
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/q_invariant_verifier.rs"
+hash = "d46139a49ed7c3c60d160d2922e61ee886f6aafab8397ed1ecf22b96d0cc9a05"
+size = 21171
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/persistent_merkle_storage.rs"
+hash = "65306880c308d1b2e2207331b93a5eac544c274e466faf1c352654509a7f99fd"
+size = 14308
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/h_guard_evaluator.rs"
+hash = "6bd1d283dca4d8ac798a295d22ade2e60bc72cb0336f0241b016a8b18eb4f00e"
+size = 15056
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/lambda_orderer.rs"
+hash = "53f185b4416dbdabcb529f6c97a8ac5904334040173962118c50b9b62a354ec4"
+size = 12111
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/grpc_transport.rs"
+hash = "bb49c72aa1360d3c84dbd4ade8f221adcbcdb4fb41a2ffbcbf82ad5990f84795"
+size = 21982
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/construct8_writer.rs"
+hash = "5f72df5e2139aaa1334f65d65f699617e3d6df7c193427339f0be4136630dfc5"
+size = 14074
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/spanner_state_store.rs"
+hash = "1f0ef9e641bcf997be50ebcef8cde448f654e5bce4a0479b4438757b2a13901b"
+size = 20551
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/workflow_kernel.rs"
+hash = "dc7103c165fc36ccb8312455b2b7378241e5a5c5290aa48a85e270b18d2f73a5"
+size = 138810
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/in_memory_merkle_storage.rs"
+hash = "4474c4efa543043c6174de2f54d3c46f5300744b4632c07f5d0a9f9a712e6216"
+size = 12288
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/circuit_breaker.rs"
+hash = "ab336c3d91133db6d89a30a76ff26e5d85bffa3b6e335e4832ced0263392043f"
+size = 20284
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/audit_logger.rs"
+hash = "57e92841030908da3d21ace00d461e0f3ee00309e87eca920b6206ea30e98a7e"
+size = 21986
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/secret_manager.rs"
+hash = "3054089d26832df219f09d7affe0b3651b5bcc7b66e7d3610380d66b4f041fdb"
+size = 25007
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/sigma_type_checker.rs"
+hash = "fede92bc146cf223822f39c504e8676e7eca69356a888310849e85c123e6cb07"
+size = 9253
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/firestore_state_store.rs"
+hash = "8b5aaf810fc8e84ebeb939288471ef22e8368268d85baa3ae3eff30d7c716a54"
+size = 24333
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/main.rs"
+hash = "991f8dd4869c6b5c90688006f76d3dcedd6dfb25e0e1056d3988a8f3353ade28"
+size = 2271
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/application/http_handlers.rs"
+hash = "3c42f36b9be29de4c3b8741e46432f0352171f1ed8cc1b5852f638a77b73fe20"
+size = 16948
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/application/compiler.rs"
+hash = "a78130ce1d41873cab0532536f7860650cc6770bddda418ae1b27c42c4afd6aa"
+size = 6504
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/application/mod.rs"
+hash = "b1cff80eecc6f68b02b8f1c0f57ac74a02b453be1577ba55298992ccf55f83e8"
+size = 571
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/invariant_verifier.rs"
+hash = "e87e0122cbc2ec16eaa8522fad5d30c0530109050ab445d5d80ee660c2c3c065"
+size = 5687
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/receipt_builder.rs"
+hash = "2821a8d564c465e9a3ee2559faeac8eb20575c7415a7cc4edd9a7491d0dfe854"
+size = 8600
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/queue_adapter.rs"
+hash = "05ebec3c6d82db4f9600d4122033aef340a24fef1c841c6087c83a14ddc2da34"
+size = 10933
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/workflow_store.rs"
+hash = "11d8942b72bf40156e29e0b4fe536c5e8907de0b4b0f20bec877b843c0e581be"
+size = 8115
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/a2a_orchestrator.rs"
+hash = "43775e7a3f9773142c5b717048ad0ebb3f8c1bc5f35bf707e7a33cce01134828"
+size = 7720
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/type_checker.rs"
+hash = "685e11cf8c6301cf0b83ed67aaba9950fcbdc7d895cc8b2a01db288fa26b201f"
+size = 1509
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/transport.rs"
+hash = "d7fcd801da4b9f7ece702200811ff5d421a40af369c461cda3a9d98d1a6b16f5"
+size = 11292
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/merkle_storage.rs"
+hash = "5b636a3637bc4f20c423ee7cfb4bd1b63da9bc81285f3e7de0019ca4dae26cbd"
+size = 8030
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/guard_evaluator.rs"
+hash = "c637212e20e843339ca952c76cf0554b5659e324724cd17a78812a2c1960b2f4"
+size = 1637
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/secret_store.rs"
+hash = "55ce194d75bb95177c25bc1dddb604a5a03eeaceb51d7930b02d09ec842fa66f"
+size = 11937
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/backup.rs"
+hash = "4cd003c54e6fb24892c53774e37beb3f443aada5eb522b297df641875a507162"
+size = 6822
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/audit_log.rs"
+hash = "4b06f6b350e506b937b82ea66c5f64ba647ccaa8492a6e4e3b121c57ef8aa846"
+size = 5947
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/artifact_publisher.rs"
+hash = "15c8887746c917e3d2651e7f41b64a689cd347bdf32846c712e60e49602b3fc7"
+size = 5817
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/mod.rs"
+hash = "2d7f992cd1fb1b4652b6ad0a20dd33cc70aa9e59d3763e5894822afb9d489b54"
+size = 2238
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/bounded_writer.rs"
+hash = "8a3163bd6d74145d68d4a197e379cc304a0f08499e55654ae7903d5b2ce14e9d"
+size = 4293
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/dsl_compiler.rs"
+hash = "a6a8f62b38b3e25a5a660899997e9b257f2f5c2fd43a34462fca121ad04bfcf8"
+size = 4543
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/workflow_kernel.rs"
+hash = "3b178b8a27ad54017b5bc8e5c33d8676f7dbcf1dc01620c01f0bb6bb9078b004"
+size = 14700
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/orderer.rs"
+hash = "d2a036235202fef9a1ac1f0de9babd8923946989f046c7af0d036bd06559cff6"
+size = 3980
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/circuit_breaker.rs"
+hash = "fcf85032af01dfb5464ae7ac8d59d253f8e5b4632f1760ba799fbd0fb897b10a"
+size = 6265
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/operation.rs"
+hash = "f11e52f7e068697ad8377da6032dcfa4dbaaddb5082124aa489dfba1514b421a"
+size = 4239
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/types.rs"
+hash = "025f7b5be7cbc07c3699031a703443d2b71def83f9acd0d188fc0b84cbe8b07c"
+size = 12365
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/job.rs"
+hash = "d0b556ee0681b76b1cad58105f741dcd2013ba38f99b0c96b4627c3b09cd51e3"
+size = 11976
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/artifact.rs"
+hash = "fc47773cfd55bbb2379637495424d91d8f90e1d446f7075e864b60702737f0a1"
+size = 15075
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/error.rs"
+hash = "a703d83b227d4e3f73b6e511180c25884fa3c62670ba6bd49c082c450946d441"
+size = 2551
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/audit.rs"
+hash = "f7f0822ffbe2bae1627512049b5ce26259958a336ca43821c817eef642e14333"
+size = 16179
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/patch.rs"
+hash = "15d0266e677856740af42a75258a0e2b502a507bc60db0fa994228ea300ca919"
+size = 5153
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/backup.rs"
+hash = "a3e6443af2ce48255e5112234b7c409a7dafacb5d7a55c8500f6a46dae100cb0"
+size = 9762
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/dsl.rs"
+hash = "e2fe70da654c3e1e9f4ef4d2cc894f639d39007a33f6574994e023262c4c93ad"
+size = 13722
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/mod.rs"
+hash = "e4e12035895e789a60a653f25a852ce99a001edfe61258a03f0bcfb9dd1a0ce0"
+size = 1850
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/invariants.rs"
+hash = "5bee433c82f119f4a21e6e8f05d3d63a5d42cf6d5b7ef941fa2849382555c7d2"
+size = 11212
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/workflow.rs"
+hash = "435731f1e37cc1f56b24b43ee1cb2b95325a22847721b0e71dc62af656e38875"
+size = 23923
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/triple.rs"
+hash = "65e2d4d03553b0a4a265ad3d57b5e8c971000e9afeb69adc4b2a0dee9edc1e1d"
+size = 1596
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/a2a_orchestration.rs"
+hash = "2eb92089e93067c07ba54767c8b01aa2b92b480d52f2e3048b3f0560df7eef75"
+size = 17071
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/receipt.rs"
+hash = "3eae5988573c1e8cd2fad2db60c9b505a66181b962fac1d202b59b42b624921c"
+size = 11678
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/merkle_tree.rs"
+hash = "15a26ecbdbc463c9320cf5ce55812db035aa7e144602efcd31d1ca650bbda016"
+size = 17223
+language = ""

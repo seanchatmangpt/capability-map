@@ -1,0 +1,167 @@
+id = "72632481-83a7-4461-becb-b1eb89e22a92"
+timestamp = "2026-05-28T05:19:49.085378+00:00"
+root_hash = "67d6862a6dd066eb85b453e1c3b7e84dddd507de4ab094b3ca1942f05f29f74f"
+file_count = 27
+total_bytes = 274398
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/mcp-server.test.ts"
+hash = "2aabfcd45f408939a07a69ba8f6e315f4b3fb85979d746c22a77ff191d179500"
+size = 3604
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/ocel-adapter.ts"
+hash = "8023c5343fffce97ae4a2f931f4aa87a6683fc1c7291768d08402462a5a818cd"
+size = 17460
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/wasm-bridge.ts"
+hash = "27b19bc0ce027e6cf6bbb2411f3d651cbc684828566ca4b60433783dd0edd95a"
+size = 13249
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/mcp-server.ts"
+hash = "51a2c0c7813211b46e4bb72f59f9688ca3948aec704b9143cedc78cccc00472e"
+size = 11601
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/router.ts"
+hash = "36497330e67826f57cca9e7dc09875e30b5ff5b54939b90ecc3feb7bcd168860"
+size = 4202
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/cli.ts"
+hash = "c7e587a958d0d0b6f3a9ddf9d7dff9034141c6788b0e2027b32abd949ce65cb8"
+size = 9049
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/routing.test.ts"
+hash = "3bcd057da7243f82927236d4559e8cf150566cdc36503640ea25bd35e31a98d4"
+size = 3926
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/research-swarm.ts"
+hash = "b34c6cd439b75984336b079c2f7a488729c3f3b6492b331fe4fdd8403b72dad6"
+size = 9929
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/README.md"
+hash = "4486843c6beac2cb245658e5121784226d36146f3f752185143cff86b123ced6"
+size = 8714
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/a2a-bridge.ts"
+hash = "45ad6f1556e360d37eecb3bd8bde4ef2f3adb047561b8df039cad60df1c7d477"
+size = 12140
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/process-discovery.ts"
+hash = "7ed23ed601a16dce1cababe6a6876b0dba5a00a54558aa332fce4ea0b57b5a02"
+size = 14271
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/types.ts"
+hash = "f2dd3bbf94cb2fb307503d9e088114b987515a652d2be3f27a2195fe866ce033"
+size = 8624
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/package.json"
+hash = "cc4caec0ce8f555dfd040e4ec5fb23386aa0d855fb949d08a0be2d92497118f0"
+size = 1890
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/ontology.test.ts"
+hash = "554a51ec950ee416c65f38c0a39fdb976a94dd1cfe35ad0930effa38b9414719"
+size = 5977
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/process-discovery.test.ts"
+hash = "5ec9fb36ca90bedfb584ddcd2e1a087b72d1283402e09f7d24da120234f29c39"
+size = 4665
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/mape-loop.ts"
+hash = "2a12eb20c23e02db5c881a5b42cc8aa5e28906cc7d71daa8ef442ccf2b6b30be"
+size = 22090
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/petri-monitor.test.ts"
+hash = "bbb2a74c60afc682d910b7a48c097791b53a3b7fc7b2bc53b5e83f0d09996da9"
+size = 6853
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/index.ts"
+hash = "93c02bf0ae9c2f5a4776bd26b234a9d2373e485d92b48e95d9ac0c28e484e341"
+size = 3176
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/shared-state.ts"
+hash = "4656b289b385f6dbc60de5f50bc241295f5c9bba9565db0157ec67ea410b7592"
+size = 12640
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/mcp-compose.ts"
+hash = "201746bafc12280b8383561673131dec7e9fa6eda7fc6a90b279c357a7bf202f"
+size = 10408
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/ocel-adapter.test.ts"
+hash = "b1eac7739a39a1df676e8398883c3f79122cb2ace80d8bdb0bc79ddee91bff06"
+size = 6791
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/a2a-server.test.ts"
+hash = "17455c889004b510c0891506544fe6456f5902ae7fddfad16f37e95b207a2c25"
+size = 4473
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/petri-monitor.ts"
+hash = "2f6b934fad8f34ebc8eebba38f450b1357916c495721db48313504b3da8b2a5f"
+size = 20242
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/swarm-ontology.ts"
+hash = "4b73eb7945bd1a0652bad8b9313c838b06db11f92ede6cbaaa9efb3e6b052dac"
+size = 12900
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/SwarmDashboard.tsx"
+hash = "91da75b9136def4cc97b6adaf7f33c5f0850d1c252edf32a12f12f79e148c958"
+size = 19546
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/swarm.ts"
+hash = "cb78ad312dfa617927837883a4c5c97305501a6f7fb0fbc36575be2b0a42bba6"
+size = 14241
+language = ""
+
+[[files]]
+path = "/Users/sac/Downloads/data-mcp-a2a/a2a-server.ts"
+hash = "f3aa668cb842ada91624471d9b36b2262b335003d32dfb4bc9c59db8eeaedb97"
+size = 11737
+language = ""

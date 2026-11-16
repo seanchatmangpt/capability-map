@@ -1,0 +1,71 @@
+id = "db758351-aa50-42ae-97e9-95933e36d824"
+timestamp = "2026-05-28T05:19:50.049786+00:00"
+root_hash = "4debb74293d7d2d35d33f262b549d2a09ec73026101fd2cf1b493b503947068a"
+file_count = 11
+total_bytes = 101841
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/IMPLEMENTATION.md"
+hash = "61a2cbf43a2b2e5cefa32dbdd00e1d4aadbc415d7b55ba8dd417caf6d9c5f212"
+size = 12774
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/Cargo.toml"
+hash = "6ebb4219ed453e5d56b655a238cb8bfd001a5edda8c1c8e389e7687f700a2e40"
+size = 552
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/README.md"
+hash = "a8bd113a855772b3ef5858aa9357dbcdf910a7994f40c7ef44c66139192881bd"
+size = 4323
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/examples/optimize_query.rs"
+hash = "248c76fab502a53d2d24c54fa7ef3a1e1c86a250d9082bcdd3d9bb12f7cb22f7"
+size = 3693
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/src/analyzer.rs"
+hash = "cffbbb101818aaa64637d1e85ca8a06e456da05392f7236424440f3367808ded"
+size = 14147
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/src/error.rs"
+hash = "1ce71291f778f11e8f131f1dd6d7391ef1ca04d0525463320e8bd42beb2479b3"
+size = 2293
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/src/rewriter.rs"
+hash = "a5f344186e2b4fb1820fb19553684f45241c028f77f635840b993e1ac85e589d"
+size = 19348
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/src/lib.rs"
+hash = "7d67f6e6322b2d223e7bb54a55ced096ad925e6ccd86f70e23695976dd702d6e"
+size = 1618
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/src/cost.rs"
+hash = "1429605e92f591439010fd3dce13bf43a5a9cff032aa83215c7916338f60de55"
+size = 10875
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/src/ast.rs"
+hash = "9690847ad60a96d43047743309f0ce2b3ca69581564d96e8ce90b330864286a1"
+size = 13298
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/src/parser.rs"
+hash = "4b68e9b883acfeeba62a08208bec2037a63d90a23814180259a30a5b044a23f2"
+size = 18920
+language = ""

@@ -1,0 +1,51 @@
+[[repos]]
+path = "/Users/sac/speckit-ralph"
+name = "speckit-ralph"
+priority = 1
+
+[[repos]]
+path = "/Users/sac/open-ontologies"
+name = "open-ontologies"
+priority = 2
+
+[[repos]]
+path = "/Users/sac/capability-map"
+name = "capability-map"
+priority = 3
+
+[[repos]]
+path = "/Users/sac/unibit"
+name = "unibit"
+priority = 4
+
+[[repos]]
+path = "/Users/sac/clap-noun-verb"
+name = "clap-noun-verb"
+priority = 5
+
+[[repos]]
+path = "/Users/sac/mcpp"
+name = "mcpp"
+priority = 6
+
+[[repos]]
+path = "/Users/sac/ostar"
+name = "ostar"
+priority = 7
+
+[[repos]]
+path = "/Users/sac/dteam"
+name = "dteam"
+priority = 8
+
+[[repos]]
+path = "/Users/sac/ggen"
+name = "ggen"
+priority = 9
+max_files = 5000   # cap cold scans; remove after first full scan
+
+[[repos]]
+path = "/Users/sac/wasm4pm"
+name = "wasm4pm"
+priority = 10
+max_files = 5000   # cap cold scans; remove after first full scan

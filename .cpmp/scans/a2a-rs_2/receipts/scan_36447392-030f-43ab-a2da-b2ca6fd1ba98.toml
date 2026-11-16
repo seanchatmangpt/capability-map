@@ -1,0 +1,5495 @@
+id = "36447392-030f-43ab-a2da-b2ca6fd1ba98"
+timestamp = "2026-05-28T05:19:49.805099+00:00"
+root_hash = "7f80fc4c80b978585cd5f5032628c0fd80afc025ad1e7f4adbecf857c0ff0d07"
+file_count = 915
+total_bytes = 9535085
+
+[[files]]
+path = "/Users/sac/a2a-rs/DETERMINISTIC_ORDERER_SUMMARY.md"
+hash = "37fc0d8aff43ead1c06de81ebeffcc225bca62403f847b6a9e5d377852a04c54"
+size = 9324
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/terraform/outputs.tf"
+hash = "d5fa76df283da3d2913d34f1eaf2f9024a62f071783ac9ae49aa0bd84a1fd2da"
+size = 10941
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/terraform/main.tf"
+hash = "a045c6d159b9934cf3b477b7614f14a978974fd7c1a65eff8c34bab02c8f9794"
+size = 21196
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/terraform/terraform.tfvars.prod"
+hash = "be34a9ce9c0de24e13a058bc42bd850fcf9ac4c221f831a3f01f7dfb85be3df4"
+size = 2078
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/terraform/Makefile"
+hash = "4fb82af198d454587950c455468bd71e1c55c150642d937f7fb444ffa75bc217"
+size = 7987
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/terraform/QUICKSTART.md"
+hash = "9f26ab0b0f93f65800363c4faf53413a6cbf522d03a017dfb3a65613083164b7"
+size = 4613
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/terraform/COST_OPTIMIZATION.md"
+hash = "b46ea8a6ab82598cf7cd2fbeabaddae5c5c70a713e58a7a729651433274749ca"
+size = 11657
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/terraform/README.md"
+hash = "cffa4afa4a533f63c32ed3499d35915e0c89ef172bd6a92066b99fefa9aab285"
+size = 17466
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/terraform/INFRASTRUCTURE_OVERVIEW.md"
+hash = "7abcd816b4b9c43a8d5e8e1674cf595a4a902a30567bf9d0c28af5687b19cfd0"
+size = 20854
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/terraform/DEPLOYMENT_GUIDE.md"
+hash = "edba1e14edae1577a5718c45e8614379450980bb4459749954c34d2ff9b5ae3a"
+size = 13433
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/terraform/.gitignore"
+hash = "3491b3b51c32296d945b50302704222a30627c0bddab22f91537c78c30d65a83"
+size = 374
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/terraform/INDEX.md"
+hash = "5a30cf2c524210e439c5b331d38b369f14742d50af6bfc32e9ff2bf91213878f"
+size = 9017
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/terraform/terraform.tfvars.staging"
+hash = "15e5c85409926124cbcd1d3bb7387d9d4c24a22e1772b0a03e3a794a2df4b6b9"
+size = 1089
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/terraform/variables.tf"
+hash = "bfcd1456c60a336119bd3fdb2858c5f6ef2e4b62f8e77f61f7a5a8d1353c102a"
+size = 13905
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/terraform/terraform.tfvars.example"
+hash = "1bb86e250e2a592142c16a27e234bf5eb78833fac3adbf29dd6cab1fb359a89a"
+size = 4634
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/terraform/provider.tf"
+hash = "08aa99d4da71d2c3bbde8605021c08eae236926b0cfbc03a869a2f17b34d6e64"
+size = 1351
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/terraform/terraform.tfvars.dev"
+hash = "03dd3c4e99d46a6b8e56af260fc6da8321034317b061b9709dc19afc97cb0ae7"
+size = 1010
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/IMPLEMENTATION.md"
+hash = "a0500d0d0ce027aa2a8b66b8b34484d747ec4f5c6ec7cec79aafc441e4a90547"
+size = 7091
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/IMPLEMENTATION_CHECKLIST.md"
+hash = "48d45018d8c903234610a30ac7690238a59536997565d0c01966db23ded18942"
+size = 9976
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/Cargo.toml"
+hash = "679c8e3a6ffddf119aacaa0c2f0c3cfb53d31cffe7650115c194f6d7226ade35"
+size = 1832
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/IMPLEMENTATION_SUMMARY.md"
+hash = "4184df17d429b0098995744c62f95191268551c3defb18f1df0759edc81a86ac"
+size = 11925
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/Cargo.lock"
+hash = "f6b6041dcd73b4bf03c93fd3c4210ab5503abce437e0fc6710916886fde1ccc4"
+size = 69810
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/USAGE_REPORTING.md"
+hash = "ce6b715c1f23f85b99aaa26c2beba337d077e6ed5f481f52a5917e678b0eafa0"
+size = 11692
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/README.md"
+hash = "733359e46097e51c9d9c218f0a1bb2b465d5ef564a532c432f7cf097ca323786"
+size = 4098
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/examples/usage_reporting_example.rs"
+hash = "fa3bf429fa53b1f06b235809c5ccdc2d604a421378844245b53b9dda4349b560"
+size = 6859
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/SERVICE_CONTROL_IMPLEMENTATION.md"
+hash = "71b88f97e04eeee53e00e19674e49a65b44e1a18d95797f5b04b2071c53bd7ce"
+size = 14974
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/lib.rs"
+hash = "48fdf3bc9bfbacc5b998c6be812be39f89e1d453d840030492a435cc770d06b4"
+size = 2918
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/adapter/service_control.rs"
+hash = "4c181d9ea24640252b2298dacdd8c1e200ba1ef75943ffc2662f05fd2d7d0687"
+size = 10596
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/adapter/procurement_api.rs"
+hash = "a36c4bb4d9b879911c273531734afa676f9ea2a5780ba8d6244f2eb330337e8a"
+size = 9144
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/adapter/mod.rs"
+hash = "e2b6c062d1b0aa89ab6ee18c6ad44c9c2ed0228a2afb29e66f4c31811b2b232b"
+size = 557
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/adapter/pubsub_consumer.rs"
+hash = "e67e7c451c3042d357dce63757b918f49d9502138fce7c70c7e01803076c0ac8"
+size = 6896
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/main.rs"
+hash = "5ad24c0d20376068c4292b8668746d7f69edd2a911f5267c6fe15773e554b58f"
+size = 7848
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/application/event_handler.rs"
+hash = "4284885063b3a88ea735f0412e66364f3bc8a5586638957f94594b10e576c8e9"
+size = 7311
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/application/service.rs"
+hash = "e00f95d399b842d63c64dee1a2371bcdb67acf7f7d61e47fc8f7ef74e7e572fa"
+size = 1903
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/application/usage_handler.rs"
+hash = "d13aa3214e886223e5840ae53b96a93fddd39ceb5ca02242ccf21c2726a65a92"
+size = 8222
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/application/mod.rs"
+hash = "c8ea014a96cddf98c6a5f7170bd314eaaf92725491925c74e0aca6eeb10b4c73"
+size = 433
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/port/mod.rs"
+hash = "12e2e06dac7c5cf771912ae2aa28e5d3039bb6f14db3b952002a03071939cd10"
+size = 488
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/port/account_approver.rs"
+hash = "7c3ee70dc7a51e03e4e9707c45024e32a4075516a55eb798c2aab974075e449f"
+size = 3273
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/port/usage_reporter.rs"
+hash = "085de075e985b635888ef9478f33babe0469d8aa39be2ecc6a516e6468c55ba6"
+size = 2834
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/port/event_consumer.rs"
+hash = "da7e71673b84f05eca47dd13ffba9322c49406be5bb4809bd6d926e6b2a9179c"
+size = 3214
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/domain/entitlement.rs"
+hash = "e2f330ff0389fe514e7bbbfbf388b1ee41ffb2e2caa4d3734aa4d3e0828544e6"
+size = 6458
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/domain/usage.rs"
+hash = "82c687dbcef8a25bd28cbacc226b8d630df45d14df1f188c4265e70bc0db524f"
+size = 7805
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/domain/mod.rs"
+hash = "71b5cca09765ac305105957beaf7cafe151356b64f3ae0ad0219aedfa8ef183d"
+size = 501
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/Cargo.toml"
+hash = "12969172a500dfd56cebd0d5f6135038655d19c083f8ea4b9ead5cc544f8fd45"
+size = 188
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/CONSTRUCT.md"
+hash = "5466ca15257949a3847b88474c9da5a576caa096b385c18256553d8126b8a06e"
+size = 24595
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/WEBSOCKET_ENHANCEMENTS.md"
+hash = "6b483afa876ee2d7d8e09f249ac131ca635314836c026dd35de352765fe722a8"
+size = 6612
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/STREAMABLE_HTTP_SERVER_CREATED.md"
+hash = "1c1f3677740df40d7807f0058a3e88e4de3fd91cc00e30cba279f5b27cf83947"
+size = 11648
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/Cargo.toml"
+hash = "903789d8d1e78a5b82ebebd181960fcdb36a29b4e6a44cd260e3e76fc5cda9a3"
+size = 5687
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/migrations/002_v030_push_configs.sql"
+hash = "59e942dedb688fac371765c294802477b2ca31872c82b0482b78d9328161476d"
+size = 1310
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/migrations/001_initial_schema_postgres.sql"
+hash = "d7aa23a52faaf50a495a041efa718e8840a4c6cc828f47fb545207910d96e52c"
+size = 2184
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/migrations/002_v030_push_configs_postgres.sql"
+hash = "642c86e8563788a1fca055c523da649a70866a05315a66d9f0ee351706c74822"
+size = 1401
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/migrations/001_initial_schema.sql"
+hash = "7e96c59b5f85f205f81e05cbb3ad32e2fff98f2b514d8071ae5ced02d546420f"
+size = 2092
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/migrations/002_v030_push_configs_mysql.sql"
+hash = "57131810b03d3c87900c0b16857e89e5463e1f48145b962ebd78795cacf1bc77"
+size = 891
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/migrations/001_initial_schema_mysql.sql"
+hash = "8a761774a796288308c93466da1f0c8c9bc7624fbbd7b954099b03a6dff87427"
+size = 1897
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/CHANGELOG.md"
+hash = "413203c6b4474b9b38d06490f0d1aea51158cf8c47b7039ae40ba1a30494148b"
+size = 9108
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/coordinator_test.rs"
+hash = "900ecf0d6a4cc732c94f715d40f323fa6c46265d8139b480f98a1d3f9b72ccc5"
+size = 35733
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/domain_unit_tests.rs"
+hash = "9de2dd19e05a5cf4ad97cd87f708c69a9873fd4261c74ee01d63719076908607"
+size = 25771
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/unit/port/streaming_handler_test.rs"
+hash = "e1fcadcbbfb2713641299b4987f706cb7240104e7d332409c593734e78817df3"
+size = 16545
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/unit/port/task_manager_test.rs"
+hash = "4cec013a7d6f82240077beb13f0e699c1745b1ce86c592de99359d43f1d167a0"
+size = 13978
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/unit/port/message_handler_test.rs"
+hash = "7f086de704a398265a7582bfaae8e0c4c5c8a9a8747cd6adfef2dc6549c2d59f"
+size = 15479
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/unit/port/mod.rs"
+hash = "f9692677041e79f1b727d108849c819b8258e0a204911488f0c249f85ea457d1"
+size = 764
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/unit/port/authenticator_test.rs"
+hash = "693481f2c1ecb56067b6f04e9102e889d7aad4d38bd30403aa4901bcfbb6b416"
+size = 17730
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/unit/port/memory_store_test.rs"
+hash = "5378b9d5ff1b0f9d025ef1434a195dfb57b96231b7559f2c5ab49b5977f624cc"
+size = 24535
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/unit/port/notification_manager_test.rs"
+hash = "adcc8ab1cfda4a7468f2ca0b1c089bce2f85b6498c4fb3dad5e3e5fce499ace1"
+size = 14756
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/unit/domain/mod.rs"
+hash = "47ef5d2519dffa2524e941df69fe1c8d595657cc339facfea4f78510428a845d"
+size = 499
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/crypto_integration_test.rs"
+hash = "549b74dbceeaf9994de610d844044d3a426ada0ab89c926c8c7a6f60785d073f"
+size = 14367
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/websocket_test.rs"
+hash = "844545a0133ea052df326873507bf4266a94bd606e680318ac5035c24291db2a"
+size = 5890
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/websocket_production_test.rs"
+hash = "d7bdb82b5b35bace895740fcb382a4b589254aed4db17b80d9cc59a25db3d08a"
+size = 9572
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/push_notification_crud_test.rs"
+hash = "9424dcd8e3706b5d014ceba1402b040d120f57506e4bd86b62a112f9f4d59eb8"
+size = 12089
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/authenticated_card_test.rs"
+hash = "beba3a17bf635e8837a93417d93a9772983516409f1584329e537f31a837ad0e"
+size = 8345
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/push_notification_test.rs"
+hash = "641c1a398c10e7154aba8fc7dc8b8cb6e403b8edfe821fd1268559b45b812891"
+size = 9366
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/websocket_quick_test.rs"
+hash = "fbff7565a2311a5d59f7428172857ba7863c2a53b7df39bdbe120cb88383c087"
+size = 1072
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/task_list_test.rs"
+hash = "e2695ec5b82e4f4f7c31e175c081d022f0c3bca807c6e7b18fc56d15ae5d9c45"
+size = 17797
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/integration_test.rs"
+hash = "33b98945d9bdc505d6f5e0ee7ed047989d41eb89a1cf58869023361c81d52cd9"
+size = 8331
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/spec_compliance_test.rs"
+hash = "0183e70d6dc59be9ff68256e5fc0b529ae9a1c522f2b57008fda65a47cbc3056"
+size = 37814
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/property_based_test.rs"
+hash = "e3ba9219911dcfe7fca7929473c91177541bf415362e2928950cac5e1dd8d6be"
+size = 16361
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/common/test_handler.rs"
+hash = "683ec20874548c847b1e80ef965cd7cd33e0d82a3140f386d9aa4a3600d2d2cf"
+size = 11629
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/common/mod.rs"
+hash = "3d1ffe9338dd0780e716bec4908e3c6a126bdaee938fdb5abe60a3087021763a"
+size = 118
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/multi_transport_integration_test.rs"
+hash = "1671da719e8e5692df6b81c2644434f10e237e2f3b8cea52f1e7cbd7519d53e5"
+size = 20884
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/auth_integration_tests.rs"
+hash = "b036dd6f1d8b646d1348d3ed722b6c69419c0b3fbddb8cdd2eff165dba74ea1c"
+size = 18890
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/sqlx_storage_test.rs"
+hash = "35373925e4f5da5755fb3487ab37bd32ec79e7a22120a5637fa03b1cdb272a73"
+size = 42956
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/client_v3_methods_test.rs"
+hash = "0967f09c054e4b53379e2c4214faad79b872f358113b861e708b6aced0df969a"
+size = 19272
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/in_memory_storage_v3_test.rs"
+hash = "ca078417000e60cdf969d2c9ac54ea75fe0d5c5fff93ccab063799c2fd09acca"
+size = 25195
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/streaming_events_test.rs"
+hash = "5dfb112fa98975650c8065e23f0f4eee3d5c8b82fdd842e4a11185d1f4726dc0"
+size = 27163
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/v3_request_response_test.rs"
+hash = "64d14be3bda07b48479e4dcf89ab466c826c81a64241458b84f774de4329ba0b"
+size = 19940
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/property_based_test.proptest-regressions"
+hash = "b9b39f5e325f0bfeb8b477fa514e981191ce3bf9762cb6fc3a19a2beb4f4f4ed"
+size = 501
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/all_src_files.txt"
+hash = "8c120077ab5a380baf1e482e757126925ce50ad0770eaf28ab92101fbd028e1a"
+size = 1494
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/docs/POSTGRESQL_MYSQL_SUPPORT.md"
+hash = "5e3f154900de4c379cc4061f7f462f07eb79c781f7dad83022314cfe44073f4c"
+size = 4217
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/docs/SQLx_Storage.md"
+hash = "3f4e7d6a4ddda9731cb0e926154bb67aca61309c60ecedb462337e673abf3661"
+size = 5869
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/README.md"
+hash = "7e68680feab8ce426647049da2328f746e69e76e971a1efdd7f4e1eeeffb1024"
+size = 4297
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/.gitignore"
+hash = "cb43051e103f43408ad06fe1c44cea0492f41d473265615ec4cede6939a4f7e0"
+size = 8
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/openid_connect_demo.rs"
+hash = "002ee03a9a96f52bf49857f47664256a566ea0ab3c77381d1c4e7b37bf33ad6a"
+size = 10499
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/workflow_pattern_checker.rs"
+hash = "650c4c6605fe21271bcd4de6898f1f51c349f5684d57f704cb4df5b5eac8b7a5"
+size = 14696
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/sqlx_storage_demo.rs"
+hash = "d9d25e07f82d04d77a35bc7dd410f163d7b74515648ca1325a01776bf6d0e40f"
+size = 5398
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/receipt_demo.rs"
+hash = "e8c6894b9f8ac8019ea24aa0d9632100329e22c5b50a71fc7f24a9a195e9321a"
+size = 6058
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/receipt_debug.rs"
+hash = "870ec56a32056d02044b2491f937b6088a87f7ef0d946803dedc49c2e9df6f75"
+size = 2619
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/client_examples.rs"
+hash = "b0af562f6ae91a779c04c903b73e85bb00e3e33533968f4dcb46cf1c278c19d5"
+size = 16526
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/http_client_server.rs"
+hash = "b34164650504c0cbd0862e107464182a68ed31f90fd19e79568946c11e3a3d40"
+size = 5453
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/common/simple_agent_handler.rs"
+hash = "6b4352e761b0922e93b2fc83c7da4c377811c25ffbf65fe1a8e6dab3eefa761e"
+size = 11171
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/common/mod.rs"
+hash = "f5e206dac8c6dd2b446777e6b773e1850afd84b4059ba0a8a2f792966f14a1e7"
+size = 116
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/oauth2_client_demo.rs"
+hash = "8997f95d9838ab504e23484a744f298ae77722cd894ce565575df01e63a63195"
+size = 8100
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/builder_patterns.rs"
+hash = "1ae1faf9d6484c182f5b35811a45d8dd61b8edf6a3906cfb4f474de8d1720770"
+size = 4932
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/tps_coordinator.rs"
+hash = "821ed809596594b5407411c8d674951031309cbbb5b02387c1bd13d7e9d04e52"
+size = 10480
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/receipt_integration.rs"
+hash = "306ccb92012c0de87e80a769246dc1ad6186d6d00b64fe9dec275eee68a69d15"
+size = 5657
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/websocket_production.rs"
+hash = "8966851470774ba3e1f13734725ebaf3617dc7a17afe2432975eaeb67efb97ea"
+size = 14180
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/v03_security_example.rs"
+hash = "604a7b1fb1eb2ff6adff5d2e0dd2f0bdef1b3c7ea749497511c8e96726fda2bc"
+size = 7735
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/websocket_client_server.rs"
+hash = "8a64d8c2133ac41fa07705cf9af8239da453798959312160777361a72300dc6c"
+size = 8394
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/auth_demo.rs"
+hash = "0e2d2995d150f5ad81cfaaad306983c730a6d02c45f31585997348fbdc401d4e"
+size = 16214
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/firewall_demo.rs"
+hash = "bf7f064369ad020e46edc5a1b9bf5446fbfaf0f6c44e9fce8068a1766da784cd"
+size = 6419
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/storage_comparison.rs"
+hash = "8fec4580433c5d6e951d6dc222ee7447f07f06d332dd7662b62d841ed0c1027e"
+size = 6700
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/benches/a2a_performance.rs"
+hash = "a29535f760eaa72a40d10ae3ac0521f6ba7ed4692336e712e332438140f02776"
+size = 13399
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/lib.rs"
+hash = "9ca9a715e86f0446373a7a5ea6b43fc427399aedfcc2fa78526b87eef820090e"
+size = 5164
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/websocket/client.rs"
+hash = "5dcb907f58535a36758d3e597334300676cc4591a271c2bfa5a5896f2c6d8888"
+size = 42503
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/websocket/server.rs"
+hash = "92e20b1758f9b69d7869b2de61fb713d6bc7c7257817179de000a17251dd569a"
+size = 15089
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/websocket/mod.rs"
+hash = "b62944df23af5753baf4d2b79173ef8ca3630ebabf05642b7f57f6accc80ca04"
+size = 301
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/mod.rs"
+hash = "f3bedd35ee286f51bec4a8b203d844e0b0827ef9d5f7360e5c28c59284aae82d"
+size = 202
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/http/openapi.rs"
+hash = "45620c54db61143e59a9e785480f63658a895481265b17938cca680fe4f4c0ac"
+size = 22364
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/http/health.rs"
+hash = "10610616cc6af6e0cdc47d0ce0c82b61861cacfadde99a51996db7c05866dcbd"
+size = 12253
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/http/client.rs"
+hash = "da1be16664eacffc8d51dd69f9d6990fdc1c4c8f3f1d5f427fe702894fd63999"
+size = 15026
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/http/server.rs"
+hash = "d33671087522a6333f3e939b970983627ae3063bf22c8cd0fc13e7807615d47d"
+size = 10228
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/http/mod.rs"
+hash = "1c34d0251d369d94de4dac286c2a12c7125544a9c4e2343a659e4f2207534245"
+size = 851
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/http/middleware.rs"
+hash = "5aaf9ceda62043bbe7fc0dc029d794a8799c0019c1c0ecd489cfb31c59df2447"
+size = 17750
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/auth/token_service/tests.rs"
+hash = "eeb2971471fa332f4b4bbddd054c70c980b39625f5d44d42121095bffddf0fc5"
+size = 5700
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/auth/oauth2.rs"
+hash = "9f25aa98bd8e94f711032db0581b3dbb5188833cad143fc275e13abf2ed5d2fe"
+size = 11504
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/auth/authenticator.rs"
+hash = "ddb15bdfc6ed986c05a548c6c17de2fe3c106e311f4d7f21ac4bbedbd38d7947"
+size = 13111
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/auth/endpoints.rs"
+hash = "27cc437135e574b9bb44a93cd2541ad16bceceb860624bba1c1ac1f012cd5b4c"
+size = 12676
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/auth/mod.rs"
+hash = "3b3b7b1b5c74565bcb1774df42c6eb65b5452b1fa7f5dda53bef2add749d0965"
+size = 1156
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/auth/jwt.rs"
+hash = "da1ac17afe1d199aacb7037fd39059c529b4fbee4f6f27a7480aba02be362d35"
+size = 7135
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/auth/token_service.rs"
+hash = "35d02532fedb4dd5e5ecf5e4d88901888fd5d08a741803708335e5405b68d8cb"
+size = 13852
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/business/push_notification_enhanced.rs"
+hash = "fd224a0f5a6a446b205fd7e6130b062b521cbabd9d3926d79aa9ea0d611463c9"
+size = 27140
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/business/enhanced_notification_manager.rs"
+hash = "15367b9f07fbadd20b7b4dcc5ad18689dc5547d8c0e1dd56d77ef7d0dcd287da"
+size = 10330
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/business/agent_info.rs"
+hash = "011e662248d5c1637eb7bcaffff32e58523d24c09994467d1cd72f40e5efba4d"
+size = 12001
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/business/firewall.rs"
+hash = "eae3aa933e5b1364dcd646005ddd879c5f99e418236918cb7dbccfdd52855490"
+size = 14821
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/business/request_processor.rs"
+hash = "0f257893d201da48204c8f8226cb560ecd51b240b894261f3faeb51ad526e2ae"
+size = 17999
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/business/message_handler.rs"
+hash = "e38bada24f12748a8534abfe1794d7c927810e7638265543aed6b0ad106a6a82"
+size = 2769
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/business/mod.rs"
+hash = "b1627b5709f5d6df82dc3f3fb7e2dc2c61dca0fd17dfa474c567f2a1cc2067c4"
+size = 1499
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/business/push_notification_enhanced_tests.rs"
+hash = "2911848f1fbbb7ec959a74b92a9756e5c1e650dac70f5ec7794f27e4f7dc4851"
+size = 16950
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/business/push_notification.rs"
+hash = "3ff4239ebd7f6520f86f3e7c03f7d6b587c80845844edb960c17ff07032b79f0"
+size = 14941
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/storage/sqlx_storage.rs"
+hash = "622d7a917be514c84f3315631d7b481498ef5d25e1082bfd4bcfd7ca30321189"
+size = 42267
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/storage/database_config.rs"
+hash = "9afb7963181da3866432881a22b9b68da0220b2540565964136ac90426bdfaee"
+size = 6677
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/storage/task_storage.rs"
+hash = "0ac98153d4306a9963f4e9edeed206325840aa3c6586f59e156667c4453efabe"
+size = 24863
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/storage/mod.rs"
+hash = "95a58aa74ce6c32e7a2edc34b02958fd3171ccd4860138161ce7405388808f5b"
+size = 420
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/mod.rs"
+hash = "4ff5c10b2b47b58314c44c27bd0977474b1473683ba9cf4dd31d5cce03e44576"
+size = 2271
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/error/client.rs"
+hash = "c5f32eaba9d29e298037d097abd9f1d784b58cc82ded687af11efa1829d740c7"
+size = 4310
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/error/server.rs"
+hash = "46a83148c79ac379d4bdfec6f841bc3399407d4145f6956848b69be06c10c1a7"
+size = 2830
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/error/mod.rs"
+hash = "a409847b33b19cd4abf561267d671806f36b446967819eaffcba981abc16ecd1"
+size = 464
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/observability/mod.rs"
+hash = "27a97548fbd86c079b5a441bbc7dfdb077034850c007fd7636c523777ac3a1a3"
+size = 5525
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/application/json_rpc.rs"
+hash = "ea4da98899b0a148e16e3da7bb4e704e991b8f41ff78e48de5225e84203fb372"
+size = 14059
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/application/mod.rs"
+hash = "deb76944f489ba23dd726f66eb2d11f2465e1c760f19cb3fc1eac7c41e1a2749"
+size = 798
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/application/handlers/message.rs"
+hash = "84cc846e9ec1a9c59f58b9f32bcb9e667c91f850141ec9e620e47d834668b1f4"
+size = 4552
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/application/handlers/notification.rs"
+hash = "268ee4dcacf08861dfcd2059a2f26e039bf31654a2ea10a0fe23aa40d602943d"
+size = 2338
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/application/handlers/task.rs"
+hash = "7867c6262846a0413f0d26a5a2a114e98f4a0d4a03e6bc1d5ee93a18c62d2a2a"
+size = 7678
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/application/handlers/mod.rs"
+hash = "ed0357aa8e438fd6854510e95dd8105cd0fe1f19de376e86d9b0e6891675c89a"
+size = 1078
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/application/handlers/agent.rs"
+hash = "b32ef3d3413a12be728f1045f0ab20c14729861624fc079fb99512e2cea77ed2"
+size = 4743
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/port/memory_store.rs"
+hash = "15f6914d8744a9e9410eedc52f427267eb1d6a3888bf87fc5cadf8017a816cb6"
+size = 5248
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/port/authenticator.rs"
+hash = "444446ac8d135c17fe9ccc8acdc7c294b4368b46694e2594db92862915959709"
+size = 3659
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/port/message_handler.rs"
+hash = "7179ad096ab03f6c824261f47507334655847e4d46a8514ece73117216bdd37d"
+size = 2767
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/port/mod.rs"
+hash = "fa999a8875a6052e04fb9cdd17ff140908cb598939349fd576e23fb80bf6f43a"
+size = 1461
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/port/streaming_handler.rs"
+hash = "8dd6e314767e77be46f655779639e3ef13c001425e2340292778c1207a07ac8f"
+size = 6554
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/port/admission.rs"
+hash = "ef1621e90d6429eb457f0454824bad9a96d7d4e90916a125a10ddf58d9ca0b1c"
+size = 4422
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/port/task_manager.rs"
+hash = "bf7bbd7734f5c319c779b98a0b666b44635d7c501db03648b7a842c351d33b42"
+size = 7316
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/port/notification_manager.rs"
+hash = "7907ea3028f4414e532d1564e7aa76fb5d953782d40f992ba82a549c487c69dd"
+size = 7006
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/core/message.rs"
+hash = "ae0c37beba8c401582c75ef0e52db9bc213b87caaf8c862d9f230d93ce60d7aa"
+size = 17493
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/core/firewall.rs"
+hash = "c387fdf70bd1c432c063fe42b92efb41a6d4549c68674cea6714158910c61262"
+size = 8409
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/core/task.rs"
+hash = "1ab5da03296da04772b5d08869b5a15156b2e62d003f1166880ebcd2c75c07c3"
+size = 20472
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/core/mod.rs"
+hash = "a86b69a1b7211cdfa485570006bb8a9c0cd3158e40524ad7451f5f31867819dc"
+size = 1020
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/core/agent.rs"
+hash = "594b43cd780b0d34910f97895170eff5b78295a82cd3d1306581859797bf1d58"
+size = 26461
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/error.rs"
+hash = "bf5b7e7f110d8eb484e9e844088179f7454599e6b8e97b63def0c02b6f772161"
+size = 4029
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/hooks.rs"
+hash = "b6bddaa86d15983524c2213a4bac78abe323c3d4844e797737cc8fbc28039118"
+size = 7280
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/mod.rs"
+hash = "95a8013d122de429493d4a6da3d1ca8d3cf82bcb31a02e7db81d51e00cf0a6b4"
+size = 1482
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/workflow/patterns.rs"
+hash = "d67c3003bfb255907ee0e282a3d27a4bf0239936cba5ce7db87981dcc6537715"
+size = 40235
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/workflow/README.md"
+hash = "1233ac92f26ac0ea64fafdc5571334ee6ef64d2c832c7ce387b0676086584cdc"
+size = 9809
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/workflow/mod.rs"
+hash = "466b327e32dad032b3667c70b1a0e3b3ec7224ee3996edd82f4ef166916d15ce"
+size = 368
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/tests.rs"
+hash = "3a53fe6f310a77a9d3ce1dd69b1516ab57257bfddf94c19396e4fd837e8150ea"
+size = 1909
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/events/task_events.rs"
+hash = "3ecaed3ff2c69bb1e552434c911a59cadae68ea0b86e6c5b282a1a8906d09f1e"
+size = 1217
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/events/mod.rs"
+hash = "1137eee144dd2f44d661a3235db1dbe9fe35d69f474652464ebc14371529369a"
+size = 142
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/protocols/json_rpc.rs"
+hash = "04d3672e4ee39886ac7204976dbe147a5079b4e4030c6d7168636eb0bed97aff"
+size = 4126
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/protocols/mod.rs"
+hash = "dcdd6798d766453b0e8ccf81a179220ada803d089bb6320e842f4a211c075ec9"
+size = 179
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/validation/mod.rs"
+hash = "3efedc17ee4969c1428f05d129841c351dd0c6cd6e3943666e119ac5f63d4878"
+size = 1489
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/services/client.rs"
+hash = "c76994ac6a4ec35884ed549113c604dd1efe38155737d120f1cc139abb5555a6"
+size = 22647
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/services/firewall.rs"
+hash = "7e2f147501b9a2d4f381b5936e5ce07f535039151520cdcb4467b37a66e8cacc"
+size = 8761
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/services/spr.rs"
+hash = "af7041db57283a25f14dd85a3c72b6a6a4959bed0128612c0fe27b912054cdd1"
+size = 23713
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/services/server.rs"
+hash = "18b78d9d2f9ef6a5696342a1a34e1d02a461575f4d035ea27bcaf0aeced432fb"
+size = 1864
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/services/coordinator.rs"
+hash = "ad4cdae84ca96255d2040594b3003325e080a16af1d5c425361d4c527e2df80e"
+size = 35557
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/services/mod.rs"
+hash = "a8657d285983ce688dc29ddd36a31a00a58ab7a5e3c0ad70ed11711c269e50f3"
+size = 1120
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/services/receipt.rs"
+hash = "a24b9c5669cb5275b88718be791d74f1ffd8f9b1846b8714bd20df479b335345"
+size = 30991
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/IMPLEMENTATION_SUMMARY.md"
+hash = "e902a81bb372438f0ea4c68f3aa0c1974c60f2200e119dc063a5835d86bd7c94"
+size = 1959
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/IMPLEMENTATION_COMPLETE.md"
+hash = "cc8f08bcbf71c01f8e0365958e9a57f8fa6f641b4fa9b146b0708eaf077bd432"
+size = 13506
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/WEBSOCKET_IMPLEMENTATION_SUMMARY.md"
+hash = "9b8ed497b8202b0a78b3bcc8623d41f3fcfae080f97200b6061387ba0f978c3f"
+size = 7089
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/FIREWALL_IMPLEMENTATION_SUMMARY.md"
+hash = "457327ca15376ea288458c322d29a14ddc147d6ad83bb3f93d0139273f6afa64"
+size = 8332
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/KEY_FILES.md"
+hash = "9fc70bb79507fd58e62aa565b64fe77a806a6f98a9905a1d22596ae88c2fefb7"
+size = 11303
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/Cargo.toml"
+hash = "d90b9fe0b2b13846e75b9297653d5f05853c385861b151055b6cef1e9054cb34"
+size = 1325
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/unit/adapter/websocket_client_test.rs"
+hash = "1f2086959b4a41c513dc3756ab4b347ea0fc6ed68f295db5463418e5f0284c5f"
+size = 16344
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/unit/adapter/auth_adapter_test.rs"
+hash = "3099d9cff6fdde58096a6d015bbdb909ac7e4a4011adcbbd080325039d7548fa"
+size = 19743
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/unit/adapter/websocket_server_test.rs"
+hash = "db449e44ebda4420f9ea3883bc636c99d7dc363da94232707c14bd03f061d226"
+size = 21386
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/unit/adapter/README.md"
+hash = "cf811992a544b1f73b77865862a3e9e1e9f4ec3d58e88f56ff03a2f7d8687874"
+size = 5431
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/unit/adapter/mod.rs"
+hash = "73518951213fca02356cce6ae2a7511d68fa47588c84e7f4eb849820f76bae7c"
+size = 502
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/unit/adapter/http_client_test.rs"
+hash = "495d843859dab8f465b60b8bb80b54dd98f6fc6f9ab3985f676349ecc4b8097c"
+size = 27178
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/unit/adapter/http_server_test.rs"
+hash = "e2758200566acc231ff3d376b7ed14ccdb4c2de9fb3151e822db576843973e07"
+size = 17035
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/unit/domain/UNIT_TESTS_SUMMARY.md"
+hash = "a0e1c702fcc91301e11b7f266a0cdd23877ebd7fca3af040b340bf1c11fac06b"
+size = 6781
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/integration/refusal_handling.rs"
+hash = "404add36d8a48817c81419992c87316ccef23c53964c152b2d1950919aafe090"
+size = 10242
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/integration/workflow_execution.rs"
+hash = "d598592e54bcc9d515390f418b8adb53f77bfabceed1cacae2d9d512bbd34684"
+size = 12418
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/integration/lib.rs"
+hash = "4ae47e6861eb90c085ae07f556713a0b3c43771ce4c62e3cd2c68d52c1e4bf74"
+size = 428
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/integration/basic_compilation.rs"
+hash = "0e9180cbef554f1438563a4152e6bcf22aeca13be7067773346ba86ed40552dc"
+size = 8504
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/integration/pipeline_stages.rs"
+hash = "92fe8fe9186626aa9fbb13b1811e0f69443c670fca446aef4a08c37f2f5e7ff8"
+size = 8647
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/integration/end_to_end.rs"
+hash = "05a9ad6f6da5e69e232514ca3ce379298b2e506cc756ddf58da236c933aa5c2f"
+size = 13869
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/integration/common.rs"
+hash = "ffde298c958c27200cb74aeafb82792bea7890ab9f2914da9955f2447773c4c9"
+size = 6413
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/QUICKSTART.md"
+hash = "92c8bbdaa24b036b92de078b9c1e448bfc0d718ecd22c14dac7009a7ec484ee5"
+size = 8443
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/spec/ap2.json"
+hash = "39fac6bcabc63949b7b006f0809971e503ecaa7ec3060f8df6e276c6b23096b0"
+size = 15021
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/spec/events.json"
+hash = "990a0cd0bd4246d994853ac759ef5a96714362663ab5f67bf596b5fbca50bf2e"
+size = 2430
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/spec/CHANGELOG.md"
+hash = "310dde19d6d8c0ef7e07dda26519f3fa47d335668ba7670c69d57f6326f4d993"
+size = 8518
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/spec/errors.json"
+hash = "a3ae2bcf6157811b0cc7efdc81d9dd21066cb9d6c677e90f88872ba572a9c08f"
+size = 10587
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/spec/task.json"
+hash = "83adae69a82c275b5254b3478c8b31e4ac8555297e3684e95d68e0bc7e3586b6"
+size = 4417
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/spec/security.json"
+hash = "be7f3988b8293442d6713c10cbc937f7c0a0ced5363aa7efe36287ddf811620a"
+size = 10029
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/spec/agent.json"
+hash = "7201ecc6ae84047253c961cc7163b87e39729bd17faf45fc23138867005168be"
+size = 13734
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/spec/README.md"
+hash = "aa933a440d50c1fa860476bd87ff7d0aca92b94774029ea85c66fc7f7a64ddb0"
+size = 4866
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/spec/types.ts"
+hash = "877a430c9107fdd4f0994eaba29614873d1174a30a78576cf7e067f7a5a3b322"
+size = 32803
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/spec/jsonrpc.json"
+hash = "ac8168619d6370db6e7a25f772611c6f0b75af5e3f0d1269f479d8d0037c6d2d"
+size = 6192
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/spec/specification.json"
+hash = "2bfa6d4167fb305399c4c0816d4d7d950cbdb1281159f72e2f32ae6af9f77c33"
+size = 112955
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/spec/requests.json"
+hash = "76c4b00ed516325dd7c289ecd105ecaa645b4c684545b25da065d73fda1070cf"
+size = 33547
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/spec/notifications.json"
+hash = "0342cdee0302b409c76ba43241010ee3f6471a232523df454960b4041bf1c049"
+size = 1829
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/spec/message.json"
+hash = "aa9323e481c7ca8c94c6307954168907f72b2cf4bf263932b4d88f7e8c3713b2"
+size = 6609
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ENHANCED_PUSH_NOTIFICATION_TREE.txt"
+hash = "0c3ea1330140ee0e266ee7a923f292316a4cac87a4416761ac77e71c80a0427e"
+size = 3816
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/settings.json"
+hash = "77afe763048a475d953d889eb2323801f956eb5c10daae1dfe18cd9ba41be6c0"
+size = 3184
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/agents/rust-implementer.md"
+hash = "88ae37e134d797f903fc83d8f64d216ecab3f15fd4d79b9b5bb0a2b13b912293"
+size = 2155
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/agents/spec-checker.md"
+hash = "db7de72be9be8a28e7eda4abb6df151f85b9cfcb09e398d2540e0a15060deaa1"
+size = 1357
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/hooks/post-edit.sh"
+hash = "300ded0c82d5882a4407ec99e0df1cb49f8170fadf48a3cb4a52841c99e7dbf7"
+size = 646
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/hooks/enforce-layers.sh"
+hash = "5b311ea3406688cf357a18df7b06cec275ef93c5ee1bd646393eea64838ae807"
+size = 1309
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/hooks/session-init.sh"
+hash = "b5c40956924b330ad583e7421305ed7f61d0f091b5f11871bc6c3c55a3061206"
+size = 578
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/hooks/validate-bash.sh"
+hash = "3a0f9115b8b73deaedbb03971e2def3b76ca583f77ae6ece6f3fdbc713896a11"
+size = 976
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/agent-memory/rust-implementer/mcp-tasks-pattern.md"
+hash = "3a7ce8f21f4980fc30e801bea009bb90da01d3803c6e17020871c4eaa6a338d0"
+size = 2564
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/agent-memory/rust-implementer/artifact-publishing.md"
+hash = "413d6ebb2f557edb41f68c265c069d8ddb10013417e5658955372f8f0c112422"
+size = 11808
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/agent-memory/rust-implementer/audit-logging.md"
+hash = "a6465ab8874a23b47c1814cd1077ed5204a9a20ed5a0931cbde114f668059833"
+size = 10324
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/agent-memory/rust-implementer/sse-streaming.md"
+hash = "4cb40d47b021386a8bf8bda7a75566680a9d7d1f99d9c9f588406e10c0cb3068"
+size = 4068
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/agent-memory/rust-implementer/refusal-engine.md"
+hash = "f040c9c1170c506d46424b6c68d32fe19fd538b5394e89f3b805fa0ad4f1ae45"
+size = 4704
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/agent-memory/rust-implementer/oauth2-pkce.md"
+hash = "e7c5fdd5f253e868461fe77a3d02c3f82e5f581d95bd63e30318c446fbcf5afc"
+size = 7758
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/agent-memory/rust-implementer/MEMORY.md"
+hash = "0712102f920d321fc647a8cf6b7936a26672cdfa1f8b81405b5bf38fccfe68fc"
+size = 12878
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/agent-memory/rust-implementer/receipt-validation.md"
+hash = "528a0fb83da0ce7cca28459d41bbb604f17649e9b6b851cccef378430504ae12"
+size = 1502
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/agent-memory/rust-implementer/metrics.md"
+hash = "8f7568686e0ad3e617a9fb4f03bd483a788b6178abdf729592408875a1233322"
+size = 10722
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/agent-memory/rust-implementer/rate-limiter.md"
+hash = "5aa4a098657e8d7f5fe2ee4664f0f21ec23e5f8f18c672aa071aec02bd37d5fb"
+size = 6985
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/agent-memory/rust-implementer/websocket-transport.md"
+hash = "4d883df49fb3e7318c81c3ab76a07e8b6947fce9c2bbcce645d59d4063caac81"
+size = 8603
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/agent-memory/rust-implementer/redis-cache.md"
+hash = "9ac631b7a3e6950585bfd3a5ceff2b6095f313a014b2d90a7c7e5d17b390118a"
+size = 10747
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/rules/architecture.md"
+hash = "720c4aa666d75873b4a5bca61f619404701815038974f2980f04cd35b8fadcee"
+size = 638
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/rules/domain-layer.md"
+hash = "725aa5112eb7f67bef5a58400211cd1c5536bf53d0daf63bfac535513d0bae47"
+size = 547
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/rules/adapter-layer.md"
+hash = "0af813e0ed20c222b9c58cae1c42e9586d9ec6f117356c891c366db7b0e13be0"
+size = 624
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/rules/port-layer.md"
+hash = "3386e455f067337c45bf6b86efb0beca0a1de456811a46c82690b474b4d777d0"
+size = 533
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/rules/rust-conventions.md"
+hash = "15670c796b368b7ad41ad1e39899c8076a8ff713565ae06ab922666e9421373c"
+size = 570
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/rules/test-conventions.md"
+hash = "bd4cc8070051c2a35787d07ba9243365bdb7445c516f3a8cd3657c3088ec4e81"
+size = 504
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/skills/impl/SKILL.md"
+hash = "f4abdc6800d90ff57dd28a484f07bee0e359c7ea01610677ca3ebb64249c0791"
+size = 3178
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/skills/trace-issue/SKILL.md"
+hash = "4f80f870f2cc81af99a33285312d0b61f301730550c4ccded8316292fc3eaaab"
+size = 1343
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/skills/spec-check/SKILL.md"
+hash = "2c1634558fb762d780534ad5e80a57b1325a125ad098621b8e8a1ddbde69c891"
+size = 4737
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/skills/ci/SKILL.md"
+hash = "61b7adabf4326f2b8685fe4d00c1c7c9f99b86e85e73612b90bf00bc4b612570"
+size = 858
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/skills/ontology/SKILL.md"
+hash = "01b949c604713eac8838bc86ebdb1124e32716151e0a585da47f43b64eb4336a"
+size = 2297
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.claude/skills/construct/SKILL.md"
+hash = "2a6fe860922377eecfa2091ba9b8c341adff88cc881b9b67d7a50ae97e962786"
+size = 1877
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/Cargo.lock"
+hash = "ca5a8f24e6b6f78f35e5942b699ccb00efa89b0d058006152b814b252f82b8ec"
+size = 181627
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/OAUTH2_PKCE_QUICKSTART.md"
+hash = "fe51d5ef7a066301b217c49b5aceb7064d2d01d450601e1b81929d5c2f4953c8"
+size = 11769
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/Cargo.toml"
+hash = "5dae4218bd7326db04aaa91ed462f1ffc26b5d7857336703005c7aeac426f19b"
+size = 920
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/index.html"
+hash = "66a8a275e23fe13bb7329a3411aa0e55bc87cc29c08b51d9441f8e25c5ec1ace"
+size = 412
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/README.md"
+hash = "53539c2c24b7e1d1c230380ce245f7fe04324492c6466edc2b16e659eb75e134"
+size = 4416
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/src/styles.css"
+hash = "f5dd6ac300bebb129920e59822dbaccc1438d01c26b26805a1dc31f8da85e1fc"
+size = 14648
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/src/lib.rs"
+hash = "20a119db0c106be610f92ba23dfe848f054c90d7e993fc98e695cd007954630b"
+size = 2345
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/src/utils/formatters.rs"
+hash = "2abe1534a3fc84391249b8c7e067a82e6a61070bcc9ec92817ec3d4027304135"
+size = 1585
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/src/utils/mod.rs"
+hash = "5df81645d1b971f1fd57b1ad6f92b717b45dc9a874900400e6921f6ee65cb213"
+size = 129
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/src/components/task_viewer.rs"
+hash = "d1805591b5a348ec3d4e996f63dcded2688ee9b6999542edf13c9698a586515a"
+size = 4259
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/src/components/mod.rs"
+hash = "2ff40bfa1c0222e8cf5edaf8486e6d146dfb2a338909ce981161dedd0892cdce"
+size = 173
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/src/components/streaming.rs"
+hash = "dd44cfe28d76115ab05f187aa256e784b3ee2c36c8db204eeabc466f6da93553"
+size = 6860
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/docs/push_notification_implementation_summary.md"
+hash = "d8ad2c0ce15dbd628dd9c8d43c4a99b856c220ded0e5a44ddc8d277b3ce9b860"
+size = 9769
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/docs/push_notification_delivery.md"
+hash = "7bf28192470ebfd816d75c5ff822f671b758f971921a7d5bb6f28fe757bb3be5"
+size = 14005
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/docs/IMPLEMENTATION_COMPLETE.md"
+hash = "c0e4c03a0cd7fe672eda14ead3706630f869c7d37caa6a187f870e25832c7c80"
+size = 10372
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/docs/TPS_COORDINATOR.md"
+hash = "910611ba994a332b9ad2c8476787db67e18afa926157fb8deb982b7310fa12e4"
+size = 14604
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/docs/websocket-production-guide.md"
+hash = "0148494d6ce5447e77677d3ae5589a34bcc1611235186107f3ac11b2082fa433"
+size = 13495
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/docs/PARADIGM-SHIFT.md"
+hash = "38fc93efe4252d65740e546129b3c4fb483fba48fd9e61e85eedde509e3762b1"
+size = 29449
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/docs/TPS-MAPPING.md"
+hash = "4cc91f6d292794d44dec8ed2a89d292eb325444ad30887bf159a0908412588d0"
+size = 22322
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/docs/coordinator-implementation-summary.md"
+hash = "1c080dc47db6b318fae59eb8de296ab57f8f53b2104b16fcd768090c7310fda7"
+size = 10007
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/docs/HTTP_SERVER_FEATURES.md"
+hash = "fab3c2e7778491e4e1603c112832abdae5b10de2cf86bde951dd7d954a6fce9b"
+size = 9315
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-differ/Cargo.toml"
+hash = "0c44fb8581cdeb6a4b623ad36cc0d5b0d41fb0bba5458877199e8185c714e5dd"
+size = 778
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/README.md"
+hash = "b3cb4fa3549bd015560064f7bbbb7f83312761a66347c508cdbe5a820b7f9fb0"
+size = 12192
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/CLIENT_ENHANCEMENT_SUMMARY.md"
+hash = "9a764bfb8a0dc6b8fe310ae597dad1a6713700816b7383f7288eeafc9c07ce4e"
+size = 12525
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen/ggen.toml"
+hash = "96a45a065dda9c6c0d126581400378376a30b3cdb087eb3b1ca8b1a1d91bf515"
+size = 17167
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen/ontology/a2a-message.ttl"
+hash = "7e374002938757035947952bfe880ffb733d2f3d5995755a9211f6858d9b790d"
+size = 16330
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen/ontology/a2a-task.ttl"
+hash = "d06f8a9ad26c0e38d3afdea9931a9762680c3b95cf503849f9240bd7f66429d1"
+size = 11969
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen/ontology/a2a-agent.ttl"
+hash = "1624ada06fb4e8a72531f946a82cab197ed29b5c6290cff7aebfc724a09883e5"
+size = 17696
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen/ontology/a2a-schema.ttl"
+hash = "660b66a8af4f36c7810b97e4d6f35a9a25803b6b19535584e6dfdc5a5ab21b78"
+size = 37501
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen/ontology/a2a-requests.ttl"
+hash = "dcc546ebd773ba7daa6a678e9b0b731100cec1980eaeb07a9e944c506681e437"
+size = 35252
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen/ontology/a2a-events-errors.ttl"
+hash = "46f56ea6341c7389f4c53ca68596f6398ef533df1c1940185c43aa161c96b139"
+size = 12612
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen/templates/rust-errors.tera"
+hash = "bec1385a2f47e8bc223d44e8937436ae708fc0d34426c2c92ea2665c003b53b7"
+size = 7375
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen/templates/rust-port-traits.tera"
+hash = "a19dce8a61fc970fd0876ae5d3f20f17f6a2548eaab2db1659d8262eb1de4632"
+size = 11089
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen/templates/rust-validation.tera"
+hash = "ef53339a0a7167bed9ae072af04208afacbc3c9bddcc79d6f7be1008f2b55e54"
+size = 17930
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen/templates/rust-domain-structs.tera"
+hash = "5df358fa6c6e5f2bac0419b35f1e56baefcf52e5733725e9971d561f66cc75e4"
+size = 12924
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen/templates/rust-lib-exports.tera"
+hash = "5fc627fc3368c46db6baf3e1fb35ad6aff5f5b48e62d949097f1b08d54f359fc"
+size = 3008
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen/templates/rust-enums.tera"
+hash = "d58a9afb1827201d15a98f4eac87cc785cda2b19b1a409e7435eaf0b3fbbb552"
+size = 8753
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen/templates/rust-mod.tera"
+hash = "b5a46ff050e7a8b5a8524ff817a7ead90e1a72d94f80d85d8f28db0a7eec25de"
+size = 1739
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/FIREWALL.md"
+hash = "5c3c2becdf83a46bd4efc1412f60d701375b9575980dc1f504137bde087d4f77"
+size = 9662
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.gitignore"
+hash = "519818b8076a1819f053c176968b1a8ab90d176358c620a7c5fad924ac5b3d19"
+size = 163
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/OSIRIS_MARKETPLACE_SUMMARY.md"
+hash = "75a10a66bd403fca7291628abc38ef9a75c8785f806e7969e7f76cb97a44625a"
+size = 13763
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/examples/push_notification_enhanced_demo.rs"
+hash = "2c5882d631469698579a69a16043ad7ba13400d2b8f26c8fd5f356db7a7d884c"
+size = 8675
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/examples/README.md"
+hash = "ebfaa908f593acad527d80ca86cb810e62a0729bc175f11bf8bed4246e3132dd"
+size = 1254
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/examples/production_http_server.rs"
+hash = "77b5786b69ac53c8d8c41dd14e292561192cbb16f033f896387475c446909e0c"
+size = 6301
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-ap2/Cargo.toml"
+hash = "28297db15cae380e958ad85156c2abbc098a108eddbc95c2302d9a5df93caee6"
+size = 78
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-ap2/AP2_IMPLEMENTATION_PLAN.md"
+hash = "16e5a366dc97516a7f153bb1c430e85e700dea8693374d3d0518cad731ce03d3"
+size = 30692
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-ap2/src/main.rs"
+hash = "fb5ce9dcd79490ba25a70004070b11e62e7fca85c1f650cb443e4dd045bc9fd9"
+size = 45
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/IMPLEMENTATION.md"
+hash = "61a2cbf43a2b2e5cefa32dbdd00e1d4aadbc415d7b55ba8dd417caf6d9c5f212"
+size = 12774
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/Cargo.toml"
+hash = "6ebb4219ed453e5d56b655a238cb8bfd001a5edda8c1c8e389e7687f700a2e40"
+size = 552
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/README.md"
+hash = "a8bd113a855772b3ef5858aa9357dbcdf910a7994f40c7ef44c66139192881bd"
+size = 4323
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/examples/optimize_query.rs"
+hash = "248c76fab502a53d2d24c54fa7ef3a1e1c86a250d9082bcdd3d9bb12f7cb22f7"
+size = 3693
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/src/analyzer.rs"
+hash = "cffbbb101818aaa64637d1e85ca8a06e456da05392f7236424440f3367808ded"
+size = 14147
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/src/error.rs"
+hash = "1ce71291f778f11e8f131f1dd6d7391ef1ca04d0525463320e8bd42beb2479b3"
+size = 2293
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/src/rewriter.rs"
+hash = "a5f344186e2b4fb1820fb19553684f45241c028f77f635840b993e1ac85e589d"
+size = 19348
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/src/lib.rs"
+hash = "7d67f6e6322b2d223e7bb54a55ced096ad925e6ccd86f70e23695976dd702d6e"
+size = 1618
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/src/cost.rs"
+hash = "1429605e92f591439010fd3dce13bf43a5a9cff032aa83215c7916338f60de55"
+size = 10875
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/src/ast.rs"
+hash = "9690847ad60a96d43047743309f0ce2b3ca69581564d96e8ce90b330864286a1"
+size = 13298
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-optimizer/src/parser.rs"
+hash = "4b68e9b883acfeeba62a08208bec2037a63d90a23814180259a30a5b044a23f2"
+size = 18920
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.github/workflows/rust.yml"
+hash = "239275326e5f32cb5b9e6d6f147948cdd9763b49d58030e860a412e84a2d91e3"
+size = 3035
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-validator/Cargo.toml"
+hash = "c95bbdf493dcc1250a79ef2528909b32cee2b927fa1d1bb9cafaae434396bbe9"
+size = 670
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-validator/src/error.rs"
+hash = "7b37300d898abd14dbf87e9a715dbe540965af3169d02a040e2f49b8800d7133"
+size = 3842
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/FILE_PATHS.md"
+hash = "3cf93456ff7bf24f5d87d962a85d35a3d6b888dd6d96c78ee54e3fe07f80a0e4"
+size = 2279
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/Cargo.toml"
+hash = "000ce48d418e3607fdbb1665a790e0800add4200d0bb5cf10c85bc9b2ef09e63"
+size = 2779
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/AUDIT_LOGGING.md"
+hash = "cd5100b5ab3969bd23af179bd9c94640cc9ee7c65de92f5c0fdc276713de1102"
+size = 13744
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/WORKFLOW_KERNEL.md"
+hash = "bcaa6fb52d41fa615e47bfe2f9345572b311e72112ea4af1790d67a76aec142a"
+size = 12558
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/IMPLEMENTATION_SUMMARY.md"
+hash = "51a54cd95e80bde3995c231b887dde11060c5d18f1c8c0934bbbd6adf4800f73"
+size = 11028
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/WORKFLOW_STORE_QUICK_START.md"
+hash = "79736d58a3a37446eea4a5b553abaab59fed014a4c2b73d444682774913c9bfe"
+size = 8638
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/Q_INVARIANT_VERIFIER.md"
+hash = "1333d6abe8b7ba1120af9e2205d7c7692f40c4873b7a5e1867223bee40b26eb6"
+size = 12597
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/BOUNDED_WRITER.md"
+hash = "d6bb8354377c8efb593f754a00845fd48c2f89a41bc7d8d572c295e7e3dd2db8"
+size = 8225
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/docs/CIRCUIT_BREAKER.md"
+hash = "7b0b6c7b4cca4a844316678d1acdba8531f44693171ef69fd51d84293207fa93"
+size = 9381
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/docs/GRPC_TRANSPORT.md"
+hash = "16460c855328fde86e76bf1982e678da209d8508f41e3108d9cae0b6262eb5b2"
+size = 8977
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/docs/VAN_DER_AALST_PATTERNS_21_30.md"
+hash = "c8da6922cfc13f20c667a81743ef80158c3e08209578aff0a86420964afcacfb"
+size = 14279
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/docs/VAN_DER_AALST_PATTERNS_10_20.md"
+hash = "c6f514c20f568236b06b3f13b261c916a6266833858b6cd2ab3f3721889d7532"
+size = 16015
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/docs/PATTERNS_10_20_IMPLEMENTATION_GUIDE.md"
+hash = "503bcc5c7e259358d8fc2530e733ee897ac9cef3979cc0828b2907c4ea0eea47"
+size = 17111
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/docs/WORKFLOW_PERSISTENCE.md"
+hash = "79bc7b8bc24a0521359008de06c0e407ecb361870f35977a6261aff45a1a5772"
+size = 12286
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/A2A_ORCHESTRATOR.md"
+hash = "046743dd4e8def8057c1a97df90f211d792eb44e3657f2e0761c84b750431b54"
+size = 11681
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/RECEIPTS.md"
+hash = "0e75180a217780cd16d20f827c7027472401b621d2aeb4a5a80a133641ff9e3f"
+size = 8803
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/PATTERNS_10_20_INDEX.md"
+hash = "988c53ac6cd942606d2aaeba06a4f744a1dbb9e92cdc56694dbeccf4bd92e139"
+size = 10822
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/examples/bounded_writer_example.rs"
+hash = "823f4255bd6364fb7dcd67a06e08624ac9dc4daee00e942c686953c9f6fc6532"
+size = 5393
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/examples/receipt_demo.rs"
+hash = "5327100066c13c544c1b31a64ca25fd0e5c78b7fea9244406089fdb541cf009f"
+size = 5474
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/examples/packet_verification.rs"
+hash = "29f76fb1be9b2688201f5b70c33dfe9cd25ef19c198181d0396afab953f2a4a5"
+size = 9039
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/examples/merkle_receipt_storage.rs"
+hash = "ea5818101837bcba047b92677fe96d038636b150065c7f234b8e1034f1d6a513"
+size = 6890
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/examples/q_invariant_demo.rs"
+hash = "e338b9db82af0ef7ab146e17c53eefc81c7dcb60296a799bfb20de90b77f0953"
+size = 9596
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/examples/grpc_transport_demo.rs"
+hash = "649c68f8f2a56329e108c05a47c1232c2075df1626ced8b2a421b405e2b3d94e"
+size = 7898
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/examples/workflow_dsl_full_example.rs"
+hash = "93c275f8fafc5d0ea3573dd33c84576d610e136e2d7f9f06e7228408b191f61d"
+size = 26891
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/examples/workflow_json_parser.rs"
+hash = "a13009e62084eac0992594cf6dc1896c5633d0b718bacbac449e0c92fa2fb599"
+size = 15290
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/WORKFLOW_PATTERNS_SUMMARY.md"
+hash = "1e7df07d4da906bb1c3959e1fc8ab671259eeda0516ac8bfbec6195c9eabdb6a"
+size = 10248
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/WORKFLOW_PERSISTENCE_IMPLEMENTATION.md"
+hash = "bc9eb2802c15f3f8c38d0809a1388e29ed6c6cad36e490628fe28e3f78f27020"
+size = 14502
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/HTTP_HANDLERS.md"
+hash = "bc0b559f3b4332f2ae2c02d1c5bd3da525694a5cac2012277f93676887e733c2"
+size = 8056
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/QUICK_START.md"
+hash = "0ac09d56b2443e5b2aa38fcf6675818edb55b1b1c40aba28d78f9f0c5c6140e8"
+size = 11014
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/IMPLEMENTATION_COMPLETE.txt"
+hash = "ca7579647e352f2886d3236e3e81c8ec51fbabeb3a729888b165b4ad1f284bea"
+size = 15326
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/lib.rs"
+hash = "5ced2014c77597ae3862e808801a4df09501c755388ce36e2036c573a6a06c21"
+size = 8184
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/workspace_publisher.rs"
+hash = "7e89e6d59ea3d42500e8c3c2b976aeab8241520a6bdb9ed638667374239774dc"
+size = 21589
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/gcs_receipt_storage.rs"
+hash = "7b4b2a1956bcd1762402138c5365187e1701dbee32aafb62d7f721f31ba1dc19"
+size = 14788
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/workflow_kernel.rs.bak"
+hash = "27537449eaad73d65aaa2187631a11eeba3ed0d7863832948c03c88f239f5f8e"
+size = 141396
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/receipt_storage.rs"
+hash = "a44d8661ac3365d03875af9ff533561a9a74322b244cbd188546587646c4ea57"
+size = 15846
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/kms_signer.rs"
+hash = "764e2b6fc3a167c50824d6502bd546e08800c9797f53d45244eb8b77ebd94acd"
+size = 8804
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/workflow_persistence.rs"
+hash = "654356b7f0aec49df3096b121ebe0a6aa079c4a6639fd916d19629f3ad467b49"
+size = 24536
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/workflow_kernel.rs.bak2"
+hash = "27537449eaad73d65aaa2187631a11eeba3ed0d7863832948c03c88f239f5f8e"
+size = 141396
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/receipt_builder.rs"
+hash = "452c85499932cc6b9460a35afbcba768052b7f1f77a8e597266d392e50065008"
+size = 11293
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/a2a_orchestrator.rs"
+hash = "4bcefa5bf488a601d40aedbeed0ff8ed545f295c89aeb68b77bec648076c7432"
+size = 21237
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/cloud_tasks_queue.rs"
+hash = "4406a31155745683d54c3e7a390e1924eabf98ee859fc991310683fc10c23110"
+size = 19044
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/backup.rs"
+hash = "aa6c480e0016a7d24dd16acabf3a2b295507c67655f86839a7b080183c8f7d7c"
+size = 20127
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/mod.rs"
+hash = "1067575c4ba9e6642a54704270704bf70b8a5867ae19c273e369995098afde3a"
+size = 2940
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/bpmn_compiler.rs"
+hash = "9fc335ef0b66e9d91e36e0a60339585af68ba67b2e6d5dd98502c65b6aea4e99"
+size = 31999
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/in_memory_writer.rs"
+hash = "444e907f1d931c6212373e06b8fa0c68385d273a863b3b2f2b960d47aff04b82"
+size = 7316
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/q_invariant_verifier.rs"
+hash = "d46139a49ed7c3c60d160d2922e61ee886f6aafab8397ed1ecf22b96d0cc9a05"
+size = 21171
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/persistent_merkle_storage.rs"
+hash = "65306880c308d1b2e2207331b93a5eac544c274e466faf1c352654509a7f99fd"
+size = 14308
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/h_guard_evaluator.rs"
+hash = "6bd1d283dca4d8ac798a295d22ade2e60bc72cb0336f0241b016a8b18eb4f00e"
+size = 15056
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/lambda_orderer.rs"
+hash = "53f185b4416dbdabcb529f6c97a8ac5904334040173962118c50b9b62a354ec4"
+size = 12111
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/grpc_transport.rs"
+hash = "bb49c72aa1360d3c84dbd4ade8f221adcbcdb4fb41a2ffbcbf82ad5990f84795"
+size = 21982
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/construct8_writer.rs"
+hash = "5f72df5e2139aaa1334f65d65f699617e3d6df7c193427339f0be4136630dfc5"
+size = 14074
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/spanner_state_store.rs"
+hash = "1f0ef9e641bcf997be50ebcef8cde448f654e5bce4a0479b4438757b2a13901b"
+size = 20551
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/workflow_kernel.rs"
+hash = "dc7103c165fc36ccb8312455b2b7378241e5a5c5290aa48a85e270b18d2f73a5"
+size = 138810
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/in_memory_merkle_storage.rs"
+hash = "4474c4efa543043c6174de2f54d3c46f5300744b4632c07f5d0a9f9a712e6216"
+size = 12288
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/circuit_breaker.rs"
+hash = "ab336c3d91133db6d89a30a76ff26e5d85bffa3b6e335e4832ced0263392043f"
+size = 20284
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/audit_logger.rs"
+hash = "57e92841030908da3d21ace00d461e0f3ee00309e87eca920b6206ea30e98a7e"
+size = 21986
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/secret_manager.rs"
+hash = "3054089d26832df219f09d7affe0b3651b5bcc7b66e7d3610380d66b4f041fdb"
+size = 25007
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/sigma_type_checker.rs"
+hash = "fede92bc146cf223822f39c504e8676e7eca69356a888310849e85c123e6cb07"
+size = 9253
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/adapter/firestore_state_store.rs"
+hash = "8b5aaf810fc8e84ebeb939288471ef22e8368268d85baa3ae3eff30d7c716a54"
+size = 24333
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/main.rs"
+hash = "991f8dd4869c6b5c90688006f76d3dcedd6dfb25e0e1056d3988a8f3353ade28"
+size = 2271
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/application/http_handlers.rs"
+hash = "3c42f36b9be29de4c3b8741e46432f0352171f1ed8cc1b5852f638a77b73fe20"
+size = 16948
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/application/compiler.rs"
+hash = "a78130ce1d41873cab0532536f7860650cc6770bddda418ae1b27c42c4afd6aa"
+size = 6504
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/application/mod.rs"
+hash = "b1cff80eecc6f68b02b8f1c0f57ac74a02b453be1577ba55298992ccf55f83e8"
+size = 571
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/invariant_verifier.rs"
+hash = "e87e0122cbc2ec16eaa8522fad5d30c0530109050ab445d5d80ee660c2c3c065"
+size = 5687
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/receipt_builder.rs"
+hash = "2821a8d564c465e9a3ee2559faeac8eb20575c7415a7cc4edd9a7491d0dfe854"
+size = 8600
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/queue_adapter.rs"
+hash = "05ebec3c6d82db4f9600d4122033aef340a24fef1c841c6087c83a14ddc2da34"
+size = 10933
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/workflow_store.rs"
+hash = "11d8942b72bf40156e29e0b4fe536c5e8907de0b4b0f20bec877b843c0e581be"
+size = 8115
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/a2a_orchestrator.rs"
+hash = "43775e7a3f9773142c5b717048ad0ebb3f8c1bc5f35bf707e7a33cce01134828"
+size = 7720
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/type_checker.rs"
+hash = "685e11cf8c6301cf0b83ed67aaba9950fcbdc7d895cc8b2a01db288fa26b201f"
+size = 1509
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/transport.rs"
+hash = "d7fcd801da4b9f7ece702200811ff5d421a40af369c461cda3a9d98d1a6b16f5"
+size = 11292
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/merkle_storage.rs"
+hash = "5b636a3637bc4f20c423ee7cfb4bd1b63da9bc81285f3e7de0019ca4dae26cbd"
+size = 8030
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/guard_evaluator.rs"
+hash = "c637212e20e843339ca952c76cf0554b5659e324724cd17a78812a2c1960b2f4"
+size = 1637
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/secret_store.rs"
+hash = "55ce194d75bb95177c25bc1dddb604a5a03eeaceb51d7930b02d09ec842fa66f"
+size = 11937
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/backup.rs"
+hash = "4cd003c54e6fb24892c53774e37beb3f443aada5eb522b297df641875a507162"
+size = 6822
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/audit_log.rs"
+hash = "4b06f6b350e506b937b82ea66c5f64ba647ccaa8492a6e4e3b121c57ef8aa846"
+size = 5947
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/artifact_publisher.rs"
+hash = "15c8887746c917e3d2651e7f41b64a689cd347bdf32846c712e60e49602b3fc7"
+size = 5817
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/mod.rs"
+hash = "2d7f992cd1fb1b4652b6ad0a20dd33cc70aa9e59d3763e5894822afb9d489b54"
+size = 2238
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/bounded_writer.rs"
+hash = "8a3163bd6d74145d68d4a197e379cc304a0f08499e55654ae7903d5b2ce14e9d"
+size = 4293
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/dsl_compiler.rs"
+hash = "a6a8f62b38b3e25a5a660899997e9b257f2f5c2fd43a34462fca121ad04bfcf8"
+size = 4543
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/workflow_kernel.rs"
+hash = "3b178b8a27ad54017b5bc8e5c33d8676f7dbcf1dc01620c01f0bb6bb9078b004"
+size = 14700
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/orderer.rs"
+hash = "d2a036235202fef9a1ac1f0de9babd8923946989f046c7af0d036bd06559cff6"
+size = 3980
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/port/circuit_breaker.rs"
+hash = "fcf85032af01dfb5464ae7ac8d59d253f8e5b4632f1760ba799fbd0fb897b10a"
+size = 6265
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/operation.rs"
+hash = "f11e52f7e068697ad8377da6032dcfa4dbaaddb5082124aa489dfba1514b421a"
+size = 4239
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/types.rs"
+hash = "025f7b5be7cbc07c3699031a703443d2b71def83f9acd0d188fc0b84cbe8b07c"
+size = 12365
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/job.rs"
+hash = "d0b556ee0681b76b1cad58105f741dcd2013ba38f99b0c96b4627c3b09cd51e3"
+size = 11976
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/artifact.rs"
+hash = "fc47773cfd55bbb2379637495424d91d8f90e1d446f7075e864b60702737f0a1"
+size = 15075
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/error.rs"
+hash = "a703d83b227d4e3f73b6e511180c25884fa3c62670ba6bd49c082c450946d441"
+size = 2551
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/audit.rs"
+hash = "f7f0822ffbe2bae1627512049b5ce26259958a336ca43821c817eef642e14333"
+size = 16179
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/patch.rs"
+hash = "15d0266e677856740af42a75258a0e2b502a507bc60db0fa994228ea300ca919"
+size = 5153
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/backup.rs"
+hash = "a3e6443af2ce48255e5112234b7c409a7dafacb5d7a55c8500f6a46dae100cb0"
+size = 9762
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/dsl.rs"
+hash = "e2fe70da654c3e1e9f4ef4d2cc894f639d39007a33f6574994e023262c4c93ad"
+size = 13722
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/mod.rs"
+hash = "e4e12035895e789a60a653f25a852ce99a001edfe61258a03f0bcfb9dd1a0ce0"
+size = 1850
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/invariants.rs"
+hash = "5bee433c82f119f4a21e6e8f05d3d63a5d42cf6d5b7ef941fa2849382555c7d2"
+size = 11212
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/workflow.rs"
+hash = "435731f1e37cc1f56b24b43ee1cb2b95325a22847721b0e71dc62af656e38875"
+size = 23923
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/triple.rs"
+hash = "65e2d4d03553b0a4a265ad3d57b5e8c971000e9afeb69adc4b2a0dee9edc1e1d"
+size = 1596
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/a2a_orchestration.rs"
+hash = "2eb92089e93067c07ba54767c8b01aa2b92b480d52f2e3048b3f0560df7eef75"
+size = 17071
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/receipt.rs"
+hash = "3eae5988573c1e8cd2fad2db60c9b505a66181b962fac1d202b59b42b624921c"
+size = 11678
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-compiler/src/domain/merkle_tree.rs"
+hash = "15a26ecbdbc463c9320cf5ce55812db035aa7e144602efcd31d1ca650bbda016"
+size = 17223
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/OTEL_README.md"
+hash = "f6a0f9d0722587a98540f8fdcdab3de6c7578801ea4b274712de0eac97f5b8b6"
+size = 11305
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/Cargo.toml"
+hash = "1b22876534a820cf911451ba10e9076ee3c1a9be59426e6a30fa9f96edacfd64"
+size = 3031
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/PACKET_NORMALIZER.md"
+hash = "841d109c4d6a56b8ff6c80df9b1a5a263beb9dc9bd35cb5631205cae48c2f88a"
+size = 5037
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/AUTH_GATE_IMPLEMENTATION.md"
+hash = "20e83b1d80bfdace33649b54ba921a7890f87e55e052911fa7124867d97cadea"
+size = 12369
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/AUTH_GATE.md"
+hash = "543a45339c9fd44aaf2e57e7aee950cbfb5536ab9f9d1e96280e6bedfc1a4b06"
+size = 9839
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/docs/OTEL_INTEGRATION.md"
+hash = "a9defd0007d5c8b5ad7b5b2d9101d912eaa693dcacd5b7a64f643627f56307c4"
+size = 11637
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/docs/WEBSOCKET_TRANSPORT.md"
+hash = "790864eb551c0e723f753220c247f3bb0c8af6dd87df3862116d969e080633ea"
+size = 9494
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/docs/OAUTH2_PKCE.md"
+hash = "50c04a0c93631f2fe68b5b9bd2ea1d067ff84e0054aab3e1752c14194d0264c4"
+size = 11645
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/docs/METRICS.md"
+hash = "6cb8a95f5701d74e65003f231ba1b80bb4123bf3d198bfd682b9a36ab109d031"
+size = 8962
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/docs/RATE_LIMITER.md"
+hash = "bb5eb93ba680be0144e49746d1443b83dea12df9e4e4c1ae5d328d506cb3aba3"
+size = 9417
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/docs/REDIS_CACHE_GUIDE.md"
+hash = "a1f90b0f1c3ce2f8a1a8bdd7fbb6363ffd7d6befc8ba36a65bdc300a14f58bb2"
+size = 13086
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/examples/otel_tracing_demo.rs"
+hash = "e9e02392e872ab645ad287106b4046bd6ee621a0bf392f490687fc643489df81"
+size = 6990
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/examples/wip_analytics_demo.rs"
+hash = "3015789864f16095f79f8f2522b504f7668513e3cc7330868410a3f448fb52fa"
+size = 10203
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/examples/rate_limiter_demo.rs"
+hash = "396c5c5dbbcd7a9ac5605321cde51107fbc2fe4e3ff0ff9e8b34c8b00f34e453"
+size = 7614
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/examples/oauth2_pkce_flow.rs"
+hash = "d56caae7aa38594cedd24b7d21a1cacf8563ed962b3e29f9ba22a6a300b25d5b"
+size = 7766
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/examples/auth_gate_demo.rs"
+hash = "8ee443295826aae7290049a7c70fb01a245445f6b9719c933d534d202a157065"
+size = 5164
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/examples/unified_protocol_server.rs"
+hash = "2e48124c8b3bd2d3abe65ad15ced872064ca90cd92e965f1060d7a74173489ef"
+size = 9881
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/examples/wip_gate_demo.rs"
+hash = "297c09b0f046ddb431676644c1cee556af8ee8d84c2d6d9b43f3097bb3224138"
+size = 2510
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/examples/redis_cache_demo.rs"
+hash = "277a4ed48d7ed7b3ba13a52a77bb930054a7012f034b8c4bfbd1f79a437eb9fe"
+size = 7297
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/examples/websocket_transport.rs"
+hash = "0fa7db73d15ee82f717eef8586ac01bfd58b68bd2ed1b1f91fcdfca4d6515657"
+size = 4881
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/examples/unified_client_demo.rs"
+hash = "d41904372bb755fce781b1131063e067b775fa42a43a5d7a39596df2f3a00099"
+size = 7040
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/examples/metrics_integration_demo.rs"
+hash = "0fba00f91be425280eafb7c9fc161e2e07c57386e79bfb52c7faf712a8179ccc"
+size = 4658
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/examples/multi_tenant_demo.rs"
+hash = "1f51e7c990f2a6e598568b2a11465c44b6884b36716a6ed84807b3b975a57b9d"
+size = 12834
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/METRICS_IMPLEMENTATION.md"
+hash = "8faffc2b763af71d02fbb1bb84eb7d0e0f586e6531f625b130dd652dbc9de3aa"
+size = 10496
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/lib.rs"
+hash = "f52e4917ea5bc09c4d8d6eff3c90b699463a326c3de7169f929329eaa8dd2be5"
+size = 3560
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/rate_limiter.rs"
+hash = "c0cdac5d8bfaf2e28fa38e540ad6268722fc42c5037f09f8318495c2027ef2c0"
+size = 17620
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/cache.rs"
+hash = "6c721e82f1bd9c165be43b23fdcff9c682e11035478e16d35b6af93ee78b25f6"
+size = 14997
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/workspace_normalizer.rs"
+hash = "c4b41ea2a01c211d2085523328fc947cb5183895f1e2e4908ca3eaa06124f4da"
+size = 21233
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/dynamic_policy_engine.rs"
+hash = "c41f5ab6259dff6f676a74a3b39dbe352e8013638f9c10142c5a003d47beaccd"
+size = 18848
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/hierarchical_auth_adapter.rs"
+hash = "375d129629b3be6f6fb601e367f3c69b6ddafdf086286d79651cdb39954e4ba0"
+size = 10540
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/bq_telemetry.rs"
+hash = "d4ae906eed51401c80c74880ed6ca78315fee0b1ba507560cd16222d2dea057e"
+size = 20979
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/tracing.rs"
+hash = "7366109440c200f1a50a38e0b910326b76236354c6c6bc88f7d436f3430abc90"
+size = 24576
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/metrics.rs"
+hash = "602e48db34f61e95530a1e63311e65741ca11d9aa0b6337d7d70c3597e54475f"
+size = 14305
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/mod.rs"
+hash = "18c118455c349d91aeb4050d8ec9191050adfbe53cdccb7e4911e1417455cd40"
+size = 2050
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/websocket.rs"
+hash = "f7967c814152ea9bb6b79a84372be85497cdcc0e55fb72a06f0ae9539cb4bd4d"
+size = 15669
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/kanban_wip.rs"
+hash = "7a3718ddfbe256b882f8e3ed692016cdc524d583a8ab5a88a6c7735d2d0bd750"
+size = 9918
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/auth_gate.rs"
+hash = "57153e5d1b797e4187785a5aba4c7fa1461cfc6c26bdf7a0128765255f3bb25b"
+size = 22670
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/instrumented_wip_gate.rs"
+hash = "917b5ead69c69aaf6067efb8d6bc33e9424298e180e17e120de8965064cbdefa"
+size = 14107
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/oauth_pkce.rs"
+hash = "b1ad6f2712f3c7f6b55fbb01f7ee7bd49e5882a845b1bfc6d08ffd8943371d03"
+size = 20811
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/in_memory_tenant_manager.rs"
+hash = "79680769223f4a8661deb430999a2378c0c5755dd4fb9bbafb1aadb55a52d64a"
+size = 10820
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/realtime_analytics.rs"
+hash = "b534fac170768548d1b172e05b762499f5ddb843d669effc7f560e088dbe8103"
+size = 27610
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/protocol_detector.rs"
+hash = "37d4e70ba555e9e1785cfedac24c4a84777bcf1a834540eaf47ef9a16a538689"
+size = 10272
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/unified_bridge.rs"
+hash = "192f42ea52095729ccbd935a799e40359407c88ccd4afee537c1c4f79b9159bc"
+size = 12570
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/pubsub_bus.rs"
+hash = "f0b5e4d0c44330af4d1f805e95603bcca3a53becb49a0d340d1d7a9d7d65b9cd"
+size = 19922
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/adapter/refusal_engine.rs"
+hash = "228c1bb200709a52829f2e41fa81c17a55ec7d615d517c3803247ccd6c4720e5"
+size = 9807
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/main.rs"
+hash = "590fb8c311bd80c19f92c3016b07f9963d45ffda9c3fd99da4f703f4c0622994"
+size = 3303
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/application/tenant_api.rs"
+hash = "4d08eaf1ef61945eba34af0d3ffe9c0b8859a733780ec1c16b78ba781064a5e5"
+size = 9816
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/application/analytics_sse.rs"
+hash = "d97ccf8ec4730f49fa45aef8dd9daa1e076bf908453675e2705596f512daa74f"
+size = 5834
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/application/rate_limit_middleware.rs"
+hash = "4d83e94c94129194a5caccccfc5a300e7969a9490eb13054455805f3fc343145"
+size = 8663
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/application/mod.rs"
+hash = "f95928775c62c1daced71b008d8571f71e49ec89a0dce47d06880f1706a40bbb"
+size = 730
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/application/router.rs"
+hash = "3eb20e2d017e07210e354d839b099bd6fd242f904515bda9d88c1af831bd6dac"
+size = 15657
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/application/metrics_handler.rs"
+hash = "d5c69471d5d2c4479adb33c383ff7debe8bac2e6296d3adb232b536ae2cf011c"
+size = 7343
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/application/router/handlers.rs"
+hash = "cfc60a1faf82c429861ebd7bb1127835e43079cc88c53e87cc4fc184df664e6d"
+size = 2471
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/port/telemetry_sink.rs"
+hash = "30196dcfd40b017c70a10ac80d3dd58f12e2365a8dad9baec3e9abcea1dcc023"
+size = 10099
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/port/rate_limiter.rs"
+hash = "f1278a8f8505e05d67ccc65ac73dcc5aec964c0f8a415b20ab392ceba5876ae4"
+size = 6188
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/port/cache.rs"
+hash = "5f0afc90859e2c59e29169c70112344f5560a686a00fe0f5bbbaaee56ae51dc9"
+size = 6019
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/port/tenant_manager.rs"
+hash = "53967090391735939b617879cb761c37c392df402cfc5d83f8de8dbdd78cb535"
+size = 4111
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/port/wip_gate.rs"
+hash = "09a1c92e6e8831bfe6fb3f96ac00da507885389c751934659366d6bdea6ef76b"
+size = 3041
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/port/policy_engine.rs"
+hash = "04ce1db9cca2240a3d818a842b5bb8c775a54b1a1bed4e39484ff1187a8e1448"
+size = 4842
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/port/transport.rs"
+hash = "19d3597a6f772e6e2b8da5933a1911a7eb2b4fd81acb84190ca62ccdbe9bee45"
+size = 6531
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/port/metrics.rs"
+hash = "72514f220e5f84905eb9630ebeb9fa396883a258e374dbd2e752127dd0f73e4a"
+size = 3099
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/port/mod.rs"
+hash = "5989de6f5b2eda59bb99ee4fca10b9405af530dad18d46ed700a17d9139581a0"
+size = 1644
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/port/analytics_engine.rs"
+hash = "64fd78b86e8f1e7b1b5c274544fdcd57bcd641e42fd64a11e9d9a930575af830"
+size = 7984
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/port/packet_normalizer.rs"
+hash = "b5ba8d1734dc0a8bd4268364852535ddda7cfb8c3f154a96f179a2c53c6944a6"
+size = 11584
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/port/auth_gate.rs"
+hash = "bc21c9ec1122d3ca96b85d332dd79e5604c5458782e291a142b329b83bb737e4"
+size = 6278
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/port/hierarchical_auth.rs"
+hash = "e005f495f3c0b99934ba0a155b129db9f7ea0a0f578ad48cf7a077ea5bc77de4"
+size = 3404
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/port/oauth2_authenticator.rs"
+hash = "7a56ab94b93036cadd78aa789f1dac7348265bcc666a3e5e5105bb3fa20e891b"
+size = 6854
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/port/protocol_detector.rs"
+hash = "a0037551405bb6a0154d473dace9d5e793ed5789a6f2acf041d5ece4e6f19155"
+size = 1080
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/port/refusal_engine.rs"
+hash = "1aa1a716472c22b6f241d26f53719fd393e844ff19768bc22ef9b30b95525f85"
+size = 4652
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/port/event_bus.rs"
+hash = "6c2dd447db85cb9a090c9d8bf2de791c300b180b906be7b956b6a70eb62bd819"
+size = 7802
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/domain/oauth2.rs"
+hash = "f0af8f5b6fcc3ec805f93e2b298822e7b115923b0667ff47d1f788bb0f19ca50"
+size = 14018
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/domain/protocol.rs"
+hash = "83f3308b45b67547fa7c5d74e811fea24c0c345d4ed1e96e72a955561dd61d90"
+size = 4618
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/domain/error.rs"
+hash = "a84a64ccd29e6886ccfab2594ec6b628be2dc90832055e6808692d725e9d84f8"
+size = 3068
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/domain/tenant.rs"
+hash = "a476b45432e4561baf047134546b4c54a3d2f3f7047671f375bae05012e4fe65"
+size = 19392
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/domain/auth.rs"
+hash = "51a508fabca86b1ffc8c1b208370adaab96b906f04feb793df7a43b02ba31f60"
+size = 3553
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/domain/refusal.rs"
+hash = "4b4bb970cc8f95dcd4d77c9afeb647a459af51dbf78dd769742df347a48e6b15"
+size = 14670
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/domain/mod.rs"
+hash = "f294d6088a0aa7e55c86b35a422fdddc96c07a453a6783eebe927a6f1037f1f8"
+size = 762
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/domain/analytics.rs"
+hash = "8c078f645e65125d66be1c33c5f094de654138a171d92846bd5c815deb115c2d"
+size = 14737
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/domain/packet.rs"
+hash = "cfbb1bec716bd31ae623d133f81ef288177e97a4e08156f926b92bb7d23abc04"
+size = 9609
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/services/mod.rs"
+hash = "844d79c4a139a59036cd49d39e802452da74a00ce38d1e06399764e9b62cc6a2"
+size = 246
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-edge/src/services/unified_server.rs"
+hash = "bd240b28164ebc7c665137a812cf8ef0c98428b9308067748b5d9b5591751f05"
+size = 15378
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/OSIRIS_IMPLEMENTATION_SUMMARY.md"
+hash = "abfa9752d8aea76ebb50066b58e5fc0eab38e721be3b80b8a07eba89582572a9"
+size = 9408
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/AUTO_MERGE"
+hash = "984591d5e02bf91f7efd27071158c96118e2e43af32a71622be05ca20d3e723f"
+size = 41
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/ORIG_HEAD"
+hash = "32ec07e511b5b2f633f187e2e7eedbd4089dfbdb160deb91d7fc7e2ee52fa522"
+size = 41
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/config"
+hash = "258d87b4e49dd981291c19f74684de1bf6ca95aaec17d0124ede11dacfbef53c"
+size = 310
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/61/44dbebdbbf2a6bfb4cad9f14b74e753f4dc9d0"
+hash = "e787beb1bd20c20ec4571e248f558786d2f9f6982b07decd45032ee6e2e145cd"
+size = 2579
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/61/3a4d5c244760c3aba6dba758ef985914696051"
+hash = "758f4d6cd9e780db9f78476cb1758b3a79ddfd3b07a07d84bcf4cf71f393db62"
+size = 4488
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/0d/640b306cef3987a566d7210be12bd726f5b9f2"
+hash = "4d1ea1f06b8498df1e8136e102dcd99cc167eb3edd980b85c489120d91461310"
+size = 381
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/0d/5b1e1c14a393c6ccba6d0d1f4a31fb69a3dbae"
+hash = "08f34a72c682fd58a2c27abe65fed4f6a933a278a7c836df39db92038f97ee47"
+size = 1587
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/59/a060d89658a7357eb4dd53419a546b4fbc962a"
+hash = "6d4b6d968f05642149a57936e3f011be59fe5ca0c3c474c89732cca4980b651a"
+size = 500
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/59/70a0be90ea8e727b4ce78c557daaa3c7d3c887"
+hash = "23bbf33f1e904df0ea013685df4acf1ca6fccc64b52abdc92962b5a0c62e9b10"
+size = 674
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/0c/25df37852501e60fb2304b0424db97be7317c1"
+hash = "0445b5a04a223479b772793383a5838fc8706fe14d72fb6220791e88fe2eea76"
+size = 66
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/0c/6f225af309e7de907c9c8cb532bbb84dd4de18"
+hash = "4fdc4b39ca7ef53cc7c242c5bc6afcb951ac12e935baf5720e21e4cd4e7ef0bd"
+size = 248
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/66/f05afe21016fe65474ee2ea2250b8bf9ecaf25"
+hash = "04f92bacd86c59dc9d730f0a2d970847cb07f94ca16dbbbe79f8aa818068c549"
+size = 304
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/3e/cd77deb1ac51d3843631a0b81d5a5a21c5728c"
+hash = "ad2f30d20d9cd0c11cad7a8b1947010cbb788b9209f276a9ebb737d042d97e26"
+size = 318
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/3e/e64a10cb8ce5ea48d7b2410c6189c823d5ddd6"
+hash = "5eed7e0b600a0fa9dde0ca8010bf0c07a71caa3f5bc3ece3057ccc837fc53953"
+size = 49559
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/3e/6a636e52d9bf288282c7a21918836abae9352d"
+hash = "e72767a851cf73cc322a4ffdd5f9a545435c8f1f34ea924bb1a6d5afb2792822"
+size = 220
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/50/ae8335ed6a0f0669bc5b7c16b9f88c4e376804"
+hash = "da520cc0142de114cc87d280da06c835d7f1f9efa16183babddd06145970c64e"
+size = 3047
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/68/60513b9a7bd97fb4db93d9357563b138c822ae"
+hash = "35bd2c07fbfc0094d29874db5b2bd7de7f573186c1d46062fd2e3e90da8fea00"
+size = 293
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/57/7e2ba81e804c1f9548b8b614ffef3df2939928"
+hash = "99c86ecdb77393b047c892b869046602dd40686a82ee0668f8b487cda0651407"
+size = 2424
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/3b/4372eee55eb08abff57d3e2d5cd537d573e0a9"
+hash = "51788a16cb0db8b29e4dc2599a46b5ff325d74e1d7f9c2b84c7db89182ce3109"
+size = 617
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/3b/b5a4c203ada332a69b53acaae8864853f2698b"
+hash = "a0774b39c59d8c59d88c1022f10fd46e5109915e9e0ee735a09166ff78d7db2b"
+size = 290
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/03/758cc6fb0ca93a395c0b58ebf14167b0e89631"
+hash = "548a1f95e2d7b465a1ba1fd682f2f2d6499ef675898ee1c9b43b800eae420a4e"
+size = 3355
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/03/73e7fcb1928ec45a0644d69a9fd57af9515fa0"
+hash = "cd1251d07fbb4dff14cf9847096a3be2b23280262603a69c7afba3ce32dc2f07"
+size = 3820
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/9b/c2bf95f2681d3923967620cc713c593213f944"
+hash = "ede0d81d2eef19669e2e779526738b7afbfa2d0ff503efbc70bf863e736b8a0c"
+size = 8654
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/6a/1c77a52208fcd6ac21a44644425f6d0aa4d344"
+hash = "b6bcd1b1f1b5f5053d04f898b69b5e672a9eb0b9979bb786748548fed99ceee8"
+size = 5031
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/6a/53ec38b08b5087227df836f5bbe5b1e18bbdf9"
+hash = "8d473b7edbc70ff2d8ac9ea4361e3c5f59e220744a0cfc169e6c97711045135b"
+size = 4279
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/6a/b4d02e8c272c4e681fd5651695cbbd6c57677a"
+hash = "e693b88e679b5191dc82200c701f3a8e92fd14a762041f97f175741423126217"
+size = 248
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/6a/b1e3913aeedf12f51128c1894d54a04b2ad53d"
+hash = "51bd6c27bb983ee0d397eacefcabc97d0fa239e3958df70fcaf1881e6504eac9"
+size = 1568
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/32/8babceac04e4dc2bf57029c1a333c8384fd896"
+hash = "a4e97ba0533d3fceb9b5573aafd06be22e8ed84dacae69d2351d8f647a785983"
+size = 467
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/35/736ed871f95978ddab3ba0f4e117dd49aacfdd"
+hash = "181149c927c112e9749568c145a36fae1f6658469fa090917a6ba4b4c64a3320"
+size = 4841
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/69/609796051ca8fc4c641aca38f84f28c55834e2"
+hash = "09020717584447d434c678ab6569bfc1b8996217c3134028b713f9dd38caa257"
+size = 212
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/69/e3e835d040a5574783b3bb8f2a0f2cbee2fa7f"
+hash = "87fd7ff17cfaab7fc641702ba99cd9a676ff55a0e12135e42e5a53ab0ed4928a"
+size = 747
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/69/be89b11d8353df8c3bdcd1bc187a3278c2f946"
+hash = "f2950ee469097b2b5cd55dcea2a974ab59311f93a95c7a548a7c3f798bd9c0d5"
+size = 225
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/51/eb9a5e7c180e41d9534eeca45f949bd4b3b769"
+hash = "a23d492fb16c87cf81ad1b73ece0909434b02c44ed12de1ddfb00ef6b9ad2803"
+size = 258
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/3d/b26ac04821709c56e09078393e6824872b9a8c"
+hash = "c8d838f2b83a7f197a2d1d1ee32bb1cf7189ab2ee6f52e4681b17fd13134ce9d"
+size = 114
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/3d/b0c6beed5a45003a741c399e1c41d71f00166f"
+hash = "b4963f41fe2b74a9e501bab51c50ac629505dbc69a6dfd9de4e209afb0682323"
+size = 1554
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/3d/39c4865b2934524e23cbf28fade86846a6ebda"
+hash = "bb99fecfd5a2c67136fe083ac42fe84ab4c7922b7f834e0b8c500859bd578fa2"
+size = 2111
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/58/a8d58af598138a12ef3a0a242600902cc20752"
+hash = "fa29455aabcf6a3dc622ce8ed8c769596d031be6112f37db75fc55ca6f6037e5"
+size = 390
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/67/ca8bbabc73e24d180183eb0fa9018f1e4289c0"
+hash = "6cf0365b0ef41b0c9b500b5eed7c7e1c8e4a094962a81f808b5413384826b43e"
+size = 4844
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/67/2a1e79f39f7cacc298dca37b1253b35da734a0"
+hash = "5b6ad3490262465b6d49fc5b394c1e422312f1129daae6f5f7cd1d9912a30859"
+size = 53
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/0b/cb5c0b08d72b6b2443dd81c36f698f16250e45"
+hash = "1f3e3ed3d222bb9c33e85f30a0663406fc5d3e6ba85d7ab60173903f1895623a"
+size = 997
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/93/069336c12888fe15db8568e8344ed5df0988f2"
+hash = "4e90e3e1aa7225efdcfbe0cac21b31b2f988e3ec4960d8ff10f6d1ab87881b8e"
+size = 5684
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/60/3de071cf68cc3a2a4d9dae0f046a7fbd2e7cb5"
+hash = "906cd4bdc405bb72782983d2b88cb7c4c0710286908277cc6bd7647ac95932b6"
+size = 7873
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/60/fcd8a4d89a3969c3bd5b215f5ed91319b167f9"
+hash = "ac54b1d73494f3068f9c13725598237c318beb8873509d90e892c9f0694537fe"
+size = 3359
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/34/38496df413d0851e77095fd50eb51770e50142"
+hash = "2b4e7c503430e5b11aaee3075309b4c9007b6524b108671bec900fb88ef44011"
+size = 5451
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/34/b6decd4954f7f7f5156cbee876f145dfc44f8f"
+hash = "ea9c3bbc2237d325c826e4436c6dabb479aa07e37d06911298e9303cae17aeea"
+size = 9578
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/34/d6aecb03c6368c4a7e44b4923aee3a55c60283"
+hash = "0c8e8c10b7907149eeb4a8ab847ccf414827be164cee3e0476b856f2b8317e76"
+size = 299
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/5a/738f3ff02c5213bc5047881f47cc1b478e93aa"
+hash = "33adcd7c714922a7d22b20700be94b75a96b2c6ec48493f55f7d1733266f4936"
+size = 4296
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/33/c24c334cd50e087ee4db8c468071def566ccf3"
+hash = "3e9f534eb657ee7f4382c6b5c207b569bdb5aa805c4920c62e075dbc7ff5b212"
+size = 1115
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/9d/a2370a137cf8aaeaea22c0c7dce3b4b6844edf"
+hash = "0c972f90506c5c445d36f6c3dfc86a7db0fe791370ee5b4d84af648f930dd3ef"
+size = 248
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/9d/bf7b4ca07c9b4be6ef2d7c25238461000ff4a8"
+hash = "12c59b40ada037406ab67644dbef29c88569c0128b411210d54aa83e7b9da949"
+size = 6746
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/9d/e2e93923e16d257691f614c580f334b5552ca3"
+hash = "6670eb77ea544e90b9585e6437512bf07031b72f01de871b1d940abc9dd11484"
+size = 1400
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/9c/16562685c983e08cf567a0b609eb2a12cd5f2c"
+hash = "cefcf8657eb94eef434771d09383fde32bc00d0d6bd255fbcb0264828e136928"
+size = 174
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/9c/d0b6a1945a15a5637e74df384718239fecdb03"
+hash = "771609675792932a7b51bebf3945db9d5dd3f531bae91047a01e978301debdd4"
+size = 3671
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/02/93a1a9d60613571aae26bf80aa061f894f02e6"
+hash = "09b96df7b6d2474a95aed1743f847b77171e62bd635f2451a69bafbb39a4e174"
+size = 1072
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/02/84545c24fa0ee24e881962c77a0f48bac4f198"
+hash = "5d7358960e381bbe48e8a33d81f93c28704002f8523963f07435ca910d429da6"
+size = 9110
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/02/2b57012ae3d597c89a7c9a5a0e0a4b942c61a4"
+hash = "cba3395a51987d15e73939411770469297fc9fa29abc2999d788072b7b7cccc7"
+size = 1371
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/a4/54153eb497f1a367cc5f647800c0d0869f37d2"
+hash = "9e1231075bec47b26fa86ff0cf41144c6e698f1321d1bf0173a46cdd108b3292"
+size = 132
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/b2/d35161f2e4418fbff4d0c967dc136a0a9f22ec"
+hash = "ce5720066aa71dd09778da8588f3b554a616ca91b44e88b0ec4623980ec3d5bf"
+size = 132
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/b2/7551e98e5f3cb6b0e8578cf3a8c3c4525ba266"
+hash = "a1da5217299e3cf31c2c284c6bd7cfdf0b6e4d85bc51b0717caf35970f61a374"
+size = 924
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ac/e7edfaf967da104a7087c6a31753ef01eebba8"
+hash = "cac27ca847eec2179ef5515b6697c242bd9d88b746a649007e327c5765f60080"
+size = 1326
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ac/8fee4725058b126e6b0d1e468ee213b72337bd"
+hash = "f0ee57b4459764b41ee89c9673b2e2a782fcc12d3bd0165e7e13fc1d35598a05"
+size = 3071
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/d7/4ea7a448efe569ee8c6eb652dc39674e88ac5e"
+hash = "7bbd2893628f058917050d3d11f336cc1a6f112254302bb99a126e5fb5b4b12f"
+size = 7333
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/d7/ba712fe3311fb56204d50cb12794ea47b478ed"
+hash = "9399a23fb76822838160739ba616fc1bc45c40d9dfe5a21c61b4659729c81e57"
+size = 6315
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/b3/615458d401ee76466c4a95f17cd5578fb9fd54"
+hash = "bd75bf11cab0f23be73b92536dee9d0152d005117dda2bd68c3cdb6d8486e2ab"
+size = 50
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/df/e3dce5a852d91738bb13b8ef45ad04f3bd8843"
+hash = "d8f18d74c0fa19f70ddfc99706531f46b9e22b09a16af03743fa2f93302d7657"
+size = 2727
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/df/4a66926fc7398c65c35514a94a8248bd540ca5"
+hash = "2caaf6ccb2876693abb28190ca2850b7c7367109d84d912c15ac68f0e70ac149"
+size = 631
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/da/7c12fecb98eae4f2046c92e0fa98ad6322830c"
+hash = "4da3cde6ff0420eb0733109141f09174580c7aa5d09d4f45851b3a837f302d69"
+size = 116
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/b4/3c138ceeef8caedd7c993982d9e9961f0bd414"
+hash = "307edf3c89950d4873220935484548712948fcd70bb6b013bb96c05ff4c312bc"
+size = 501
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/a2/6add57a5b07a64a9e46c4b45036250455c6f14"
+hash = "d6f00a0f77932a17bd77dd10eaf1a22489902d379a2bf2371b9f2754892d2233"
+size = 301
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/a2/d2478f7eb76a35f29d8f03f23bbd18f3477e90"
+hash = "c0fb2998dd0462506d64254594d231c29cc3f8ba1b0b57324c3178718ec6a113"
+size = 767
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/d1/a155d6ba391c2866f17a6ec447cf7d81f58a66"
+hash = "5bfabbfddc4ebd5b09a05ebb81b17285f7bbe9c45c340db9c79b55aca04bb8a8"
+size = 4839
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/d6/1e0e38b9361803a17de7064694bbdc574afdf5"
+hash = "dbf5d95ae68c405778dc7e026d464934c7e36634a39b17af95b384cd3b64ede6"
+size = 1413
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/d6/57372cd59ea8317897ecd33e295d0b89d5e06c"
+hash = "8f7481fd06c41bf84ba92c664dbd96ece062f1a038f4c8aab0699fc8c576f587"
+size = 389
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/bc/b82da0903cbfe6d55ce047a6ad5b11c257ec4e"
+hash = "b12684d4d094470ab9d44fdbe1e4056e1471a4ed229d264ca8e2ed45e357c486"
+size = 276
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/d8/36dec1342a8880c4b93d6747cba049f1960e13"
+hash = "a3e46024064a8f6fff7d6e4cec1e5f9706c32bfb9f09a59deedf41baac2ceb5e"
+size = 369
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/d8/2a2746f1206c8054cca67d308f98c222734d1e"
+hash = "e0df7843665dc3724ba9971971a4a9341609c0360952bf472390a1248b5364cf"
+size = 4429
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/d8/c2102f4c46a7866a0eb43ece5c1f6749f9974d"
+hash = "a483cc09b996efc9c05ddcbae7ec83609e4bdd4297e0c99f2259d450ce226222"
+size = 332
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ab/93c750f8e4958eaecbb0c10a4ac37db699cb80"
+hash = "bbd54ae9cd2a0f4716cdfc0ba01a1dc611960f219127c50eceab9e787ece793b"
+size = 962
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ab/1ff84cbed545fd934120cdc81f5db624a2578b"
+hash = "6b9a2b72b96f3fcd0fb8ac0f57d038308abbdc6274924ebfa08ff288c468cf7e"
+size = 158
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/e5/6db0d7260e16dea1c4b1ff5fd919416034144f"
+hash = "0c9d24034e86c4507ae966e8daab1a402ed9050998766c59e618753eae1a1d31"
+size = 259
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/e5/e72474295fc0426ed0d37c929dc99f024920e3"
+hash = "3652471b6c3dfead4dff56978a07689d5795d540c84f50baedc5d189c057706f"
+size = 209
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/e5/0e9c0cb7fd32cace968c07e098e7db443afedf"
+hash = "37f3ab0301fe15b28870dddd1ac99866d00efdd026fa9eeb3113835c6bb62838"
+size = 273
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/f4/2f45ad32fab81ecb13047e85f0b6edbc85916f"
+hash = "7f42c8a44800b8024aead00b475b3d91803498ff3ba013e6cc8694db315021a3"
+size = 989
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/f3/61d6446f09cd8e361a2625ad325eb2d60cdfb5"
+hash = "2f86a233d2a9b93f286ceac0c1dfc0cf1debbd5bf408beceba6254bf89db02a0"
+size = 675
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/c7/fa829552cb1670d50bfd1f1f3d2ad3b974a434"
+hash = "f4ef8f7f9677d81e3300fb60a1ca63149f3c67e8155a1633890a51c338da86d5"
+size = 382
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/c7/5acca7b4ff0dbfaaaccaf3fcaf9fd5e68659fe"
+hash = "8636203b5665fd9af20d523b97ba077be73408c44b5e8029329e88080423497c"
+size = 6913
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/c7/2b31f8db693af9cac3634fe2d69764bc45f74a"
+hash = "48133cbef9777035c4b4a3377ee79b47e1bc46326a4708dcd7ab0d6ce40b2740"
+size = 3022
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/c0/12939a641e97219e291257b0fdc31af6e234a2"
+hash = "9dd8237e7f71e05eafc146ad5e3b24194cbcedc140b7c62f02414e1432ae1289"
+size = 432
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/c0/35a28227ad683000af7500f1630a1d63fd38bf"
+hash = "4bd7bfaaac03e16d8f1dc279bce7d5a85a00ed8e1a86ec9a9a7394f004418879"
+size = 1949
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/c0/d3b6187c89796b6fb21d9f3b54423f22ab7841"
+hash = "b97e897a83618fec8a847ace5116af84474890e84cf47b22d33740a1829ba744"
+size = 2451
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ee/fbed4418ceafd0a29b27364eccf4d6731d1dc6"
+hash = "59c000f0c891641906c639330b85996239522d7c857a7e68ef8d312a22f80296"
+size = 2501
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ee/9ecae2bede8cf08f89fecf271cf3d09e36fc4c"
+hash = "610d3f9744aa2e92fe5c387d1b3b742264c63966477f83475802f90ab3c6ae01"
+size = 158
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/fc/6f53444f68a8c3bbba3cbb8eca7ed830dd9e2d"
+hash = "6f4c46cc41b939f28fedeb39dc42ec091b00693187a2d432f3093054fa7db854"
+size = 49552
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/fd/a622084dc0258d9c6fac373e4be2df4372087e"
+hash = "4b501f7eb83de7370e48abcbb34cc27b5a45423234a7459a12fa204ac81393b3"
+size = 340
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/fd/f52ebcca7d41a9772cf0001cefd8cb4996b1cc"
+hash = "a735de336c1798ac749de12c3c651eae39428cb670e446ca5a68567c9093198d"
+size = 80
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/e3/e41492b274fd34664312d315be749d58238eb1"
+hash = "db4b67fc5e8eae758707ae8bf2ecc49e8c446f7598fa4f3714eee9b6dbee75c1"
+size = 390
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/cf/05eaf5b306bd4196b9983094085a7b115520dd"
+hash = "d9fb230e7d37698c6160c0e6acdcac267cf057223bd397dc2af11cbb17e6a6a7"
+size = 158
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/cf/3329128b26cbdca00098c6cf853aab54f67f2d"
+hash = "73fe36438fe8490b4a2ca0e0d516e7ff8a1e92a8c671a0fcd74906bc40d6df45"
+size = 3584
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ca/8e5fdbf96969904e60558b0bfb5ccda05231fc"
+hash = "49ebf301b92fff385ca3e7041d4b8360be87a4ed9fdd2aeadcbdcaccb6101645"
+size = 1061
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ca/c6f5818be778b99fa818ade4fc6110d3698af4"
+hash = "5c662ce10e05fffba2314ad8fee7f064511b301e9cfbd4898cb69278552e6907"
+size = 4991
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ca/ebecadccb85e5623a7a404d09c4e0e04a4f5e3"
+hash = "88df15fd1c579560259d4614c048067442d91f07524637d7cae6a2d8a8e6f374"
+size = 4385
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ca/d09f359b16a8c12a831486b5a8150e80a4db70"
+hash = "db659136c22c556740fddb0e5983c87b5877e16b1e83b017f1268fbe5b866b86"
+size = 1836
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ca/33c42b9a2292da959f27e7731d2c6ffef82384"
+hash = "b616edb6b82b06a963f3a5585e37bf3421e631e8d7f84a4f59fb2f6d7d89d1fb"
+size = 570
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/fe/bbde30c53ae7a6f90c7b94c565e22d5c220ada"
+hash = "f5d83379ff076ba4cf8a16b23a5aca338895e44f1f7bf9ded8a2c1f4228b649b"
+size = 2566
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/fe/a2706904ea6456353e30b606801be0d82cf0fe"
+hash = "e1f56816b4161adbca2e5f9dc994f1b7e78f9d3d6476d69c649604fc5885ac91"
+size = 219
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/fb/e1e61d016b2aade19845884ab5f9069cd5ed1c"
+hash = "a0689d674fa7ce045f37e6859cf1c7444ab1236105cec521c44a3941b248bdb3"
+size = 51
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ed/d1c786fb8b606bde6a31fb60ec1eba1515025d"
+hash = "fb8abb035ed606503020e309662e2b1244b747f84d2d702f854bdfd83571027a"
+size = 1013
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ed/74a0555bf86a87861b4b9907e87ed9a4037c32"
+hash = "74c17cce5f0a6ccb83cb8a6d2aaae4a08702dbaaae8b23ef1c53d71cdc3eedb4"
+size = 244
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ed/ea2e8ae2dd719cfb69751210c40dddf393f529"
+hash = "9705715b6870e6cbc09564f87d2668221633eacc345f9e2c15b86248ab7703de"
+size = 3249
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/c1/706a1194721fed7304eceb69d1d170c2873f38"
+hash = "1940c50629798dd7e213e3503b104e740776c47aeb2d02f40f7f89470e794683"
+size = 264
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/c6/3c256994ff38a3df87037557d59beccc6ad18f"
+hash = "cefae466506afbb22a3fa9acf294e0bed66eb128bffd9de138cd25b8102d9c68"
+size = 1539
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/c6/9067dbefce8114c3a052e08fb3c1a6ed6b6ce9"
+hash = "4581281b8c554697918106eb22a10505251427a9a54ea3edab7306c4de4eaf7d"
+size = 244
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/4e/1f1266276355a3e62a6654e9840daffdf59466"
+hash = "5a9d848c9ff03dfe26adfea2d389bbe171f21d3c24883c082b4ec96b2c74b924"
+size = 4072
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/20/cad54c97e17fdebd58afb4e04e9a4338e07c6c"
+hash = "4b788b35f3cef8af3b421a7206dd45a85fe5d4886cd15bc6653e484f13b26694"
+size = 864
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/20/cba1071de06fc62231071aed1a8e85375fde60"
+hash = "d14caad2483445d4c3971b482c7473683e511e719807c7d906724c9905faad88"
+size = 205
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/27/87d349594519e58d9705b3d9d61c54f35ec8eb"
+hash = "1de7aa8819f88f8fa448439251acf309ce59dcfa2f67778546d1a5a04dd34c57"
+size = 95
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/27/e43a65f03fa2ac2a6b8b15737aadebae42345d"
+hash = "d3ec1515441f6764e4842d6a6cb688e9886654dc0aba4ad389919c39e518fcf7"
+size = 998
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/27/7897caef0cda21009ae52ca81c732aede81c05"
+hash = "ac33f357241c06830001c9bdca98acba2125d3a886cfa8472e073085fc25a6c3"
+size = 259
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/27/0518a330accd3debd30a53b43aec2f75fe057f"
+hash = "891b153c3dbf2f0be154d51e06e5a974757b9249390529fa5052a52ea725ba08"
+size = 389
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/4b/87e3375571511ca636d3664633fc52a7a32156"
+hash = "7ed73e74afd7234fa17aaa75429c6b5752c662251020f45413fa38add676bc1f"
+size = 158
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/pack/pack-5b6cb68d9f681cd7b64f8a652f42f54274566a14.idx"
+hash = "77ae472d30f62a621891b3793bb2037a99cbe5b77bfffce4f8759adfb74834f6"
+size = 67068
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/pack/pack-5b6cb68d9f681cd7b64f8a652f42f54274566a14.pack"
+hash = "3123001e2d528f8e62eeda751c8722ef2b28e45cb3362cbbcd896ec060899842"
+size = 2251953
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/pack/pack-5b6cb68d9f681cd7b64f8a652f42f54274566a14.rev"
+hash = "55ba5391322b379fcdcf038a0192cb2986713aa80f188d172b498eb753de3f06"
+size = 9480
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/29/4196baa4b244492de2f0f7b91ab8a4b495b2f0"
+hash = "c9db18968956fc7645d9ad0a54a4bca85b9fbfcfa5d939629e2d4c43796b6481"
+size = 9214
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/7c/e025074dbdee67df8de2019fcfae921b0560a9"
+hash = "43fef2685aeb7a055fae8a264e184e9047939558d56f5e917a6ec8cc66526d7b"
+size = 522
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/7c/09c4d07bbc7a92b851951bdf4031caab85b82f"
+hash = "4259e8d8600f539be9df81179c619c1042f3de3f846a9b8df5e83f9efe450348"
+size = 20746
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/16/8bbaabc0893aacad2a56ce0976c1db513a1c7d"
+hash = "17727c8317686b12ff6b66bf1acacba7cafef09f8ecf966a172cd0fcee85ea54"
+size = 618
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/42/34d802935e6ceff89dfb9ef52c0942447b1497"
+hash = "67f1776fe32f3fcfc80d0ff001fb2b5e175c7b3893b39ed0c518dd1cbdcc9376"
+size = 2754
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/42/57069316408967ef210e3cb874ddae9107589e"
+hash = "290d9913cf1133ce8d220ad5f2dbf55027e670f20d6ed306b0148451de0f50a9"
+size = 721
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/89/eef449c9a46db20f3face8fc3b03b1d4525379"
+hash = "127ab03abb9ac040c814679a74bdc63c0c190eb933abba7ee4314d2d57acf63a"
+size = 3543
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/89/fc6e6bfff4d221e9d7ffe44601ed47a1971f5a"
+hash = "fc4ff1fee56bd83c5cf872c33dde11970f32d1370119dff688ec75da24d6e623"
+size = 467
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/89/0edf736fd8b31d87d5d090721bf75b417beb1b"
+hash = "776bd790a45a0dd1b76b1916a348e9f4cf6588319175f11661f275b06d985287"
+size = 815
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/87/8580b02609414bf7a5c903798e0f8d30a0f4fa"
+hash = "8d8e091b69e56cb4e879ad875ee40f44697cfb60df8e8f1eb8f15a26e5dce50c"
+size = 3353
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/87/9b5026e2da6642196089103b3c15ba86a99b76"
+hash = "9a4296241c20f43eb0d26ab824a4656b9de9ce6a84c6d9761429aa22d39d20ec"
+size = 230
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/87/c1d85dab11c4f33b53b2129d4ce3e29f136e43"
+hash = "d0ef5d9bde9b5c9cac8dbcdce336381ed37f6725ebf942231492c2e49735a7e3"
+size = 49551
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/80/824e472a63c16c080a77c9057e0374f787a9a9"
+hash = "2ba02c21f1682810af82de3e5a05a1d0c66e637792a80ff8aff17c8f45acc09d"
+size = 368
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/74/49cabbdb31d8d4f8d7bb2b7dedc9348740d27e"
+hash = "dd48de49a96e96e06cb8d785ca0783d6b1790ca0855247354e52085f92fcbd18"
+size = 5465
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/1a/35695539f928391f6eabde44518f3f11749d5e"
+hash = "31929036837beeda768f6ac35e8229ec1ac2d3f055adcf38bb47192bce16a1d7"
+size = 24881
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/17/505854d040d517db1b473d1da6496356d02871"
+hash = "9441f21b54c571fdab87c21bb678d8194d3e26548235f0c71fbbde0cd805d1ab"
+size = 122
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/17/5a33ac3500f5fec1782f4edaf7c93c8aef0852"
+hash = "0d9825f1ff4f9c98924624c08afeed5a5215f1ea1f8dbd6ef4d4cdd284022d13"
+size = 116
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/7b/c20ba1f76a5be9d0e74c01bf70ea1cee3d6956"
+hash = "aa6f131e8517ae6c4f7c061227d20f5567e695600d2126a824c38971ab1112a5"
+size = 1307
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/8f/722dfd4174b29b2c5f7f3c5bf9e1ec67f22a16"
+hash = "86dce8c428c56daba802bd0193d2f04d41d34eeecfbf50b6744429c253a348c5"
+size = 2875
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/8a/b7f4bfb378781084d1796cf07ffd0e550bf2ff"
+hash = "a256c0f1f8da0f8e8c178e9a810800ce4ab6ef52abd61831f792a56cdf1371d9"
+size = 1683
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/7e/99913e9bb9e124faa25efe4db859e3569ee9a4"
+hash = "6ee6f56cbe17ee97a530ef46543218fad9f180b693d4a2a725e4c16dc9693060"
+size = 25654
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/7e/98bcccf8502069e2d0c745764f23078e2de5f3"
+hash = "81c2fbdb4c15e6f4887821dfcfc5f8a0f8ec593b9443362e1456554f06d288d4"
+size = 673
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/7e/29bbb24d98c881e3c61a5474eacf969bd16ee3"
+hash = "32cf67d9916265f0e0ba0a39d89fb1db638c929210a6ff6a703a46896e011c9a"
+size = 77
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/10/57514d7c81ef70dafd08f9897afd729668b8b4"
+hash = "1e57220510df6daa1b4a5a4f11f3528830bb0d25691a3dd987fd7ae676ada260"
+size = 1568
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/10/d53edfd6c15c2f25e0105bd8f133f827af1cba"
+hash = "2cefa6d42e96e5150ebd00c2a24a7bd1e02d89bf7fd1f0d5b0815d1155e9723e"
+size = 1184
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/19/92f999f42bb8795e0cbb54da59a90eb14f1c69"
+hash = "e34b5abf7dacd1e2b400c1ae11894571e8e804bb4906b45a03c1f20bb02d215b"
+size = 2436
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/21/6e9696f5750ab8ddbd4633b3d6ea14655fa614"
+hash = "7b1c6562d052b4d024e13620414bcd3e4fd8a0caa44cf69e2e741c1e0e8da79e"
+size = 3248
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/21/d0ae8d72b198e3bc5fcd3c1ed131ce31362f2d"
+hash = "f261dc0154046d5c7904c666fc7221bd1affd53dacece046d0f738d757cc48fd"
+size = 2273
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/21/1a972e8ce83bbf152e9eaa8df47a9050041f39"
+hash = "8228dceadedfc02579b1bee1d37c8bd313ae05b6f5fb88408b65032b3708dd0c"
+size = 1568
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/86/920ae1d1446af0598beb3fdc9a1a19f6653e74"
+hash = "fbe44795298d5d5ec2bc89eb818fd1be46a7ce5fe73a6ba4158d0fd5fa83d869"
+size = 6828
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/44/53131307a15b4bc3a8f71bb86cd2a394a2b838"
+hash = "46bf58324132c4b068b9da436a589863c78fd13fdfd609b59b61c56c42854656"
+size = 6840
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/2a/30612ee385df1fb9e419b8715a896c65830dae"
+hash = "e6f115dfc4975594b99e2729c05f30a43e47ef505c3036b1ab9e24a5304ba522"
+size = 410
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/2f/37244a88bc7e690f99d14e93148344a7c7e29b"
+hash = "6c7c46b079a1898c21981e5427af34f661830262df6cec1ba98251af01da50c7"
+size = 4701
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/2f/f7ceb6f9597576cb4d08079676dc57ba94fe30"
+hash = "3daae002cc217e05ea12a10cbe12c848394e35925a676a08d1f5e3aba14e4aac"
+size = 369
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/2f/47d8108955318f8cc25b5973abc70abddf546c"
+hash = "cbe6a1a1e075b5e28c02ad1a22cf0a82cb95a3452574475852699ebce07fa0d4"
+size = 174
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/43/9aa84a0c282301c44fbb8543fe8e8bd72ec381"
+hash = "7f89d0e817e81ca14d709c3a957225ca50222df7eaa8f76bb440452f522c3ca5"
+size = 368
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/88/63c2b4c6053463bd2c75efc65d3edd30f7d96e"
+hash = "d565bcc577e73fb4b9f90facec817cd61a08b03ff6c6a508fa28bdbb8ce02a31"
+size = 18368
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/88/0c47f25cb84c7aa5e8247ffa61c710eb7dbf7e"
+hash = "07d25dd975dc1a561c810e15ec6c69dfa6f11fc156deafd618f4a87dd7922390"
+size = 212
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/9f/d909fb40f23370da0052f9d4ec94a7b9a05232"
+hash = "8e1bc2406986b1419f44d9994097813c212eaec7d110f63ad7e004a8e3a891f6"
+size = 3934
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/07/2b3eb15759f4fa31a2d69f5f8aa6c0ee5acd1c"
+hash = "3ccebcca35e9b308ae8d61e30da1428d13122ae80b22f98c8f3287f9891a8d5d"
+size = 802
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/38/48c451fad7d0c7bc80357134c34d4c097ab225"
+hash = "4bb002dd80e608fba01eb622939a2977c289202f6ed64a133a9dad2c529fd3c5"
+size = 833
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/00/b494e16cb938615cb8f2f7a0c148ddfbd32246"
+hash = "ffda2705ee163daea63e37607833d52191bd99c22e1bc2326c053d09664a430b"
+size = 389
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/6e/b86e15f5da4e989ad0ee922a415bf78b1b8518"
+hash = "ef0c0b797e85f555ede2fb5168ebe725a535385ac1c97c5e8cf2778185568844"
+size = 341
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/6e/7295888da40ddd052ea88c91e2aad633b655df"
+hash = "ccb0f9948bda3aee98f4e3b427bbb0fcf5211510763a4ec5d5c64024295174cc"
+size = 2796
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/6e/861d5f91380bebc7653dc810129e657db50002"
+hash = "50095b61332b6b7cb5998953caef9c918317ba000cd009edc409acb908cbf7d6"
+size = 49376
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/9a/849d61c805c5003ec2a4e9206333b939eded11"
+hash = "9353047e427c19b17900e4e969e13798b2a219e49f8797e915ea9928fc7d1030"
+size = 5657
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/9a/d12a06cd5a26e774e0b05a5ed80b9903ac59fd"
+hash = "d1c9489fbe8d0be223d0f950d1f13d10e7a6e6a87c1493e816d0cbf5b9f341db"
+size = 3368
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/36/5fec3e81325db1abef381c2c8c297568d1425e"
+hash = "3600774fed20f8ba5f3394ed8cec49975d60740562d01e6248cbbef48e1a50dc"
+size = 448
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/09/3122be4cbafd0b76fbf8671c542d5350d516d7"
+hash = "5de073c8e8169752c8e760e5823b25046633152359ec11014841881665f05af5"
+size = 464
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/5d/a2f2f1603aaaf7aa6517b14ed7843636961a86"
+hash = "b07b3ec425e3b2f936e5f36fc2c29004abef4aa662473ca0a22a4f9c95786b12"
+size = 2661
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/91/461609685f31a6197f63dd58f3198e5ed70a03"
+hash = "8ac2ed5c95fab76fefd9e5603b61f5c04e4a3429799d0f79035e60abff0e9502"
+size = 428
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/65/ced2f301b456a734e382607e60d3339ac379fd"
+hash = "861a73d1563ebfd938d753565c19da9aed2bcba059d25b8512d58a1e51e9bf60"
+size = 1951
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/62/7dd5768906e1093be6a6499f21ff20f4bba6fd"
+hash = "3817c2b018af75a8df71586997534421114b897268b37871552446f58973c4d2"
+size = 816
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/62/1c6ac521c46dfc9a995bfea0ae0a6eb4132fc6"
+hash = "8d29e5ef345fed83bd2e8c1376cdedcfde161e8669b44719fcf5c895f46d3669"
+size = 110
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/3f/8b145246883a40fd79d867cf28f4dcba7b79e2"
+hash = "4eabe2b043d2a5a193ccb4817f7d7bda40e7538cab113cbb655ce30c23cd9ad9"
+size = 3912
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/3f/07922ae6bcf75ef107fea9e4bccaa579c6e411"
+hash = "c9cbe2fcdf9cc855a5b118024022b114c54586ceda2f3ca8d0df5d735d5b876d"
+size = 4679
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/5e/b7234f8b0cd2bd52607d7805290ec1b478c7a6"
+hash = "fa93f38d3f369f35dced4ec26e0f3accc6c26863069e14c45f243f5dfb70ecc7"
+size = 156
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/37/864c959f78f5fe6817b495c8a5e248cf26929c"
+hash = "d324ea6f9b30b23728d625a0e55906ec21447c93dc550a00da301ae07a34602e"
+size = 259
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/6d/8b1abd19bdcc6506caca7974ff12c6133d44de"
+hash = "bb883af305dea716a65e50988d6798b99aefc35bd8a86eb079d7a2f3c7471ca2"
+size = 2621
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/6d/db0be755a030bab6f2713bd99277a3e1ac5874"
+hash = "31249962fe15efd28001d7dd94a8af734c69f8d502945e8c9b052a020ffa8f95"
+size = 3957
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/01/45523d294e274d9ec114317834d5ac951a1024"
+hash = "97909ef05b3608f31f3e8b8e264aed4288c193cfd6dd1c01f619f6a1f09690c6"
+size = 209
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/6c/e71e66ee723f919a64aee475b34120f057c090"
+hash = "b2c53df3d71654cceee27e779035676ada4ac74f7a195f91ab5837fa3ca4c16b"
+size = 245
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/6c/980fbc776053a3fe4778b4ac7bd6dbb81fde80"
+hash = "40ed23b2fc177d1ea1b25b53373b44cb1dd890297785faf27c6066acf715e6d7"
+size = 106
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/52/86bdbbfebbc46763cad106dd1f98bded6fd2ee"
+hash = "55c41aba0ff667e6bd9321e4c7ebe70f10f17d9adf90a8629ef042c7dd3395c4"
+size = 252
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/55/788004d2f46aa8b31e53190500f0ab6cd7b85c"
+hash = "3931e000b423c949ecb907f3764bb0fab05a0e7d2ee04d1c85042b0319070497"
+size = 670
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/55/6df65ff85429c2a1d3c63c2e322b06d4199be3"
+hash = "3bfd8eb5e9561a312860151a88cd621e0c859cda40b66fb77b51fae2fc4ad49b"
+size = 4454
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/63/e6fda2787f382d53bf05cdc6268358ac9b407c"
+hash = "6ccbed472e5ad68761aacd9baa1063cd6ce41c311244ae2dae77b6e05da89cfc"
+size = 609
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/63/1593165dcaf3f9fadb69b6d9b6fdcb8ac80617"
+hash = "81aa6f6baa55f8f5e59968e34780c969b9033ecd135c49a68087357e484e313f"
+size = 172
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/0a/7cd36801f242d3f2e74aa51777d72e4590042f"
+hash = "7d093a7f0d3e7f58864d4851334add1bdd17c45dc42f5749acd698f1adfa6b80"
+size = 237
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/0a/9651ed69fca60bcec390784363797668920098"
+hash = "98f53227ceaff63a7e8a25b3aba6fa7083a3167656c96349c2c9f0381161bb59"
+size = 606
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/90/540c076d176d08cafca5d858da1932d6ad9fb8"
+hash = "8d5f35d66f919bf271bd3136be982a1b40d044abe3bf0091b8199493814ee17c"
+size = 2607
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/bf/ab79acc39aeb52fbb92bb5d93b3980bfa1585e"
+hash = "5c47d83c9b2c0f4936e2543c1d3739ea75a5f0984ebad516343b999301ead61b"
+size = 302
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/bf/3ccaa154988c009f27efbe9c33fd401beef21e"
+hash = "1773b619bac92100016721474ff06182db8c64628bf8e0cb7687f55995ffd146"
+size = 246
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/d3/7811cda54b939d50ada23602cf479f43afcb72"
+hash = "54894c29add8bbd3744e6d282b9de2c3f5418cbfb74cc9100487027fb732e962"
+size = 4518
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/d3/88b60bc13254f32d074b63edffdca344bda257"
+hash = "b57dbf4d59bb0f6369bc9f2784483bad50060112a4d39f2d315ab4bd9c7e7c46"
+size = 122
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ba/3907f605ab6614c11ce4df620bb3e6c8093851"
+hash = "499c1ecc463f23ce06dc67ea39ece48d562ade2f1ef77380864267d2fc7c6c98"
+size = 301
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/a0/4b46791c853a714c3df88cdd40ed762a25bf0f"
+hash = "cb8d1f3cebd5738d21558c7aec681a80e9d586d57a61d2eacaaf0de939fcb202"
+size = 133
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/a0/0dd983e634c7a6d7fd4d9a0a06689075a777c1"
+hash = "fb14738e968c9a54080a5e887ae6ba075a914832a5ac33293f6384fc0eb46b28"
+size = 2633
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/a0/92aa742d36ad315766da61619b5e62f5f1d98e"
+hash = "46d32974c7c0f5c5e9e1ab32cfd20d8c753ea3692fa26190232a54b1f4202f0e"
+size = 159
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/b6/05f017bf3bccde303927e24f99812752909b93"
+hash = "47a6d1e2646059a04dd496594a5e0a2f58b035171f5ff6cb3b305918960ca789"
+size = 803
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/b6/427763d37c8e4804fee404b87af956484b9b47"
+hash = "238a48917ae718c226d8829cd900fe0dc5fc75995786e8d5b8bf47ff53e6b224"
+size = 119
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/a9/cddc5e03d88d29d3102c7b6551b3eb6dfe41d5"
+hash = "5ed65c637ed19e8ddbfcaf6896f06c56b9308931f3722c0dc5eecc968c59f3ad"
+size = 915
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/a9/147dffe94d3ef5b181dd893999341f37267ee2"
+hash = "d2e68ed1740bfb5d4ef0c5aeb891f1fb4d47b46f5f83109957af0c59e09431a0"
+size = 2507
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/a9/25b11d9f79e2a1236f3a338fc3b1c8d7f5c984"
+hash = "567f93c38e68aba689538e063869c9aecf8fca84010210c29f10bf4b80f55d95"
+size = 23867
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/a9/cbe0fd363f193ecb8961c9ab472bd583af019c"
+hash = "d81f69f9f1adddec7ca486db90ab683f3b5254c985a16cd368624d6b17c2956b"
+size = 5281
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/d5/0989e9bce82777ca996025dc48e98cad055cc2"
+hash = "c2917477abc86253652a6d4789767679cc3e4b719fc32e9e551f685f822ccf0c"
+size = 2598
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/d2/40d88f62c2d2a60645c00937b0d860b6a6df24"
+hash = "307ca8ddaa560411385c8f9f25b9e270ecaf986feeb8bc5df197538f5b68841c"
+size = 51
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/d2/c6b6e5ed7d212ba5daca7f361a1d07b8ae68d3"
+hash = "6096f76efd246bbc0101a7f2345e33c7098ce70b09e5966a09594128fe1b6463"
+size = 998
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/d2/b7b835caae14ea21cc1732f4530b4b645a6020"
+hash = "ce5bb6ca3623cd7c27d4bbd6b28ceffce3ee20ddd339a3905be435e8358c107a"
+size = 2216
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/d2/84887d4c638f34d0677ce2961095f30f7b08bd"
+hash = "b7148bc428665c2308497fcb19145488d71ae5e43cbc7f501b261552ddcf3745"
+size = 5038
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/af/fb5bd2e61cd450d74ec0382b0b2c16332a7ddc"
+hash = "ed2d8238ef0a7ced1edb554e4a49039a584a6e35baad832d9ce90aa6d9e651dc"
+size = 205
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/af/b4ad9a986d958c37db083941f95242660b6fc8"
+hash = "95537e6e66094a504c87e08516250bcad8370233b10cf788720b1479fbd393fb"
+size = 342
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/b7/ce82a38676793bb4d5229a2c6a5532eeefdc8c"
+hash = "fff7348b477bef7530c8aa31e8ee3dc222d09fe8b10015c0d18bc00e3d2b7964"
+size = 3650
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/b7/e953b3a97c2d3c7e3ed151f45a098a511150eb"
+hash = "8169c1c548ad62de3e6686de0bb604d5e7a3dc85f3dd8ab62e2228c8d8c74936"
+size = 1398
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/db/a1820a37f67985c7f40bce49dc505618c81ff3"
+hash = "f6a0977780cb750c568cfd85a8c11b7284c3e5cc09e4fa0c535a751e44ecaebd"
+size = 115
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/a8/256a52a56cffd81ba3f87e3a2f7e93b5aa161d"
+hash = "04ae26cc110bb4c04057b45fb5176ba22060e8d9100954b7d22ff36256a870e3"
+size = 158
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/de/cb63bdc318f65df6d552d3c91964cd2627ddf5"
+hash = "26b80c2408f80aa4e673931b00332126d7f38965c103b1c164a7e30cf076ffab"
+size = 205
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/b0/347a3899bfdbeb8254837bc126aaad5b5db8ac"
+hash = "cf791abb326e01f9a23a46e4a16e317612f3263739a013f46dfe3bfc85aa5db3"
+size = 3044
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/b9/8c77ed405fcff1c39d28f1723f5faf15f94cf1"
+hash = "810ce09f9564db0674daf67e10276426ab0657d22651fe32ccc41d9b1953f0f2"
+size = 114
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/b9/72363e189087739e54bc54bd2f7dfae915fb1f"
+hash = "bec60fe2ac02171b0d1467182559471ddb9b850fbcfd7636cdbd8317d075e483"
+size = 4442
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/a1/800d32fade522285b2972ec0a0d628bdc3894b"
+hash = "60241e8eeede970a9bb616d33a4056a04578434d2bd34573795a83bcd4415a9b"
+size = 5942
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ef/83763e2a4fd91fd24528bc8d55ed3d236fde8d"
+hash = "7a62bf66a8ea200d84a73e5dee34b231c2574a04b36f3e2413dcc21b13f135c6"
+size = 3219
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/c3/67a4453192eb99e4ec986ed5134aed85771b22"
+hash = "a40b63dec47c9cbf247f561f2a46112c79c1ed19854dc17a6e89277e81cc249c"
+size = 207
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ea/8b57bafae42f97bb4f0a838eec09914a8127bf"
+hash = "8ce4870c3fdf09b8021d61692394c2823aa36f3af8522684f1eac5ac77918f2c"
+size = 4765
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ea/299d9373572a56774f7266b6782aee954bf254"
+hash = "b8a04b9fc4324ac8338c101ae6ea4cced9f447b55709faba960f44b270eaf01e"
+size = 238
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/e1/a8061471cbb3a63ed6c1c875916464899e259d"
+hash = "af42231fad67b4a454fc5f72a4027064590aa56cbaee54b5df04e637f4618b0b"
+size = 368
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/cc/c4cda3a37bed541597b41dfd9996c97008add4"
+hash = "abcc6bf30b132636cca12e4dc6885d77fa3d7743500f4720f7037307e919286e"
+size = 6120
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/cc/61c590a06ebc198a444486f8a08c942becd6c3"
+hash = "732659321b50c363c23c739213574c1a607392a0acf39bf50a45954b5d12e444"
+size = 204
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/f9/b606bcea48cdb2498cd845a7b26d5b542d6d3b"
+hash = "a934f9013d085869b365e6c5af6ff63bdebf8445ac4a00d39845b3b6278485ac"
+size = 674
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/e8/02f84f340de6deaea2ecd18130b1ce74e457e2"
+hash = "6f5175e5d00de5c97669eb7788a8f50c9dcb6d216802a55ba4227810582a0670"
+size = 4583
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/fa/27a2217e8bb37d33ca68edac4546ac5629132e"
+hash = "26e31bb56bd06ecb59a00de7a51966af63d8d5185730267192a454b0ba6e453d"
+size = 5970
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/fa/e02659705a5a4891631e741e45b8bae43f85cd"
+hash = "4534743578db28e82eed6c290a8662d71ad51ac02bdd54736a9cc398d480e32d"
+size = 3603
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/fa/33544f784ea3a878f4a68325d7466e94dac4bf"
+hash = "9f5ad63be66853a125302da917c4024c5b8ec1155ad443d9600b281a61cf3e4c"
+size = 1568
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/c2/33a3575e693f8821d1d2c6c261f3e3890773c5"
+hash = "c1b1364c3b3332a08b7c13d8900fca6da577285ffb6178bbd1f6dfd23b0d94b5"
+size = 1427
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/c2/8dab5b562b361edf5d8fa1ca0cf47b6e8dbe19"
+hash = "a8449bc5d9ab274b7c4cf5bd35b942cb09cd25a8eb8c163d527ba54313ea9eba"
+size = 2462
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/f6/a65669efc8f12363204a05d0691d8561f20e8a"
+hash = "491668b7de1eeb16cb1dc948432bd8b035ced04958abaf373614b2386fa72f0b"
+size = 6631
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/f6/ef37a4a63351feba1454722d2b996dbda997c1"
+hash = "c025fc1e5604d5e99e8066b0825a0fe6a631a1570885a56a0aa22c324d850379"
+size = 9249
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/e9/cd4ab8518fc9b6e58d807456239f983027c4bc"
+hash = "9b8629c84cf4ab9aa31dcec579e78d70b53446078aea1b45c26f26441153cbbc"
+size = 3618
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/e7/4950a4c74b63355a1e691f8857811f5f8a79fa"
+hash = "2d15444f9c8e14fa36d93b1f11dc7282d4eb21e3d3e698abd31976dbfcda9a32"
+size = 190
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/cb/010c3802918d20e761a78cf37451bc4e534a57"
+hash = "feac969f76f607d48dd0055c6e38bea99dcee89782f5938bb095e80105b4a5a7"
+size = 132
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/cb/ef0282c353d9010fcf9ab61e974b136c735baf"
+hash = "062a87c2f8ecc78e0f1cf3269aeff7d0ce9054dcd91e6f784218f3332f533f3b"
+size = 6801
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/ce/f0402c61e514626105e7437da788f849374e0e"
+hash = "2e9352be23578c042db4720c531fc869a875a178da9b075d52619a27de5dde7c"
+size = 208
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/46/1db37c0beee953e0b33c4839741f5cb575d8d8"
+hash = "67a811608a5ad092ba9a264631e054a54112b096195941e49b1f5d7b1596dbd3"
+size = 2948
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/2c/ee2c8d3bd9981d42ace577430475db7b5bbad0"
+hash = "ae296f7f8fa8d90854eef7b813854c89a0f5858e35f833647a5017557f0c0304"
+size = 3914
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/79/5ad7c4ca84c16491c81969b82d1fecd5c123b2"
+hash = "6a6bde8e8f5561d05eb60d45c40d77e105a6e99e125a107eb99012b25f293664"
+size = 1565
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/79/dd5e40f96880239c8043041819a4372d52ce3c"
+hash = "a4c8eafabe20b64daa7070325c0042ad12c303040f37c9398ae8150cd890bcc1"
+size = 51
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/83/2002dfb3a896caea3eb56edd0ff6704f9dab41"
+hash = "c0a5e915e8af3401660b16ba1f702bd0883f0eb50bebe2ae091a92a2b8923fe2"
+size = 740
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/1b/83d1d70093d801b7ba434674a8c12390ed3bae"
+hash = "8af0f8a97e2e1ae875f11679816cf1d8e7f36d98883689fb60227f6891cf3ff1"
+size = 2145
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/1b/326fcdc22f8c27ce30afb4e407e61f3075542a"
+hash = "82b6b0b8966fd23d7783ccc52df92f81e9a4c8c602d5f086706cabd2fdb84eab"
+size = 8149
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/1b/bba9f46fc0a1f1a39fd879fe3939c0ea5567c1"
+hash = "a3b9339a0632f9e03b540765724db020ead91a12ea3a25152bc4bfc623a04ced"
+size = 506
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/77/d035ed07c69b3d8ee8af35ac4307b99f3048b5"
+hash = "4ba6145a2582e23ced92502d04e02fa060dee5bf2ea0a5f977e4f08e0289f045"
+size = 611
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/48/d8b7a8b40525321ebb6b1dff787599a0da83a5"
+hash = "c1c47323e4388871f24769cddc7c201fe1086f22ac77c32b28667ae0fcb2d410"
+size = 4999
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/70/219101c77682c7d5ea481972066b0d11f6bbf0"
+hash = "92511e39b8e6c8bf5bb62e69cb273d8d5022ae9e57981a62568bd4baecefc9e5"
+size = 608
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/1e/c3f28c7044cba82871e9f6758a2395e3a47bbd"
+hash = "62c1af34fda3dc442418fa7bddf705a60a06283177b74e6cf9f28de5fb4a4799"
+size = 5455
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/84/9d0646923210d7f70a51b50f430252fb7439b6"
+hash = "2d01b3d6751a225f2f4ea4002f8d91031475edb69c7e20ec552a4f8c616d1d5e"
+size = 4301
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/4a/398ec18cac327190dafd3cac1405b66dadc644"
+hash = "54c374639c87a8272ac4fc6b0977668665477052e32d4bc9adb6e46718d8a865"
+size = 997
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/4f/1687115ec303fee4d62bc91e0734e2f3235b19"
+hash = "d4ebffc2efd7aa3ba2ce188679b3136d97060e189f2f5652bba3dffc59343c2b"
+size = 117
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/4f/00c901479e63683261ece59f2fdc5b924f6a9f"
+hash = "b502b857820a99b61d7124378c77701fdd1b8d3ee458fe4f101b400f88b8fb19"
+size = 4387
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/8d/055893348470dfdfee33fe988ffcb1c56ca08b"
+hash = "10c2cdc0526305307abba9a4194dfe208f28d7042a3a89a439488a1157a6d6f3"
+size = 3500
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/8d/6847e51776c77add08d27fffe133b5064fa983"
+hash = "6cb60dbbb3fca27556e45b6a072ce9d4ab5484d46649d36ae0193a214ce001e5"
+size = 216
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/15/1d27eec14d45d47de474c87a2d3565e19b5db9"
+hash = "3dc9eaf86636e0e8f0fc9adc920514136e6a9589c83b477662b90d617d0e6513"
+size = 676
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/12/a001807849b2fdb543f984b285b3ed1e8cb423"
+hash = "ab87ecd871ca9a01efc85359e8adce48c941bb95bd2593e7fab30f95cd73289b"
+size = 5087
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/8c/d366839e1c4cb9e34e15a94b622382a4f01752"
+hash = "74db77228930c346f9ac69ec1c87ab74e5df121288c230ca4780fbb3e2fd5527"
+size = 4303
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/1d/01b1ac39a751398f901bd5ff2bb8dfae6e065e"
+hash = "b165ddc228f58d4779c2703b616bcbbca5fa8822e143cbfad87ca2ef5dd8b7ac"
+size = 240
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/71/5ff8d869596c2883e8a4a4416fa89166710094"
+hash = "6b1a2e9427bfc18ac0c5a957a2d21077ef8dcc0af9dbdddf8882a68493218fb7"
+size = 9140
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/76/7869fc1b79b43f6d41f8239dbaede7df6689c1"
+hash = "9864661c18fa5ee97e578c68bea77e28b35851c56e84594bf79c09f0604c8aa6"
+size = 3619
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/76/82cda0412252b8a0c016fff79638eb9f7140f5"
+hash = "c8c8c558598847775c8f3e9ea31934b59848ef7016c3d4e990b45563e8675031"
+size = 1467
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/1c/07a9705cf86ca14039d8a08fc6572a8f4e8701"
+hash = "6a5f6fe9b4d7ef8e5a29bf3bc1a94ce9d3537b71e93a1f3a3a503866b133e4d4"
+size = 4623
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/47/b644a75292e1dff8436dbace74e9fe3a9906d3"
+hash = "b9bf87321cd03b57a2ae3b1bbfe03ef4b20ffa311eea9332c00a8329d59e3888"
+size = 1639
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/47/cc3ff7190ea1593c3b4950b35cf6f16aee7cb4"
+hash = "932e635740b104e4d745b7cf05ef40545f0b068fb2ada98a3fb4d7e6fb4f1b0c"
+size = 216
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/78/743423fe1200b80ef9d9a77a3d080d1c799429"
+hash = "b255219c15b2463b074ee829bba7557df1a80005e6985b72dede0882041d71b3"
+size = 246
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/13/510898c0c9abb3715c09ff6ddc3335e8cea816"
+hash = "ded6ad7851a88e8edaa8f260647d5a28d7bdb0c5362b3c374f1e5e744841e90b"
+size = 523
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/13/0cf22d1eee0e50ba7a6756f88a42610342abaf"
+hash = "7469a3f7096f8e2dd97d1597ee15c63da65904cc168b45b4a01cd7bb9fbca394"
+size = 3399
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/14/70bdecfed086b3698c61fa3c45e631c4b1ff66"
+hash = "034259a9317e3863b5dabaa7dd41361e96a1ae907b2c728f62c7f4544f3a0a3b"
+size = 6987
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/14/5e6bc9953b393c1ceaebc962cbc87d79fc148f"
+hash = "0fc0547f3094012bab23fd5d757f588bb7bf4c5939394b7e77d4ef44ad615784"
+size = 1563
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/8e/fffa79cf7abc14cb2793df94e245d913937de1"
+hash = "a28ac59690b30fb4dab323e87adf6613f1b59ac0a07fdcb43ed50d2a0c4ec572"
+size = 675
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/22/41be39b77f99f109f2d2e0ce7df6c4c0968b6b"
+hash = "6f9bbb25cd3e8bb1dc3d7601ca86cfff38a7179b9a98a481465db3a21b27a501"
+size = 3232
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/22/83733434a5ee79c2b20afe7dc8a57979e9ffd5"
+hash = "e774335debe9b7917050f4662d765fb448e1e68ea2a50f910b4b6135899af2e3"
+size = 667
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/22/bfc1d32fa78fa751a0e707b06646e1ee8986b4"
+hash = "3268e64df86f2e925b4ac63a43bcc3f37a70e4551e8514485b49fdfdf491c3e9"
+size = 3641
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/25/9a5a367e2b51f366721f4616940f86b8949a4c"
+hash = "f81cfb690e87b25dbfa5453c407f9e93a342bc310d198e2a6cbc6fdbcb306b40"
+size = 133
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/objects/25/7af29ab0e46b817dc064005398452f0c6fde37"
+hash = "4d4fbe8e6b849277dec0f1f92316907a782792fc3164e1bd10f17b5f9b2163c8"
+size = 239
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/HEAD"
+hash = "d8a09586ed70a04c28c78d9dc239cc82a4fe08320856c7e66b0b7a46f46e0f9e"
+size = 23
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/info/exclude"
+hash = "f68918fb205539919bf24e1ead62cbe27287716ce96576e332a63b32f251e20e"
+size = 240
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/logs/HEAD"
+hash = "a331b3f4d80dad77c196d8db8bf70f0dc42f4d6ed38f2b07a0f1dccb6e412517"
+size = 1282
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/logs/refs/heads/master"
+hash = "f9d12a45d4451eaa9c6cfe1a47ffa8df8f9524a4771c65f887a6995671666fb7"
+size = 910
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/logs/refs/remotes/origin/HEAD"
+hash = "d8671816b83e43043c7e001bd66fc866f82af7fccc3f4fffd0fe12d61b8ed461"
+size = 217
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/logs/refs/remotes/origin/master"
+hash = "c8ff0906a24382a5a1331d08d9ef98dca47fe2242373a3797d46297349e64448"
+size = 537
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/description"
+hash = "6be58b34ccef43af2d3a9ee6bbae8865c947cf89ea9799e9012ec30a1b2b7df0"
+size = 73
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/hooks/commit-msg.sample"
+hash = "2916fb1a35f3a2a754ffaea461d4ad46a7f0da0317e22e7f6d748c19949c8953"
+size = 896
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/hooks/pre-rebase.sample"
+hash = "835104a2b89a3641f948adb1f742bf5a3092918da7e39cc336e1c49e557c8cfb"
+size = 4898
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/hooks/sendemail-validate.sample"
+hash = "e07d7b9375ac5a17bb7c8442e32a300710b29c550fe000451668e10c5fc1fed4"
+size = 2308
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/hooks/pre-commit.sample"
+hash = "8478f305d4ce3140994fdd77bed03a9910f8a1dc681a3583ab52633386464f18"
+size = 1649
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/hooks/applypatch-msg.sample"
+hash = "b3c40deed0a5a457431cf0c7c16611fd5bc3a07398393a108d3d234529c2770e"
+size = 478
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/hooks/fsmonitor-watchman.sample"
+hash = "930bf1c7f1731ff8fa12cf76eb30d4c79953e5e8c7adadea0d83df4362e1d520"
+size = 4726
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/hooks/pre-receive.sample"
+hash = "a81c361d5bca20e01ec23432873485fa288789b43215deded7be4a04e33d91ca"
+size = 544
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/hooks/prepare-commit-msg.sample"
+hash = "2584d6af1323f941bd6b539600c230028e41e8447be97c93f2a5f1729b1468a3"
+size = 1492
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/hooks/post-update.sample"
+hash = "992f105ba569baffc065e18972630438c1242d6b5bb69cefe01f598428fee987"
+size = 189
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/hooks/pre-merge-commit.sample"
+hash = "b5935999ae5116c0bd8eb3eab71cd3eb135a5ba9c34883d2f4a8743a19b2e4ea"
+size = 416
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/hooks/pre-applypatch.sample"
+hash = "92d9302b5f429f5b48c5f923e998d4e9b38996a7136065bfd8124b10151c81f8"
+size = 424
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/hooks/pre-push.sample"
+hash = "9995042fdc515df6c335b560d88334f5fce224acd0458809de0f976ccfec33a0"
+size = 1374
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/hooks/update.sample"
+hash = "c6b8b77a4b49f6b6554ff4b437c2735757e0998aa4e3c3e3f8cf278a04555e9d"
+size = 3650
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/hooks/push-to-checkout.sample"
+hash = "3aa6abcd20b772fb2d5fd41ed0094446537cc914b3fc5a3a8d8435bc5cf9383a"
+size = 2783
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/refs/heads/master"
+hash = "32ec07e511b5b2f633f187e2e7eedbd4089dfbdb160deb91d7fc7e2ee52fa522"
+size = 41
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/refs/remotes/origin/HEAD"
+hash = "1ae3d9e8b14b9fb006e8f7def565b648c34df8f41140b6452a64f352c48bced0"
+size = 32
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/refs/remotes/origin/master"
+hash = "32ec07e511b5b2f633f187e2e7eedbd4089dfbdb160deb91d7fc7e2ee52fa522"
+size = 41
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/index"
+hash = "ea6acc2ad385b600e6fd05bdb5ad945fdd27bdd7c404a655da8bcfb0fe2701db"
+size = 65342
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/packed-refs"
+hash = "6ee0df88e88b6b09b24709154af44017f59527b4f2d62abb7d3c417e1c8cba43"
+size = 401
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.git/COMMIT_EDITMSG"
+hash = "28bd2de2f3110e4c3554b441d34aeda0667f65c3dbee699131abe36c5203bbc5"
+size = 686
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/OAUTH2_PKCE_SUMMARY.md"
+hash = "3f3adce0c407de9cbe4b61c960d0f6cee808b68d8693d9db12e49acf5a0da41a"
+size = 13815
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/.vscode/mcp.json"
+hash = "e81d36539917d49f86d46fa330b7e820b1129b16beb17301b4017735ab66b7b4"
+size = 109
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/Cargo.toml"
+hash = "1c6b6b4394449c6c59ba322f5014e6af5c6edba4ddc52c14ef84a8148e55d101"
+size = 258
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/ontologies/tools.ttl"
+hash = "c9f783ffe3b488a135d7404fc380ee8fd255d41b17b3fd0afddf9f9bc8a25a3b"
+size = 2358
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/ontologies/agents.ttl"
+hash = "055aa5d500b2c4ab19e5e0133d16ab481ceb64133295714a86c6803b028e10ac"
+size = 7658
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/ggen.toml"
+hash = "9ac9cb8294208dd672a5c1d6542473d9b0cdd42c446687f0a070c8cfba85b751"
+size = 1524
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/GGEN_README.md"
+hash = "50012fa1f7a95a0d3c2db5a97eff41b7b15076b31dc8666ddb504e29f2b11c8a"
+size = 6084
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/queries/tool_agents.rq"
+hash = "dd2962143c1f60c5c5c05cba7422541c61fd4afabe5d330b0b1c59135ab916c8"
+size = 1038
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/queries/all_agents.rq"
+hash = "576afc1760d2348b036c7e8f5caaab1547957b797d2bbe76cf13b41030e3421d"
+size = 1129
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/queries/dialogue_agents.rq"
+hash = "bb6b60b2857ca920ed8e395a6c466e28a0e243e03469f74261036250f59aca8d"
+size = 902
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/Cargo.lock"
+hash = "270e389d37baf196fe1082146361b4710084b528aec160da6edc0559076027b8"
+size = 73588
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/README.md"
+hash = "267da66cf7d5f3469ee55c27641e13c92a6cb6a40b8161a89f503fbdafee9aa4"
+size = 7183
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/.gitignore"
+hash = "9ddb82f188e7168371f871969f7550df98a134c037883accd05727f5c179f1a0"
+size = 44
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/examples/a2a_tool_agents.rs"
+hash = "68eae4e31ef73ea806abdab85dfab6d34af758826c34cceb8e76507bfe1371f8"
+size = 11444
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/examples/a2a_debate.rs"
+hash = "82c03447dac9d13fa2fe6290b0099d4a574385d59ebd1da91d2141f89c1cd49d"
+size = 9287
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/examples/tool_calling_agents.rs"
+hash = "97824bd86b40d5713f3c7a55e214914781f1b5d0ca28acbfefd9983b5d1ace4f"
+size = 7016
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/examples/simple_self_play.rs"
+hash = "10ba49d0b6a8b0cb7997d8fac238fab9c46f613b612f2f512274b84d70fecbbe"
+size = 3774
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/examples/a2a_self_play.rs"
+hash = "42e15eb3098a1c7a1c6a7c393b7b4ab5897025c81ef24e32f40368ab5d81aafe"
+size = 8505
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/templates/construct_base.tera"
+hash = "74f37ca4ef157c28afce161d578c94ac2636e6eb0bef923dbf7227e3037169a6"
+size = 285
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/templates/agent_module.rs.tera"
+hash = "4af8ee6e44c16ecbbf67cb55f9930c58ca938390318d1497ebf3a7fb4169bf17"
+size = 1675
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/test-zai/src/main.rs"
+hash = "66d37bff7e896e0af35948f129b4e40091a73954eea310462196b2ca220a9b96"
+size = 3639
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/METRICS_FILES.txt"
+hash = "20938440b81d1dd50b8215919e8edc2cb056e6ab18c0ab3f82c07087f7faa418"
+size = 9341
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/Cargo.toml"
+hash = "9401d7e486946a09a10ba3cd825ca48855e3148a695c8a38bb6fdb8857eabd0e"
+size = 1983
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/migrations/001_create_reimbursements_rollback.sql"
+hash = "2c2bb5b2c1e9f25145f0c5436d84332c900446324b55078fff0fcd5afedb59a8"
+size = 708
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/migrations/README.md"
+hash = "1db58ff1d400b3931d5bb3ae5285ee6b940370cc17bd18a42cbc5c90870cc5d3"
+size = 1633
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/migrations/001_create_reimbursements.sql"
+hash = "468a331b19ea7f60aae301656c585ea452f05307fc4df93072ab0a5c8aeae1a2"
+size = 3405
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/bin/reimbursement_demo.rs"
+hash = "1b7dd17a49184182d647837e8a8f994c64283cbaf1becaf8976bea396ff7dec1"
+size = 25718
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/config.auth.example.json"
+hash = "613c48dea3268dc1fe94659950297d9560401227941baca62338bf0deada5e9f"
+size = 229
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/README.md"
+hash = "77c57dd414782424aea409d8421e280ab03c2632b5fd74805309dc3eaa28ed09"
+size = 5564
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/config.example.json"
+hash = "a1e41ec3bd69e20cda75cbd221369257b497e193c4c3f94c37f0dd268c977609"
+size = 108
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/.gitignore"
+hash = "cb43051e103f43408ad06fe1c44cea0492f41d473265615ec4cede6939a4f7e0"
+size = 8
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/static/styles.css"
+hash = "ffd6d7a953ae9ecfce0286f7bd1161baf1291b8acc97aa2ba893e7bb7fa281cb"
+size = 13431
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/examples/test_metadata.rs"
+hash = "7b6e5e33d1243546fe3d2cb4a2b78ba3009f276acc3f9e3b62560525adfec98e"
+size = 4136
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/examples/test_metrics.rs"
+hash = "c20381d81a527a1abdaa3023a0473d5df8c76898156711c6c72e49a3d30cdf1e"
+size = 4951
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/examples/test_config_demo.rs"
+hash = "d572680e74bdeba9b3b94257859bac6fbcde36f684507da16a3de91669025c13"
+size = 4153
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/examples/test_handler.rs"
+hash = "0d4a7b68815e51c753fc07d7d26a9432187a27e8aefab5deb48a0b54eeff0244"
+size = 4596
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/examples/test_sqlx_storage.rs"
+hash = "2c291909d0197f677333f47ebceaf324ab06b5159958c893cce10f918f7927c5"
+size = 1648
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/templates/index.html"
+hash = "bd34c0116d8e43acd3bb1fb5b8139041cf46d180784305fcec6de8cde4a009f0"
+size = 4305
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/templates/tasks.html"
+hash = "013fe3851829f3457e123ec45063ef40ae4fddeff6651bc98af5855ed9e02f73"
+size = 2849
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/templates/expense-form.html"
+hash = "e2deaa6c92ea2317c4fc39b3a9415dfd5f428364385c1226c56acab6a55ec2ee"
+size = 3848
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/templates/chat.html"
+hash = "e7e2202137f1b0983af82f8d0e2ba6ba39b7205368ca455ff6f9b177e2689d4d"
+size = 12672
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/config.sqlx.example.json"
+hash = "e004f455138e995213aa9c6f5adf2dabf4fef21a39a6db23fd0ae49ac791b009"
+size = 204
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/config.apikey.example.json"
+hash = "2005aabf1673ac13f3383b0aad53119b25a0912231151493d46013f78e4b6b3c"
+size = 337
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/src/lib.rs"
+hash = "091e6c2bfd84d05ed695e9fbc9511b380cf15cdaa3aec3401646532693237765"
+size = 29
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/src/reimbursement_agent/types.rs"
+hash = "e5c314033459553a970c3650d1ab9fe8a165a9bedb41a17b965d3ffa2662dd78"
+size = 8558
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/src/reimbursement_agent/handler.rs"
+hash = "18d2fd52ed57f74da421cf673a54a11cedf6690f72c034922d95381879a494f8"
+size = 78458
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/src/reimbursement_agent/config.rs"
+hash = "4ffd68a7e651e8c08315b8ecbd248b8d104c155fad223e4d104b2c75a0951b89"
+size = 5981
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/src/reimbursement_agent/server.rs"
+hash = "f22f9ed8f8bbbba487199ddb3d80392bd980ee49280ab75cdcd896902ffa63d0"
+size = 18564
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/src/reimbursement_agent/mod.rs"
+hash = "2be04b8c396ee81fb978746adc5aeafb25ffa83c6a1457596cd8d2581fc964e0"
+size = 370
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/src/reimbursement_agent/ai_client.rs"
+hash = "77e7f5e329f122797337b6498c73fd8e7549c69aadd201be2d315c24a9c16d89"
+size = 7448
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/CLAUDE.md"
+hash = "fa09cb52d5e963fbc4b40563348b8ccfd1ae5f4fcfa6f711d463bc44bb0a3c09"
+size = 4965
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/Cargo.toml"
+hash = "221677b410df6d296d7599445e2cc9e5f4c34af7adca698596c50e2520587de8"
+size = 1248
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/IMPLEMENTATION_SUMMARY.md"
+hash = "654e07c12aff3be830151f1c1b1ff5965b193b6bc97a8e465d0b25d1a03d22aa"
+size = 3918
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/MCP_TASKS.md"
+hash = "8dae8026f74caa42ac7710d64ff50cc209ed30d527f00c0c6d398baea37dc505"
+size = 10376
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/tests/session_manager_integration_test.rs"
+hash = "d85bfb359b26e8f0de4b42cd4249c11ec74eb39a32e630ab7df08402ab68fec1"
+size = 5820
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/docs/STREAMABLE_HTTP_SERVER.md"
+hash = "50a2d2134c7438eaa8abd29623555091f87e655d76af06b477e13dc0167e81d9"
+size = 10730
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/docs/streamable-http.md"
+hash = "9cf8bffbaa4ed4ba3eb14e6f33538fb488c7674a97e1c769720bbfa290e94914"
+size = 9208
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/README.md"
+hash = "a27e248ceb07d39a4fd4e6d42214af6011647364098979b414ab37d9317a2471"
+size = 1595
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/examples/streamable_http_demo.rs"
+hash = "c13a4af16df4694e667403e7b79339048b6e6f91e217fec9df3de71e8264c3b5"
+size = 4169
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/examples/sse_streaming.rs"
+hash = "22c825650f3871b66f94708e38b9338da9f47f07ebf9a5f9dd847949e83fb93a"
+size = 4501
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/examples/http_session_handling.rs"
+hash = "d2346fc13cd1bf8a0dfc9c5d1ef991f0d051a849b68324575a521fefcf01b6df"
+size = 6698
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/examples/mcp_tasks_example.rs"
+hash = "97dc922632298b515557821432d9a38d04c6bcf00c288d7ce43c8d4a48989184"
+size = 6239
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/examples/minimal_example.rs"
+hash = "7d6611f41f36711f65549fbc7c2ac94a9666dfae26a79b88a9d6942b95e1a53b"
+size = 3397
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/examples/streamable_http_server_demo.rs"
+hash = "51943bf4fa1708fc0406e2fd89609dfa69b0975870616952217ebc95a196c9fa"
+size = 2162
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/examples/session_management_demo.rs"
+hash = "03a10426527dd42941f3a8cc0854397462a742c0b832ec4f8bbca6f09d114814"
+size = 5004
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/STREAMABLE_HTTP_IMPLEMENTATION.md"
+hash = "c37e268c38c15245fe2a8ed244af88bb9ee1c00b5f1957bf72c9a7ab340d776b"
+size = 10525
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/SESSION_MANAGEMENT.md"
+hash = "5e09206d617bd5706d3bef5a4de7e4cbffbbe24c25ff5fe16ec06d4bee24e6ad"
+size = 8344
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/message.rs"
+hash = "a1068303dac689078652b272caba2530edd6d62e7a05695b8e715e09e966d634"
+size = 2400
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/transport/mod.rs"
+hash = "6fb65dc5bc55bf335e33613232d587443617ead6e2964e466b31b1e119887407"
+size = 377
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/transport/a2a_to_rmcp.rs"
+hash = "77a8e020d65c6924855a554b59b3002b0c7e64e229824c335dad0032a429af7c"
+size = 1914
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/transport/streamable_http.rs"
+hash = "4ab9c53cf0343a6e693845224658ecfffbe7c04b238d7aa9f034f8bea58b0e7b"
+size = 17483
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/transport/rmcp_to_a2a.rs"
+hash = "c67255ab36c964f8bf99eafbe90183ea936d42bb6e52e0247df79a2e24d01719"
+size = 1764
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/util.rs"
+hash = "9d0067440bd7b196d0e4cc0857bd7a82fd07579b9bc6859c0d602886b043e317"
+size = 1332
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/client.rs"
+hash = "90bdfd5d07652ab32d8936cd48b6ae56321e2dad1e90a6952f27235996608435"
+size = 3670
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/error.rs"
+hash = "039e16bcfa739458327492279542bdeb3e260b2e19412f2b5800b3b487cb3b6d"
+size = 2951
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/lib.rs"
+hash = "6078244ecb1a26463f31dc0032ec10d48136e34fd633c21c5a9c6ee1a4527a96"
+size = 2664
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/tests/mod.rs"
+hash = "e279409af42d255dae5e9737461c453d6d2c153e5b858b10462b8e50dcf6b61d"
+size = 7647
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/server/mod.rs"
+hash = "c59c4175913c8dc087bf8838c6ab1bc48f8f92988a7a7ca9e908bfa22e54dfcb"
+size = 368
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/server/streamable_http_server.rs"
+hash = "b00edff7f8d655dbb1c56a274510a4c93e442f3545ee12168c01078a06147371"
+size = 14853
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/server/rmcp_a2a_server.rs"
+hash = "9930786f419d3fc92fb2aedb744e98783cdb9ff5ed5567cc7363b45399874b57"
+size = 18639
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/adapter/tool_to_agent.rs"
+hash = "7df78c50bfc3fdf8e32ecf6cea09729cb7161ac82f5e65500dddf83e6b132b49"
+size = 4488
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/adapter/origin_guard.rs"
+hash = "8715d17749a4bddffd9ec22bbe663733eff949e1f2ec966ffbf44c6ae94eb6b9"
+size = 7617
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/adapter/session_manager.rs"
+hash = "16e41100d324de35b136650f91cd0318514dcd87d073deed67c27582766e205c"
+size = 10303
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/adapter/sse_manager.rs"
+hash = "cdd81bd5ee2d9dd1cfb9166addd386b76ed2efc6fb4bbc671fe27b02a32afd69"
+size = 13995
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/adapter/task_wrapper.rs"
+hash = "e951f464fab9f193e5068d13187a41fe1fa3a1fd8e90ea05a6c7456f43aa3dd5"
+size = 11898
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/adapter/mod.rs"
+hash = "d3ab5e378767703ad2f60435799d8182aa5cc781e922013e1adebd7f9cea0558"
+size = 547
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/adapter/agent_to_tool.rs"
+hash = "3070c3800f673f6670cb85d4d15c0a11043e9b356d7959769c49aa6bf11ca406"
+size = 3836
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/application/mcp_task_handlers.rs"
+hash = "c7aa5b43ebf6ac13972e6855b946cc68b043fa0c3e788a805451d915e6e7650e"
+size = 9760
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/application/mod.rs"
+hash = "6a066ceea742ba784dbafff0c5fe3caddebd54ca0cd5b62ee7ba6aca76b129ae"
+size = 188
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/port/session_manager.rs"
+hash = "6e15e27e407ed336fc96e43f71149473bf64a737f1972700e6a535d8a7fd602c"
+size = 3160
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/port/mod.rs"
+hash = "0f427c85b4838ebd077b738f22235dd2ba81237a7d93df23635e73431323c5a7"
+size = 514
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/port/mcp_task_manager.rs"
+hash = "40331d1e3072bd36a9b7b7e362933c9c4d62246501cacc8ec2f55541938589ee"
+size = 2745
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/port/origin_validator.rs"
+hash = "b060abee3a0b97d2a8bee2b65e8f6e7ab66246c737da36cf33853de04ac73691"
+size = 857
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/domain/session.rs"
+hash = "8ed5476262cb1da68e9b0b7e6efd5905158c99fdc61330d31ca46ed90f3302f1"
+size = 3114
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/domain/mcp_task.rs"
+hash = "49588bf6c843543e66d784315895d7fc384020b6023ae79ca85db85c2f1ece40"
+size = 4068
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/domain/mod.rs"
+hash = "fbfd9f96f9267f4404a76dabb5e297c5795305b6c9addcdfe71b2cd2210cdc30"
+size = 288
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/Cargo.toml"
+hash = "3d535f428c22a0874d5b5c1506fccd52bcd8ff3ebe4aa4bbcda10b3d18680879"
+size = 1324
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/README.md"
+hash = "abd6113d38e44aae5749f65a9cee3f07ff1f3a31e7ea86f80f6ffd5441a2f011"
+size = 3450
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/lib.rs"
+hash = "83e7e9d40e6ef50e9d30595ff28d679b87771214cae757e120f82b4e504e1536"
+size = 2212
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/adapter/macos.rs"
+hash = "a01e6ae102adc096cf419ff14b32937497de3361341ec7d3e6a7d8628e647ae2"
+size = 11748
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/adapter/stub.rs"
+hash = "0783bdbb540657f28057743eec9f62994a2c281420b00f9633b2234b2fd3a617"
+size = 1782
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/adapter/mod.rs"
+hash = "b821f1ccdb0ba20a39d6eabe640eeca8df2274e37d87b75897ee394395d1e772"
+size = 331
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/main.rs"
+hash = "22ae3fbdf5811bdbe0b12793dc931475568b3233e199f99ee25d5c527df15cfa"
+size = 2542
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/port/mod.rs"
+hash = "8ac789bc7cce17b40c9c71519d99d25f42f9c2ec80d5dc12e9c307ebd0f262f9"
+size = 135
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/port/actuator.rs"
+hash = "5b1e6ffd03423115dde3794195d7fcbb3ec184bebd8df8f15577a1ce70d3a121"
+size = 1554
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/domain/error.rs"
+hash = "474b7dbaf6dc1e621d94eb32d338904bb7318e4cae2909a06fe895e51902acea"
+size = 949
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/domain/mod.rs"
+hash = "c3aec57b969156e0a2ae2d65bce3330054f8a0e527f1807e5f6771998b3ead3d"
+size = 187
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/domain/actuator.rs"
+hash = "187a1efd8139d0abecf5cab12dc8ff6a76822cd8d9c6d63ec87dc94ef9a786bd"
+size = 2763
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/TERRAFORM_SETUP.md"
+hash = "6fa2aa5b5c0d7e0d3ac3bbbf4015732584c40f2ee7bcb89feb75f9694d528f9d"
+size = 10467
+language = ""

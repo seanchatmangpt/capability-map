@@ -1,0 +1,11 @@
+id = "72099fb8-5c5c-4021-b5e5-7fd0986a82c8"
+timestamp = "2026-09-14T22:06:43.659216+00:00"
+root_hash = "90f5942bc731ceb0635e12962723854206ba765f35ff010420208c59f31587c4"
+file_count = 1
+total_bytes = 100
+
+[[files]]
+path = "/Users/sac/capability-map/fixtures/tiny-repo/src/main.rs"
+hash = "aaaa"
+size = 100
+language = "rust"

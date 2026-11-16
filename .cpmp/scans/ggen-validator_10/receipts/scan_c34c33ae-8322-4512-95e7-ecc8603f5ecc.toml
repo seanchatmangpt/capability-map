@@ -1,0 +1,17 @@
+id = "c34c33ae-8322-4512-95e7-ecc8603f5ecc"
+timestamp = "2026-05-28T05:19:50.061336+00:00"
+root_hash = "937c3c2ff8ffe2710ec33d06d2f3c65cbda0b012078301c21724a31e6181214c"
+file_count = 2
+total_bytes = 4512
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-validator/Cargo.toml"
+hash = "c95bbdf493dcc1250a79ef2528909b32cee2b927fa1d1bb9cafaae434396bbe9"
+size = 670
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-validator/src/error.rs"
+hash = "7b37300d898abd14dbf87e9a715dbe540965af3169d02a040e2f49b8800d7133"
+size = 3842
+language = ""

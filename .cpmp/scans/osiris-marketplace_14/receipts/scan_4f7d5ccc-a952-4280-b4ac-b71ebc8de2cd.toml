@@ -1,0 +1,161 @@
+id = "4f7d5ccc-a952-4280-b4ac-b71ebc8de2cd"
+timestamp = "2026-05-28T05:19:50.240373+00:00"
+root_hash = "da87562c34390eec3f0e4796da547ed5be49fbe2d9fa67bbfdc7cf2e724df423"
+file_count = 26
+total_bytes = 218658
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/IMPLEMENTATION.md"
+hash = "a0500d0d0ce027aa2a8b66b8b34484d747ec4f5c6ec7cec79aafc441e4a90547"
+size = 7091
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/IMPLEMENTATION_CHECKLIST.md"
+hash = "48d45018d8c903234610a30ac7690238a59536997565d0c01966db23ded18942"
+size = 9976
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/Cargo.toml"
+hash = "679c8e3a6ffddf119aacaa0c2f0c3cfb53d31cffe7650115c194f6d7226ade35"
+size = 1832
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/IMPLEMENTATION_SUMMARY.md"
+hash = "4184df17d429b0098995744c62f95191268551c3defb18f1df0759edc81a86ac"
+size = 11925
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/Cargo.lock"
+hash = "f6b6041dcd73b4bf03c93fd3c4210ab5503abce437e0fc6710916886fde1ccc4"
+size = 69810
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/USAGE_REPORTING.md"
+hash = "ce6b715c1f23f85b99aaa26c2beba337d077e6ed5f481f52a5917e678b0eafa0"
+size = 11692
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/README.md"
+hash = "733359e46097e51c9d9c218f0a1bb2b465d5ef564a532c432f7cf097ca323786"
+size = 4098
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/examples/usage_reporting_example.rs"
+hash = "fa3bf429fa53b1f06b235809c5ccdc2d604a421378844245b53b9dda4349b560"
+size = 6859
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/SERVICE_CONTROL_IMPLEMENTATION.md"
+hash = "71b88f97e04eeee53e00e19674e49a65b44e1a18d95797f5b04b2071c53bd7ce"
+size = 14974
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/lib.rs"
+hash = "48fdf3bc9bfbacc5b998c6be812be39f89e1d453d840030492a435cc770d06b4"
+size = 2918
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/adapter/service_control.rs"
+hash = "4c181d9ea24640252b2298dacdd8c1e200ba1ef75943ffc2662f05fd2d7d0687"
+size = 10596
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/adapter/procurement_api.rs"
+hash = "a36c4bb4d9b879911c273531734afa676f9ea2a5780ba8d6244f2eb330337e8a"
+size = 9144
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/adapter/mod.rs"
+hash = "e2b6c062d1b0aa89ab6ee18c6ad44c9c2ed0228a2afb29e66f4c31811b2b232b"
+size = 557
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/adapter/pubsub_consumer.rs"
+hash = "e67e7c451c3042d357dce63757b918f49d9502138fce7c70c7e01803076c0ac8"
+size = 6896
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/main.rs"
+hash = "5ad24c0d20376068c4292b8668746d7f69edd2a911f5267c6fe15773e554b58f"
+size = 7848
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/application/event_handler.rs"
+hash = "4284885063b3a88ea735f0412e66364f3bc8a5586638957f94594b10e576c8e9"
+size = 7311
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/application/service.rs"
+hash = "e00f95d399b842d63c64dee1a2371bcdb67acf7f7d61e47fc8f7ef74e7e572fa"
+size = 1903
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/application/usage_handler.rs"
+hash = "d13aa3214e886223e5840ae53b96a93fddd39ceb5ca02242ccf21c2726a65a92"
+size = 8222
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/application/mod.rs"
+hash = "c8ea014a96cddf98c6a5f7170bd314eaaf92725491925c74e0aca6eeb10b4c73"
+size = 433
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/port/mod.rs"
+hash = "12e2e06dac7c5cf771912ae2aa28e5d3039bb6f14db3b952002a03071939cd10"
+size = 488
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/port/account_approver.rs"
+hash = "7c3ee70dc7a51e03e4e9707c45024e32a4075516a55eb798c2aab974075e449f"
+size = 3273
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/port/usage_reporter.rs"
+hash = "085de075e985b635888ef9478f33babe0469d8aa39be2ecc6a516e6468c55ba6"
+size = 2834
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/port/event_consumer.rs"
+hash = "da7e71673b84f05eca47dd13ffba9322c49406be5bb4809bd6d926e6b2a9179c"
+size = 3214
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/domain/entitlement.rs"
+hash = "e2f330ff0389fe514e7bbbfbf388b1ee41ffb2e2caa4d3734aa4d3e0828544e6"
+size = 6458
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/domain/usage.rs"
+hash = "82c687dbcef8a25bd28cbacc226b8d630df45d14df1f188c4265e70bc0db524f"
+size = 7805
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-marketplace/src/domain/mod.rs"
+hash = "71b5cca09765ac305105957beaf7cafe151356b64f3ae0ad0219aedfa8ef183d"
+size = 501
+language = ""

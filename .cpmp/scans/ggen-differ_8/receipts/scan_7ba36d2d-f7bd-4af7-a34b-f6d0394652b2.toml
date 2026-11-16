@@ -1,0 +1,11 @@
+id = "7ba36d2d-f7bd-4af7-a34b-f6d0394652b2"
+timestamp = "2026-05-28T05:19:50.033692+00:00"
+root_hash = "2cee1526aef832e2a95d2ce21dda534b1a2f4f3e90f69982c7c13932a7f2b9fe"
+file_count = 1
+total_bytes = 778
+
+[[files]]
+path = "/Users/sac/a2a-rs/ggen-differ/Cargo.toml"
+hash = "0c44fb8581cdeb6a4b623ad36cc0d5b0d41fb0bba5458877199e8185c714e5dd"
+size = 778
+language = ""

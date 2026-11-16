@@ -1,0 +1,173 @@
+id = "6d912e81-4be3-403d-93e6-ada41bdd2ace"
+timestamp = "2026-05-28T05:19:49.858899+00:00"
+root_hash = "a56d5579751231e514f226f65302a8316f7ddb70fe279f84ac453c0704001adc"
+file_count = 28
+total_bytes = 215894
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/Cargo.toml"
+hash = "9401d7e486946a09a10ba3cd825ca48855e3148a695c8a38bb6fdb8857eabd0e"
+size = 1983
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/migrations/001_create_reimbursements_rollback.sql"
+hash = "2c2bb5b2c1e9f25145f0c5436d84332c900446324b55078fff0fcd5afedb59a8"
+size = 708
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/migrations/README.md"
+hash = "1db58ff1d400b3931d5bb3ae5285ee6b940370cc17bd18a42cbc5c90870cc5d3"
+size = 1633
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/migrations/001_create_reimbursements.sql"
+hash = "468a331b19ea7f60aae301656c585ea452f05307fc4df93072ab0a5c8aeae1a2"
+size = 3405
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/bin/reimbursement_demo.rs"
+hash = "1b7dd17a49184182d647837e8a8f994c64283cbaf1becaf8976bea396ff7dec1"
+size = 25718
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/config.auth.example.json"
+hash = "613c48dea3268dc1fe94659950297d9560401227941baca62338bf0deada5e9f"
+size = 229
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/README.md"
+hash = "77c57dd414782424aea409d8421e280ab03c2632b5fd74805309dc3eaa28ed09"
+size = 5564
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/config.example.json"
+hash = "a1e41ec3bd69e20cda75cbd221369257b497e193c4c3f94c37f0dd268c977609"
+size = 108
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/.gitignore"
+hash = "cb43051e103f43408ad06fe1c44cea0492f41d473265615ec4cede6939a4f7e0"
+size = 8
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/static/styles.css"
+hash = "ffd6d7a953ae9ecfce0286f7bd1161baf1291b8acc97aa2ba893e7bb7fa281cb"
+size = 13431
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/examples/test_metadata.rs"
+hash = "7b6e5e33d1243546fe3d2cb4a2b78ba3009f276acc3f9e3b62560525adfec98e"
+size = 4136
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/examples/test_metrics.rs"
+hash = "c20381d81a527a1abdaa3023a0473d5df8c76898156711c6c72e49a3d30cdf1e"
+size = 4951
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/examples/test_config_demo.rs"
+hash = "d572680e74bdeba9b3b94257859bac6fbcde36f684507da16a3de91669025c13"
+size = 4153
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/examples/test_handler.rs"
+hash = "0d4a7b68815e51c753fc07d7d26a9432187a27e8aefab5deb48a0b54eeff0244"
+size = 4596
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/examples/test_sqlx_storage.rs"
+hash = "2c291909d0197f677333f47ebceaf324ab06b5159958c893cce10f918f7927c5"
+size = 1648
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/templates/index.html"
+hash = "bd34c0116d8e43acd3bb1fb5b8139041cf46d180784305fcec6de8cde4a009f0"
+size = 4305
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/templates/tasks.html"
+hash = "013fe3851829f3457e123ec45063ef40ae4fddeff6651bc98af5855ed9e02f73"
+size = 2849
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/templates/expense-form.html"
+hash = "e2deaa6c92ea2317c4fc39b3a9415dfd5f428364385c1226c56acab6a55ec2ee"
+size = 3848
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/templates/chat.html"
+hash = "e7e2202137f1b0983af82f8d0e2ba6ba39b7205368ca455ff6f9b177e2689d4d"
+size = 12672
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/config.sqlx.example.json"
+hash = "e004f455138e995213aa9c6f5adf2dabf4fef21a39a6db23fd0ae49ac791b009"
+size = 204
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/config.apikey.example.json"
+hash = "2005aabf1673ac13f3383b0aad53119b25a0912231151493d46013f78e4b6b3c"
+size = 337
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/src/lib.rs"
+hash = "091e6c2bfd84d05ed695e9fbc9511b380cf15cdaa3aec3401646532693237765"
+size = 29
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/src/reimbursement_agent/types.rs"
+hash = "e5c314033459553a970c3650d1ab9fe8a165a9bedb41a17b965d3ffa2662dd78"
+size = 8558
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/src/reimbursement_agent/handler.rs"
+hash = "18d2fd52ed57f74da421cf673a54a11cedf6690f72c034922d95381879a494f8"
+size = 78458
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/src/reimbursement_agent/config.rs"
+hash = "4ffd68a7e651e8c08315b8ecbd248b8d104c155fad223e4d104b2c75a0951b89"
+size = 5981
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/src/reimbursement_agent/server.rs"
+hash = "f22f9ed8f8bbbba487199ddb3d80392bd980ee49280ab75cdcd896902ffa63d0"
+size = 18564
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/src/reimbursement_agent/mod.rs"
+hash = "2be04b8c396ee81fb978746adc5aeafb25ffa83c6a1457596cd8d2581fc964e0"
+size = 370
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-agents/src/reimbursement_agent/ai_client.rs"
+hash = "77e7f5e329f122797337b6498c73fd8e7549c69aadd201be2d315c24a9c16d89"
+size = 7448
+language = ""

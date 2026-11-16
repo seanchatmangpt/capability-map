@@ -1,0 +1,65 @@
+id = "0200d69d-3dab-4f7c-b758-a84be35f58ff"
+timestamp = "2026-05-28T05:19:49.886812+00:00"
+root_hash = "360fc39c241c7206cdb08e97771f25f4a75190c42f3d987209da7f6d786af2bc"
+file_count = 10
+total_bytes = 35747
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/Cargo.toml"
+hash = "5dae4218bd7326db04aaa91ed462f1ffc26b5d7857336703005c7aeac426f19b"
+size = 920
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/index.html"
+hash = "66a8a275e23fe13bb7329a3411aa0e55bc87cc29c08b51d9441f8e25c5ec1ace"
+size = 412
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/README.md"
+hash = "53539c2c24b7e1d1c230380ce245f7fe04324492c6466edc2b16e659eb75e134"
+size = 4416
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/src/styles.css"
+hash = "f5dd6ac300bebb129920e59822dbaccc1438d01c26b26805a1dc31f8da85e1fc"
+size = 14648
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/src/lib.rs"
+hash = "20a119db0c106be610f92ba23dfe848f054c90d7e993fc98e695cd007954630b"
+size = 2345
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/src/utils/formatters.rs"
+hash = "2abe1534a3fc84391249b8c7e067a82e6a61070bcc9ec92817ec3d4027304135"
+size = 1585
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/src/utils/mod.rs"
+hash = "5df81645d1b971f1fd57b1ad6f92b717b45dc9a874900400e6921f6ee65cb213"
+size = 129
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/src/components/task_viewer.rs"
+hash = "d1805591b5a348ec3d4e996f63dcded2688ee9b6999542edf13c9698a586515a"
+size = 4259
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/src/components/mod.rs"
+hash = "2ff40bfa1c0222e8cf5edaf8486e6d146dfb2a338909ce981161dedd0892cdce"
+size = 173
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-client/src/components/streaming.rs"
+hash = "dd44cfe28d76115ab05f187aa256e784b3ee2c36c8db204eeabc466f6da93553"
+size = 6860
+language = ""

@@ -1,0 +1,83 @@
+id = "3d1194d7-e963-48b8-9775-22abc4e46542"
+timestamp = "2026-06-08T07:40:22.474327+00:00"
+root_hash = "d0b5257d572210e0bbb253178f03a8c743f62a67b5192169924b8bf39d70c217"
+file_count = 13
+total_bytes = 9603
+
+[[files]]
+path = "/Users/sac/capability-map/fixtures/tiny-repo/receipts/3eb21a97-d717-489e-84ef-eee9d4f83553.receipt.toml"
+hash = "03a2a9291b4c867f5548d38585ae6b7626f4c4b249a706a7b8d345c5e5f9457f"
+size = 1983
+language = ""
+
+[[files]]
+path = "/Users/sac/capability-map/fixtures/tiny-repo/receipts/cce68fff-e3ac-4a28-ac50-9f5a80dd252e.receipt.toml"
+hash = "a11c7959eb749fd73841e3319f838a0dc5ec867a93ff9df2de5c3b064adf6238"
+size = 444
+language = ""
+
+[[files]]
+path = "/Users/sac/capability-map/fixtures/tiny-repo/receipts/08adb1d9-3bae-430f-a95c-9dc9739405b6.receipt.toml"
+hash = "75fb3405350a061c49cda6f90f2e51dc638489d11459d4cbcd9ad5358559a4b3"
+size = 1089
+language = ""
+
+[[files]]
+path = "/Users/sac/capability-map/fixtures/tiny-repo/receipts/17894813-a53d-4c26-9cdb-336e55059454.receipt.toml"
+hash = "5726734aa5bd112e6691b9b3b7fd929e2a601860b3315e7d63bee91891c4721c"
+size = 1089
+language = ""
+
+[[files]]
+path = "/Users/sac/capability-map/fixtures/tiny-repo/receipts/801051f3-34b3-473d-8c60-b668223f2dd3.receipt.toml"
+hash = "7f5c031a6c500c20a3798456a2777fd9afc80fa327df49ff579bbb43aa41b09d"
+size = 1983
+language = ""
+
+[[files]]
+path = "/Users/sac/capability-map/fixtures/tiny-repo/receipts/f3dcccbd-18b6-4ef2-9835-d67cb4f5ce0b.receipt.toml"
+hash = "8a47cfeb393f48278afc42f4fd3d6ad5a3377054d37f8af8e53e54881a4ed40c"
+size = 444
+language = ""
+
+[[files]]
+path = "/Users/sac/capability-map/fixtures/tiny-repo/receipts/ffc6a41a-2be7-4ae7-a76f-d71fa46c7a62.receipt.toml"
+hash = "86be7daa8941e35d3da93fcb9a4b6af7f6dbf209bc2620be0fbd2c30ba1bd8a2"
+size = 323
+language = ""
+
+[[files]]
+path = "/Users/sac/capability-map/fixtures/tiny-repo/receipts/6fa18c6d-f852-43f9-b4c6-8ae922633d75.receipt.toml"
+hash = "3b2968ba849d3a60df71f30f6e427d7755591f97bd8dd2a7ce3c5970f0320a7e"
+size = 323
+language = ""
+
+[[files]]
+path = "/Users/sac/capability-map/fixtures/tiny-repo/Cargo.toml"
+hash = "d042cc0589e8136357b21bc4d416b487711f93920bc2abd220627ca314b871c2"
+size = 64
+language = ""
+
+[[files]]
+path = "/Users/sac/capability-map/fixtures/tiny-repo/tests/receipt_test.rs"
+hash = "73b00f0c05948129cc6c8001fb5f9c6e2f44f411b19099da02147f108c100430"
+size = 598
+language = ""
+
+[[files]]
+path = "/Users/sac/capability-map/fixtures/tiny-repo/README.md"
+hash = "b699b28bb2a236e602ede9b9fa0947d7959cf27e8fc0b426c1a93eea349a9f55"
+size = 309
+language = ""
+
+[[files]]
+path = "/Users/sac/capability-map/fixtures/tiny-repo/src/lib.rs"
+hash = "61018e84203fc1056a5570f8625787f1d009604d7baf2ee08566dcccc3d1f0d2"
+size = 698
+language = ""
+
+[[files]]
+path = "/Users/sac/capability-map/fixtures/tiny-repo/src/main.rs"
+hash = "8b24bc6345b2d5a3fc9cf6f6319d5468932dce0a569adaa356f2cab9a51d0ab2"
+size = 256
+language = ""

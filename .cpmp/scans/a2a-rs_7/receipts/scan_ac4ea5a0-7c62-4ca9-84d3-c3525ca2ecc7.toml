@@ -1,0 +1,839 @@
+id = "ac4ea5a0-7c62-4ca9-84d3-c3525ca2ecc7"
+timestamp = "2026-05-28T05:19:50.018667+00:00"
+root_hash = "601c80bff51ce32248142d2fc7ea86b43d6315b97da5109569f0d796e34987d9"
+file_count = 139
+total_bytes = 1467937
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/Cargo.toml"
+hash = "903789d8d1e78a5b82ebebd181960fcdb36a29b4e6a44cd260e3e76fc5cda9a3"
+size = 5687
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/migrations/002_v030_push_configs.sql"
+hash = "59e942dedb688fac371765c294802477b2ca31872c82b0482b78d9328161476d"
+size = 1310
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/migrations/001_initial_schema_postgres.sql"
+hash = "d7aa23a52faaf50a495a041efa718e8840a4c6cc828f47fb545207910d96e52c"
+size = 2184
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/migrations/002_v030_push_configs_postgres.sql"
+hash = "642c86e8563788a1fca055c523da649a70866a05315a66d9f0ee351706c74822"
+size = 1401
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/migrations/001_initial_schema.sql"
+hash = "7e96c59b5f85f205f81e05cbb3ad32e2fff98f2b514d8071ae5ced02d546420f"
+size = 2092
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/migrations/002_v030_push_configs_mysql.sql"
+hash = "57131810b03d3c87900c0b16857e89e5463e1f48145b962ebd78795cacf1bc77"
+size = 891
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/migrations/001_initial_schema_mysql.sql"
+hash = "8a761774a796288308c93466da1f0c8c9bc7624fbbd7b954099b03a6dff87427"
+size = 1897
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/CHANGELOG.md"
+hash = "413203c6b4474b9b38d06490f0d1aea51158cf8c47b7039ae40ba1a30494148b"
+size = 9108
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/coordinator_test.rs"
+hash = "900ecf0d6a4cc732c94f715d40f323fa6c46265d8139b480f98a1d3f9b72ccc5"
+size = 35733
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/domain_unit_tests.rs"
+hash = "9de2dd19e05a5cf4ad97cd87f708c69a9873fd4261c74ee01d63719076908607"
+size = 25771
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/unit/port/streaming_handler_test.rs"
+hash = "e1fcadcbbfb2713641299b4987f706cb7240104e7d332409c593734e78817df3"
+size = 16545
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/unit/port/task_manager_test.rs"
+hash = "4cec013a7d6f82240077beb13f0e699c1745b1ce86c592de99359d43f1d167a0"
+size = 13978
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/unit/port/message_handler_test.rs"
+hash = "7f086de704a398265a7582bfaae8e0c4c5c8a9a8747cd6adfef2dc6549c2d59f"
+size = 15479
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/unit/port/mod.rs"
+hash = "f9692677041e79f1b727d108849c819b8258e0a204911488f0c249f85ea457d1"
+size = 764
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/unit/port/authenticator_test.rs"
+hash = "693481f2c1ecb56067b6f04e9102e889d7aad4d38bd30403aa4901bcfbb6b416"
+size = 17730
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/unit/port/memory_store_test.rs"
+hash = "5378b9d5ff1b0f9d025ef1434a195dfb57b96231b7559f2c5ab49b5977f624cc"
+size = 24535
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/unit/port/notification_manager_test.rs"
+hash = "adcc8ab1cfda4a7468f2ca0b1c089bce2f85b6498c4fb3dad5e3e5fce499ace1"
+size = 14756
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/unit/domain/mod.rs"
+hash = "47ef5d2519dffa2524e941df69fe1c8d595657cc339facfea4f78510428a845d"
+size = 499
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/crypto_integration_test.rs"
+hash = "549b74dbceeaf9994de610d844044d3a426ada0ab89c926c8c7a6f60785d073f"
+size = 14367
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/websocket_test.rs"
+hash = "844545a0133ea052df326873507bf4266a94bd606e680318ac5035c24291db2a"
+size = 5890
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/websocket_production_test.rs"
+hash = "d7bdb82b5b35bace895740fcb382a4b589254aed4db17b80d9cc59a25db3d08a"
+size = 9572
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/push_notification_crud_test.rs"
+hash = "9424dcd8e3706b5d014ceba1402b040d120f57506e4bd86b62a112f9f4d59eb8"
+size = 12089
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/authenticated_card_test.rs"
+hash = "beba3a17bf635e8837a93417d93a9772983516409f1584329e537f31a837ad0e"
+size = 8345
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/push_notification_test.rs"
+hash = "641c1a398c10e7154aba8fc7dc8b8cb6e403b8edfe821fd1268559b45b812891"
+size = 9366
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/websocket_quick_test.rs"
+hash = "fbff7565a2311a5d59f7428172857ba7863c2a53b7df39bdbe120cb88383c087"
+size = 1072
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/task_list_test.rs"
+hash = "e2695ec5b82e4f4f7c31e175c081d022f0c3bca807c6e7b18fc56d15ae5d9c45"
+size = 17797
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/integration_test.rs"
+hash = "33b98945d9bdc505d6f5e0ee7ed047989d41eb89a1cf58869023361c81d52cd9"
+size = 8331
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/spec_compliance_test.rs"
+hash = "0183e70d6dc59be9ff68256e5fc0b529ae9a1c522f2b57008fda65a47cbc3056"
+size = 37814
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/property_based_test.rs"
+hash = "e3ba9219911dcfe7fca7929473c91177541bf415362e2928950cac5e1dd8d6be"
+size = 16361
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/common/test_handler.rs"
+hash = "683ec20874548c847b1e80ef965cd7cd33e0d82a3140f386d9aa4a3600d2d2cf"
+size = 11629
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/common/mod.rs"
+hash = "3d1ffe9338dd0780e716bec4908e3c6a126bdaee938fdb5abe60a3087021763a"
+size = 118
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/multi_transport_integration_test.rs"
+hash = "1671da719e8e5692df6b81c2644434f10e237e2f3b8cea52f1e7cbd7519d53e5"
+size = 20884
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/auth_integration_tests.rs"
+hash = "b036dd6f1d8b646d1348d3ed722b6c69419c0b3fbddb8cdd2eff165dba74ea1c"
+size = 18890
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/sqlx_storage_test.rs"
+hash = "35373925e4f5da5755fb3487ab37bd32ec79e7a22120a5637fa03b1cdb272a73"
+size = 42956
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/client_v3_methods_test.rs"
+hash = "0967f09c054e4b53379e2c4214faad79b872f358113b861e708b6aced0df969a"
+size = 19272
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/in_memory_storage_v3_test.rs"
+hash = "ca078417000e60cdf969d2c9ac54ea75fe0d5c5fff93ccab063799c2fd09acca"
+size = 25195
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/streaming_events_test.rs"
+hash = "5dfb112fa98975650c8065e23f0f4eee3d5c8b82fdd842e4a11185d1f4726dc0"
+size = 27163
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/v3_request_response_test.rs"
+hash = "64d14be3bda07b48479e4dcf89ab466c826c81a64241458b84f774de4329ba0b"
+size = 19940
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/tests/property_based_test.proptest-regressions"
+hash = "b9b39f5e325f0bfeb8b477fa514e981191ce3bf9762cb6fc3a19a2beb4f4f4ed"
+size = 501
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/all_src_files.txt"
+hash = "8c120077ab5a380baf1e482e757126925ce50ad0770eaf28ab92101fbd028e1a"
+size = 1494
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/docs/POSTGRESQL_MYSQL_SUPPORT.md"
+hash = "5e3f154900de4c379cc4061f7f462f07eb79c781f7dad83022314cfe44073f4c"
+size = 4217
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/docs/SQLx_Storage.md"
+hash = "3f4e7d6a4ddda9731cb0e926154bb67aca61309c60ecedb462337e673abf3661"
+size = 5869
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/README.md"
+hash = "7e68680feab8ce426647049da2328f746e69e76e971a1efdd7f4e1eeeffb1024"
+size = 4297
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/.gitignore"
+hash = "cb43051e103f43408ad06fe1c44cea0492f41d473265615ec4cede6939a4f7e0"
+size = 8
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/openid_connect_demo.rs"
+hash = "002ee03a9a96f52bf49857f47664256a566ea0ab3c77381d1c4e7b37bf33ad6a"
+size = 10499
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/workflow_pattern_checker.rs"
+hash = "650c4c6605fe21271bcd4de6898f1f51c349f5684d57f704cb4df5b5eac8b7a5"
+size = 14696
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/sqlx_storage_demo.rs"
+hash = "d9d25e07f82d04d77a35bc7dd410f163d7b74515648ca1325a01776bf6d0e40f"
+size = 5398
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/receipt_demo.rs"
+hash = "e8c6894b9f8ac8019ea24aa0d9632100329e22c5b50a71fc7f24a9a195e9321a"
+size = 6058
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/receipt_debug.rs"
+hash = "870ec56a32056d02044b2491f937b6088a87f7ef0d946803dedc49c2e9df6f75"
+size = 2619
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/client_examples.rs"
+hash = "b0af562f6ae91a779c04c903b73e85bb00e3e33533968f4dcb46cf1c278c19d5"
+size = 16526
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/http_client_server.rs"
+hash = "b34164650504c0cbd0862e107464182a68ed31f90fd19e79568946c11e3a3d40"
+size = 5453
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/common/simple_agent_handler.rs"
+hash = "6b4352e761b0922e93b2fc83c7da4c377811c25ffbf65fe1a8e6dab3eefa761e"
+size = 11171
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/common/mod.rs"
+hash = "f5e206dac8c6dd2b446777e6b773e1850afd84b4059ba0a8a2f792966f14a1e7"
+size = 116
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/oauth2_client_demo.rs"
+hash = "8997f95d9838ab504e23484a744f298ae77722cd894ce565575df01e63a63195"
+size = 8100
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/builder_patterns.rs"
+hash = "1ae1faf9d6484c182f5b35811a45d8dd61b8edf6a3906cfb4f474de8d1720770"
+size = 4932
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/tps_coordinator.rs"
+hash = "821ed809596594b5407411c8d674951031309cbbb5b02387c1bd13d7e9d04e52"
+size = 10480
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/receipt_integration.rs"
+hash = "306ccb92012c0de87e80a769246dc1ad6186d6d00b64fe9dec275eee68a69d15"
+size = 5657
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/websocket_production.rs"
+hash = "8966851470774ba3e1f13734725ebaf3617dc7a17afe2432975eaeb67efb97ea"
+size = 14180
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/v03_security_example.rs"
+hash = "604a7b1fb1eb2ff6adff5d2e0dd2f0bdef1b3c7ea749497511c8e96726fda2bc"
+size = 7735
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/websocket_client_server.rs"
+hash = "8a64d8c2133ac41fa07705cf9af8239da453798959312160777361a72300dc6c"
+size = 8394
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/auth_demo.rs"
+hash = "0e2d2995d150f5ad81cfaaad306983c730a6d02c45f31585997348fbdc401d4e"
+size = 16214
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/firewall_demo.rs"
+hash = "bf7f064369ad020e46edc5a1b9bf5446fbfaf0f6c44e9fce8068a1766da784cd"
+size = 6419
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/examples/storage_comparison.rs"
+hash = "8fec4580433c5d6e951d6dc222ee7447f07f06d332dd7662b62d841ed0c1027e"
+size = 6700
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/benches/a2a_performance.rs"
+hash = "a29535f760eaa72a40d10ae3ac0521f6ba7ed4692336e712e332438140f02776"
+size = 13399
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/lib.rs"
+hash = "9ca9a715e86f0446373a7a5ea6b43fc427399aedfcc2fa78526b87eef820090e"
+size = 5164
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/websocket/client.rs"
+hash = "5dcb907f58535a36758d3e597334300676cc4591a271c2bfa5a5896f2c6d8888"
+size = 42503
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/websocket/server.rs"
+hash = "92e20b1758f9b69d7869b2de61fb713d6bc7c7257817179de000a17251dd569a"
+size = 15089
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/websocket/mod.rs"
+hash = "b62944df23af5753baf4d2b79173ef8ca3630ebabf05642b7f57f6accc80ca04"
+size = 301
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/mod.rs"
+hash = "f3bedd35ee286f51bec4a8b203d844e0b0827ef9d5f7360e5c28c59284aae82d"
+size = 202
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/http/openapi.rs"
+hash = "45620c54db61143e59a9e785480f63658a895481265b17938cca680fe4f4c0ac"
+size = 22364
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/http/health.rs"
+hash = "10610616cc6af6e0cdc47d0ce0c82b61861cacfadde99a51996db7c05866dcbd"
+size = 12253
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/http/client.rs"
+hash = "da1be16664eacffc8d51dd69f9d6990fdc1c4c8f3f1d5f427fe702894fd63999"
+size = 15026
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/http/server.rs"
+hash = "d33671087522a6333f3e939b970983627ae3063bf22c8cd0fc13e7807615d47d"
+size = 10228
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/http/mod.rs"
+hash = "1c34d0251d369d94de4dac286c2a12c7125544a9c4e2343a659e4f2207534245"
+size = 851
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/transport/http/middleware.rs"
+hash = "5aaf9ceda62043bbe7fc0dc029d794a8799c0019c1c0ecd489cfb31c59df2447"
+size = 17750
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/auth/token_service/tests.rs"
+hash = "eeb2971471fa332f4b4bbddd054c70c980b39625f5d44d42121095bffddf0fc5"
+size = 5700
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/auth/oauth2.rs"
+hash = "9f25aa98bd8e94f711032db0581b3dbb5188833cad143fc275e13abf2ed5d2fe"
+size = 11504
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/auth/authenticator.rs"
+hash = "ddb15bdfc6ed986c05a548c6c17de2fe3c106e311f4d7f21ac4bbedbd38d7947"
+size = 13111
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/auth/endpoints.rs"
+hash = "27cc437135e574b9bb44a93cd2541ad16bceceb860624bba1c1ac1f012cd5b4c"
+size = 12676
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/auth/mod.rs"
+hash = "3b3b7b1b5c74565bcb1774df42c6eb65b5452b1fa7f5dda53bef2add749d0965"
+size = 1156
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/auth/jwt.rs"
+hash = "da1ac17afe1d199aacb7037fd39059c529b4fbee4f6f27a7480aba02be362d35"
+size = 7135
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/auth/token_service.rs"
+hash = "35d02532fedb4dd5e5ecf5e4d88901888fd5d08a741803708335e5405b68d8cb"
+size = 13852
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/business/push_notification_enhanced.rs"
+hash = "fd224a0f5a6a446b205fd7e6130b062b521cbabd9d3926d79aa9ea0d611463c9"
+size = 27140
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/business/enhanced_notification_manager.rs"
+hash = "15367b9f07fbadd20b7b4dcc5ad18689dc5547d8c0e1dd56d77ef7d0dcd287da"
+size = 10330
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/business/agent_info.rs"
+hash = "011e662248d5c1637eb7bcaffff32e58523d24c09994467d1cd72f40e5efba4d"
+size = 12001
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/business/firewall.rs"
+hash = "eae3aa933e5b1364dcd646005ddd879c5f99e418236918cb7dbccfdd52855490"
+size = 14821
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/business/request_processor.rs"
+hash = "0f257893d201da48204c8f8226cb560ecd51b240b894261f3faeb51ad526e2ae"
+size = 17999
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/business/message_handler.rs"
+hash = "e38bada24f12748a8534abfe1794d7c927810e7638265543aed6b0ad106a6a82"
+size = 2769
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/business/mod.rs"
+hash = "b1627b5709f5d6df82dc3f3fb7e2dc2c61dca0fd17dfa474c567f2a1cc2067c4"
+size = 1499
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/business/push_notification_enhanced_tests.rs"
+hash = "2911848f1fbbb7ec959a74b92a9756e5c1e650dac70f5ec7794f27e4f7dc4851"
+size = 16950
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/business/push_notification.rs"
+hash = "3ff4239ebd7f6520f86f3e7c03f7d6b587c80845844edb960c17ff07032b79f0"
+size = 14941
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/storage/sqlx_storage.rs"
+hash = "622d7a917be514c84f3315631d7b481498ef5d25e1082bfd4bcfd7ca30321189"
+size = 42267
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/storage/database_config.rs"
+hash = "9afb7963181da3866432881a22b9b68da0220b2540565964136ac90426bdfaee"
+size = 6677
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/storage/task_storage.rs"
+hash = "0ac98153d4306a9963f4e9edeed206325840aa3c6586f59e156667c4453efabe"
+size = 24863
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/storage/mod.rs"
+hash = "95a58aa74ce6c32e7a2edc34b02958fd3171ccd4860138161ce7405388808f5b"
+size = 420
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/mod.rs"
+hash = "4ff5c10b2b47b58314c44c27bd0977474b1473683ba9cf4dd31d5cce03e44576"
+size = 2271
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/error/client.rs"
+hash = "c5f32eaba9d29e298037d097abd9f1d784b58cc82ded687af11efa1829d740c7"
+size = 4310
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/error/server.rs"
+hash = "46a83148c79ac379d4bdfec6f841bc3399407d4145f6956848b69be06c10c1a7"
+size = 2830
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/adapter/error/mod.rs"
+hash = "a409847b33b19cd4abf561267d671806f36b446967819eaffcba981abc16ecd1"
+size = 464
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/observability/mod.rs"
+hash = "27a97548fbd86c079b5a441bbc7dfdb077034850c007fd7636c523777ac3a1a3"
+size = 5525
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/application/json_rpc.rs"
+hash = "ea4da98899b0a148e16e3da7bb4e704e991b8f41ff78e48de5225e84203fb372"
+size = 14059
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/application/mod.rs"
+hash = "deb76944f489ba23dd726f66eb2d11f2465e1c760f19cb3fc1eac7c41e1a2749"
+size = 798
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/application/handlers/message.rs"
+hash = "84cc846e9ec1a9c59f58b9f32bcb9e667c91f850141ec9e620e47d834668b1f4"
+size = 4552
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/application/handlers/notification.rs"
+hash = "268ee4dcacf08861dfcd2059a2f26e039bf31654a2ea10a0fe23aa40d602943d"
+size = 2338
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/application/handlers/task.rs"
+hash = "7867c6262846a0413f0d26a5a2a114e98f4a0d4a03e6bc1d5ee93a18c62d2a2a"
+size = 7678
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/application/handlers/mod.rs"
+hash = "ed0357aa8e438fd6854510e95dd8105cd0fe1f19de376e86d9b0e6891675c89a"
+size = 1078
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/application/handlers/agent.rs"
+hash = "b32ef3d3413a12be728f1045f0ab20c14729861624fc079fb99512e2cea77ed2"
+size = 4743
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/port/memory_store.rs"
+hash = "15f6914d8744a9e9410eedc52f427267eb1d6a3888bf87fc5cadf8017a816cb6"
+size = 5248
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/port/authenticator.rs"
+hash = "444446ac8d135c17fe9ccc8acdc7c294b4368b46694e2594db92862915959709"
+size = 3659
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/port/message_handler.rs"
+hash = "7179ad096ab03f6c824261f47507334655847e4d46a8514ece73117216bdd37d"
+size = 2767
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/port/mod.rs"
+hash = "fa999a8875a6052e04fb9cdd17ff140908cb598939349fd576e23fb80bf6f43a"
+size = 1461
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/port/streaming_handler.rs"
+hash = "8dd6e314767e77be46f655779639e3ef13c001425e2340292778c1207a07ac8f"
+size = 6554
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/port/admission.rs"
+hash = "ef1621e90d6429eb457f0454824bad9a96d7d4e90916a125a10ddf58d9ca0b1c"
+size = 4422
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/port/task_manager.rs"
+hash = "bf7bbd7734f5c319c779b98a0b666b44635d7c501db03648b7a842c351d33b42"
+size = 7316
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/port/notification_manager.rs"
+hash = "7907ea3028f4414e532d1564e7aa76fb5d953782d40f992ba82a549c487c69dd"
+size = 7006
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/core/message.rs"
+hash = "ae0c37beba8c401582c75ef0e52db9bc213b87caaf8c862d9f230d93ce60d7aa"
+size = 17493
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/core/firewall.rs"
+hash = "c387fdf70bd1c432c063fe42b92efb41a6d4549c68674cea6714158910c61262"
+size = 8409
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/core/task.rs"
+hash = "1ab5da03296da04772b5d08869b5a15156b2e62d003f1166880ebcd2c75c07c3"
+size = 20472
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/core/mod.rs"
+hash = "a86b69a1b7211cdfa485570006bb8a9c0cd3158e40524ad7451f5f31867819dc"
+size = 1020
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/core/agent.rs"
+hash = "594b43cd780b0d34910f97895170eff5b78295a82cd3d1306581859797bf1d58"
+size = 26461
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/error.rs"
+hash = "bf5b7e7f110d8eb484e9e844088179f7454599e6b8e97b63def0c02b6f772161"
+size = 4029
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/hooks.rs"
+hash = "b6bddaa86d15983524c2213a4bac78abe323c3d4844e797737cc8fbc28039118"
+size = 7280
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/mod.rs"
+hash = "95a8013d122de429493d4a6da3d1ca8d3cf82bcb31a02e7db81d51e00cf0a6b4"
+size = 1482
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/workflow/patterns.rs"
+hash = "d67c3003bfb255907ee0e282a3d27a4bf0239936cba5ce7db87981dcc6537715"
+size = 40235
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/workflow/README.md"
+hash = "1233ac92f26ac0ea64fafdc5571334ee6ef64d2c832c7ce387b0676086584cdc"
+size = 9809
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/workflow/mod.rs"
+hash = "466b327e32dad032b3667c70b1a0e3b3ec7224ee3996edd82f4ef166916d15ce"
+size = 368
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/tests.rs"
+hash = "3a53fe6f310a77a9d3ce1dd69b1516ab57257bfddf94c19396e4fd837e8150ea"
+size = 1909
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/events/task_events.rs"
+hash = "3ecaed3ff2c69bb1e552434c911a59cadae68ea0b86e6c5b282a1a8906d09f1e"
+size = 1217
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/events/mod.rs"
+hash = "1137eee144dd2f44d661a3235db1dbe9fe35d69f474652464ebc14371529369a"
+size = 142
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/protocols/json_rpc.rs"
+hash = "04d3672e4ee39886ac7204976dbe147a5079b4e4030c6d7168636eb0bed97aff"
+size = 4126
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/protocols/mod.rs"
+hash = "dcdd6798d766453b0e8ccf81a179220ada803d089bb6320e842f4a211c075ec9"
+size = 179
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/domain/validation/mod.rs"
+hash = "3efedc17ee4969c1428f05d129841c351dd0c6cd6e3943666e119ac5f63d4878"
+size = 1489
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/services/client.rs"
+hash = "c76994ac6a4ec35884ed549113c604dd1efe38155737d120f1cc139abb5555a6"
+size = 22647
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/services/firewall.rs"
+hash = "7e2f147501b9a2d4f381b5936e5ce07f535039151520cdcb4467b37a66e8cacc"
+size = 8761
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/services/spr.rs"
+hash = "af7041db57283a25f14dd85a3c72b6a6a4959bed0128612c0fe27b912054cdd1"
+size = 23713
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/services/server.rs"
+hash = "18b78d9d2f9ef6a5696342a1a34e1d02a461575f4d035ea27bcaf0aeced432fb"
+size = 1864
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/services/coordinator.rs"
+hash = "ad4cdae84ca96255d2040594b3003325e080a16af1d5c425361d4c527e2df80e"
+size = 35557
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/services/mod.rs"
+hash = "a8657d285983ce688dc29ddd36a31a00a58ab7a5e3c0ad70ed11711c269e50f3"
+size = 1120
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-rs/src/services/receipt.rs"
+hash = "a24b9c5669cb5275b88718be791d74f1ffd8f9b1846b8714bd20df479b335345"
+size = 30991
+language = ""

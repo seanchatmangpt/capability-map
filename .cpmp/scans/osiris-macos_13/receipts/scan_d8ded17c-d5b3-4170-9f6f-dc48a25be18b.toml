@@ -1,0 +1,77 @@
+id = "d8ded17c-d5b3-4170-9f6f-dc48a25be18b"
+timestamp = "2026-05-28T05:19:50.214094+00:00"
+root_hash = "e73d76d32d3f3cbefb1ff384a87ca66ed7120de76fc7d5af4d254015e5857d47"
+file_count = 12
+total_bytes = 28977
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/Cargo.toml"
+hash = "3d535f428c22a0874d5b5c1506fccd52bcd8ff3ebe4aa4bbcda10b3d18680879"
+size = 1324
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/README.md"
+hash = "abd6113d38e44aae5749f65a9cee3f07ff1f3a31e7ea86f80f6ffd5441a2f011"
+size = 3450
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/lib.rs"
+hash = "83e7e9d40e6ef50e9d30595ff28d679b87771214cae757e120f82b4e504e1536"
+size = 2212
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/adapter/macos.rs"
+hash = "a01e6ae102adc096cf419ff14b32937497de3361341ec7d3e6a7d8628e647ae2"
+size = 11748
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/adapter/stub.rs"
+hash = "0783bdbb540657f28057743eec9f62994a2c281420b00f9633b2234b2fd3a617"
+size = 1782
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/adapter/mod.rs"
+hash = "b821f1ccdb0ba20a39d6eabe640eeca8df2274e37d87b75897ee394395d1e772"
+size = 331
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/main.rs"
+hash = "22ae3fbdf5811bdbe0b12793dc931475568b3233e199f99ee25d5c527df15cfa"
+size = 2542
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/port/mod.rs"
+hash = "8ac789bc7cce17b40c9c71519d99d25f42f9c2ec80d5dc12e9c307ebd0f262f9"
+size = 135
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/port/actuator.rs"
+hash = "5b1e6ffd03423115dde3794195d7fcbb3ec184bebd8df8f15577a1ce70d3a121"
+size = 1554
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/domain/error.rs"
+hash = "474b7dbaf6dc1e621d94eb32d338904bb7318e4cae2909a06fe895e51902acea"
+size = 949
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/domain/mod.rs"
+hash = "c3aec57b969156e0a2ae2d65bce3330054f8a0e527f1807e5f6771998b3ead3d"
+size = 187
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/osiris-macos/src/domain/actuator.rs"
+hash = "187a1efd8139d0abecf5cab12dc8ff6a76822cd8d9c6d63ec87dc94ef9a786bd"
+size = 2763
+language = ""

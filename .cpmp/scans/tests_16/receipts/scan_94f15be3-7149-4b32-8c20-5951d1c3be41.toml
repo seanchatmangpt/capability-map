@@ -1,0 +1,101 @@
+id = "94f15be3-7149-4b32-8c20-5951d1c3be41"
+timestamp = "2026-05-28T05:19:50.282408+00:00"
+root_hash = "762ef22479afc58c5f3e0250947a53ec3fc0b43c84d33304a095455bc84944a0"
+file_count = 16
+total_bytes = 176246
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/Cargo.toml"
+hash = "d90b9fe0b2b13846e75b9297653d5f05853c385861b151055b6cef1e9054cb34"
+size = 1325
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/unit/adapter/websocket_client_test.rs"
+hash = "1f2086959b4a41c513dc3756ab4b347ea0fc6ed68f295db5463418e5f0284c5f"
+size = 16344
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/unit/adapter/auth_adapter_test.rs"
+hash = "3099d9cff6fdde58096a6d015bbdb909ac7e4a4011adcbbd080325039d7548fa"
+size = 19743
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/unit/adapter/websocket_server_test.rs"
+hash = "db449e44ebda4420f9ea3883bc636c99d7dc363da94232707c14bd03f061d226"
+size = 21386
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/unit/adapter/README.md"
+hash = "cf811992a544b1f73b77865862a3e9e1e9f4ec3d58e88f56ff03a2f7d8687874"
+size = 5431
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/unit/adapter/mod.rs"
+hash = "73518951213fca02356cce6ae2a7511d68fa47588c84e7f4eb849820f76bae7c"
+size = 502
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/unit/adapter/http_client_test.rs"
+hash = "495d843859dab8f465b60b8bb80b54dd98f6fc6f9ab3985f676349ecc4b8097c"
+size = 27178
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/unit/adapter/http_server_test.rs"
+hash = "e2758200566acc231ff3d376b7ed14ccdb4c2de9fb3151e822db576843973e07"
+size = 17035
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/unit/domain/UNIT_TESTS_SUMMARY.md"
+hash = "a0e1c702fcc91301e11b7f266a0cdd23877ebd7fca3af040b340bf1c11fac06b"
+size = 6781
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/integration/refusal_handling.rs"
+hash = "404add36d8a48817c81419992c87316ccef23c53964c152b2d1950919aafe090"
+size = 10242
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/integration/workflow_execution.rs"
+hash = "d598592e54bcc9d515390f418b8adb53f77bfabceed1cacae2d9d512bbd34684"
+size = 12418
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/integration/lib.rs"
+hash = "4ae47e6861eb90c085ae07f556713a0b3c43771ce4c62e3cd2c68d52c1e4bf74"
+size = 428
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/integration/basic_compilation.rs"
+hash = "0e9180cbef554f1438563a4152e6bcf22aeca13be7067773346ba86ed40552dc"
+size = 8504
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/integration/pipeline_stages.rs"
+hash = "92fe8fe9186626aa9fbb13b1811e0f69443c670fca446aef4a08c37f2f5e7ff8"
+size = 8647
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/integration/end_to_end.rs"
+hash = "05a9ad6f6da5e69e232514ca3ce379298b2e506cc756ddf58da236c933aa5c2f"
+size = 13869
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/tests/integration/common.rs"
+hash = "ffde298c958c27200cb74aeafb82792bea7890ab9f2914da9955f2447773c4c9"
+size = 6413
+language = ""

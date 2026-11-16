@@ -1,0 +1,27 @@
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix doap:    <http://usefulinc.com/ns/doap#> .
+@prefix spdx:    <http://spdx.org/rdf/terms#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+<file:///Users/sac/a2a-rs/ggen-differ/Cargo.toml> spdx:checksum <urn:cpmp:checksum:0c44fb8581cdeb6a4b623ad36cc0d5b0d41fb0bba5458877199e8185c714e5dd> .
+<urn:cpmp:checksum:0c44fb8581cdeb6a4b623ad36cc0d5b0d41fb0bba5458877199e8185c714e5dd> spdx:checksumValue "0c44fb8581cdeb6a4b623ad36cc0d5b0d41fb0bba5458877199e8185c714e5dd" ;
+	spdx:algorithm spdx:checksumAlgorithm_blake3 ;
+	a spdx:Checksum .
+<urn:cpmp:catalog:7ba36d2d-f7bd-4af7-a34b-f6d0394652b2> dcat:distribution <file:///Users/sac/a2a-rs/ggen-differ/Cargo.toml> .
+<file:///Users/sac/a2a-rs/ggen-differ/Cargo.toml> spdx:fileSize 778 ;
+	dcterms:format "" ;
+	prov:wasGeneratedBy <urn:cpmp:scan:7ba36d2d-f7bd-4af7-a34b-f6d0394652b2> ;
+	a spdx:File .
+<urn:cpmp:catalog:7ba36d2d-f7bd-4af7-a34b-f6d0394652b2> dcat:dataset <urn:cpmp:project:local> .
+<urn:cpmp:project:local> a doap:Project .
+<urn:cpmp:catalog:7ba36d2d-f7bd-4af7-a34b-f6d0394652b2> prov:wasGeneratedBy <urn:cpmp:scan:7ba36d2d-f7bd-4af7-a34b-f6d0394652b2> .
+<urn:cpmp:scan:7ba36d2d-f7bd-4af7-a34b-f6d0394652b2> dcterms:description "cpmp filesystem scan" ;
+	prov:startedAtTime "2026-05-28T05:19:50.033692Z"^^xsd:dateTime ;
+	a prov:Activity .
+<urn:cpmp:catalog:7ba36d2d-f7bd-4af7-a34b-f6d0394652b2> dcterms:issued "2026-05-28T05:19:50.033692Z"^^xsd:dateTime ;
+	dcterms:identifier "7ba36d2d-f7bd-4af7-a34b-f6d0394652b2" ;
+	a dcat:Catalog .

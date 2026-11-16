@@ -1,0 +1,17 @@
+id = "f3dcccbd-18b6-4ef2-9835-d67cb4f5ce0b"
+timestamp = "2026-06-08T07:38:58.512565+00:00"
+root_hash = "7fd9ff2d28c22acef95d3446575dee31d9af7f71c7696bcef54a30dd7afe67fb"
+file_count = 2
+total_bytes = 150
+
+[[files]]
+path = "/Users/sac/capability-map/fixtures/tiny-repo/src/main.rs"
+hash = "aaaa"
+size = 100
+language = "rust"
+
+[[files]]
+path = "/Users/sac/capability-map/fixtures/tiny-repo/README.md"
+hash = "bbbb"
+size = 50
+language = "markdown"

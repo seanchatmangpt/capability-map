@@ -1,0 +1,1939 @@
+{
+  "projects": [
+    {
+      "path": "/Users/sac/A2A/tests",
+      "language": "python",
+      "root": "/Users/sac/A2A/tests"
+    },
+    {
+      "path": "/Users/sac/Downloads/data-mcp-a2a",
+      "language": "node",
+      "root": "/Users/sac/Downloads/data-mcp-a2a"
+    },
+    {
+      "path": "/Users/sac/a2a-rs",
+      "language": "rust",
+      "root": "/Users/sac/a2a-rs"
+    },
+    {
+      "path": "/Users/sac/a2a-rs/a2a-agents",
+      "language": "rust",
+      "root": "/Users/sac/a2a-rs/a2a-agents"
+    },
+    {
+      "path": "/Users/sac/a2a-rs/a2a-ap2",
+      "language": "rust",
+      "root": "/Users/sac/a2a-rs/a2a-ap2"
+    },
+    {
+      "path": "/Users/sac/a2a-rs/a2a-client",
+      "language": "rust",
+      "root": "/Users/sac/a2a-rs/a2a-client"
+    },
+    {
+      "path": "/Users/sac/a2a-rs/a2a-mcp",
+      "language": "rust",
+      "root": "/Users/sac/a2a-rs/a2a-mcp"
+    },
+    {
+      "path": "/Users/sac/a2a-rs/a2a-rs",
+      "language": "rust",
+      "root": "/Users/sac/a2a-rs/a2a-rs"
+    },
+    {
+      "path": "/Users/sac/a2a-rs/ggen-differ",
+      "language": "rust",
+      "root": "/Users/sac/a2a-rs/ggen-differ"
+    },
+    {
+      "path": "/Users/sac/a2a-rs/ggen-optimizer",
+      "language": "rust",
+      "root": "/Users/sac/a2a-rs/ggen-optimizer"
+    },
+    {
+      "path": "/Users/sac/a2a-rs/ggen-validator",
+      "language": "rust",
+      "root": "/Users/sac/a2a-rs/ggen-validator"
+    },
+    {
+      "path": "/Users/sac/a2a-rs/osiris-compiler",
+      "language": "rust",
+      "root": "/Users/sac/a2a-rs/osiris-compiler"
+    },
+    {
+      "path": "/Users/sac/a2a-rs/osiris-edge",
+      "language": "rust",
+      "root": "/Users/sac/a2a-rs/osiris-edge"
+    },
+    {
+      "path": "/Users/sac/a2a-rs/osiris-macos",
+      "language": "rust",
+      "root": "/Users/sac/a2a-rs/osiris-macos"
+    },
+    {
+      "path": "/Users/sac/a2a-rs/osiris-marketplace",
+      "language": "rust",
+      "root": "/Users/sac/a2a-rs/osiris-marketplace"
+    },
+    {
+      "path": "/Users/sac/a2a-rs/test-zai",
+      "language": "rust",
+      "root": "/Users/sac/a2a-rs/test-zai"
+    },
+    {
+      "path": "/Users/sac/a2a-rs/tests",
+      "language": "rust",
+      "root": "/Users/sac/a2a-rs/tests"
+    },
+    {
+      "path": "/Users/sac/ai",
+      "language": "node",
+      "root": "/Users/sac/ai"
+    },
+    {
+      "path": "/Users/sac/ai-chatbot",
+      "language": "node",
+      "root": "/Users/sac/ai-chatbot"
+    },
+    {
+      "path": "/Users/sac/ai-first-2026",
+      "language": "node",
+      "root": "/Users/sac/ai-first-2026"
+    },
+    {
+      "path": "/Users/sac/app",
+      "language": "node",
+      "root": "/Users/sac/app"
+    },
+    {
+      "path": "/Users/sac/autotel/spiff-example-cli",
+      "language": "python",
+      "root": "/Users/sac/autotel/spiff-example-cli"
+    },
+    {
+      "path": "/Users/sac/bytestar",
+      "language": "node",
+      "root": "/Users/sac/bytestar"
+    },
+    {
+      "path": "/Users/sac/bytestar/ai-engine",
+      "language": "node",
+      "root": "/Users/sac/bytestar/ai-engine"
+    },
+    {
+      "path": "/Users/sac/bytestar/bytegen",
+      "language": "python",
+      "root": "/Users/sac/bytestar/bytegen"
+    },
+    {
+      "path": "/Users/sac/bytestar/cns-migration",
+      "language": "node",
+      "root": "/Users/sac/bytestar/cns-migration"
+    },
+    {
+      "path": "/Users/sac/bytestar/content-pipeline",
+      "language": "node",
+      "root": "/Users/sac/bytestar/content-pipeline"
+    },
+    {
+      "path": "/Users/sac/bytestar/dogplatform-ultrathink",
+      "language": "node",
+      "root": "/Users/sac/bytestar/dogplatform-ultrathink"
+    },
+    {
+      "path": "/Users/sac/bytestar/integration",
+      "language": "node",
+      "root": "/Users/sac/bytestar/integration"
+    },
+    {
+      "path": "/Users/sac/bytestar/mobile-app",
+      "language": "node",
+      "root": "/Users/sac/bytestar/mobile-app"
+    },
+    {
+      "path": "/Users/sac/bytestar/nuxt-app",
+      "language": "node",
+      "root": "/Users/sac/bytestar/nuxt-app"
+    },
+    {
+      "path": "/Users/sac/bytestar/nuxt-byte-supa",
+      "language": "node",
+      "root": "/Users/sac/bytestar/nuxt-byte-supa"
+    },
+    {
+      "path": "/Users/sac/bytestar/ontoforge-js",
+      "language": "node",
+      "root": "/Users/sac/bytestar/ontoforge-js"
+    },
+    {
+      "path": "/Users/sac/bytestar/ontoforge-nuxt",
+      "language": "node",
+      "root": "/Users/sac/bytestar/ontoforge-nuxt"
+    },
+    {
+      "path": "/Users/sac/bytestar/src",
+      "language": "node",
+      "root": "/Users/sac/bytestar/src"
+    },
+    {
+      "path": "/Users/sac/bytestar/tests",
+      "language": "node",
+      "root": "/Users/sac/bytestar/tests"
+    },
+    {
+      "path": "/Users/sac/capability-map",
+      "language": "rust",
+      "root": "/Users/sac/capability-map"
+    },
+    {
+      "path": "/Users/sac/chatmangpt/BusinessOS",
+      "language": "node",
+      "root": "/Users/sac/chatmangpt/BusinessOS"
+    },
+    {
+      "path": "/Users/sac/chatmangpt/OSA",
+      "language": "go",
+      "root": "/Users/sac/chatmangpt/OSA"
+    },
+    {
+      "path": "/Users/sac/chatmangpt/bcinr",
+      "language": "rust",
+      "root": "/Users/sac/chatmangpt/bcinr"
+    },
+    {
+      "path": "/Users/sac/chatmangpt/ggen-sync",
+      "language": "node",
+      "root": "/Users/sac/chatmangpt/ggen-sync"
+    },
+    {
+      "path": "/Users/sac/chatmangpt/knhk",
+      "language": "rust",
+      "root": "/Users/sac/chatmangpt/knhk"
+    },
+    {
+      "path": "/Users/sac/chatmangpt/miniml",
+      "language": "node",
+      "root": "/Users/sac/chatmangpt/miniml"
+    },
+    {
+      "path": "/Users/sac/chatmangpt/pictl",
+      "language": "rust",
+      "root": "/Users/sac/chatmangpt/pictl"
+    },
+    {
+      "path": "/Users/sac/chatmangpt/pictl",
+      "language": "node",
+      "root": "/Users/sac/chatmangpt/pictl"
+    },
+    {
+      "path": "/Users/sac/chatmangpt/pm4py",
+      "language": "python",
+      "root": "/Users/sac/chatmangpt/pm4py"
+    },
+    {
+      "path": "/Users/sac/chatmangpt/pm4py-rust",
+      "language": "rust",
+      "root": "/Users/sac/chatmangpt/pm4py-rust"
+    },
+    {
+      "path": "/Users/sac/chatmangpt/pm4wasm",
+      "language": "rust",
+      "root": "/Users/sac/chatmangpt/pm4wasm"
+    },
+    {
+      "path": "/Users/sac/chatmangpt/proto",
+      "language": "go",
+      "root": "/Users/sac/chatmangpt/proto"
+    },
+    {
+      "path": "/Users/sac/chatmangpt/rdf-benchmarks",
+      "language": "rust",
+      "root": "/Users/sac/chatmangpt/rdf-benchmarks"
+    },
+    {
+      "path": "/Users/sac/chatmangpt/wasm4pm",
+      "language": "rust",
+      "root": "/Users/sac/chatmangpt/wasm4pm"
+    },
+    {
+      "path": "/Users/sac/chatmangpt/wasm4pm",
+      "language": "node",
+      "root": "/Users/sac/chatmangpt/wasm4pm"
+    },
+    {
+      "path": "/Users/sac/chatmangpt/yawlv6",
+      "language": "java",
+      "root": "/Users/sac/chatmangpt/yawlv6"
+    },
+    {
+      "path": "/Users/sac/chicago-tdd-tools",
+      "language": "rust",
+      "root": "/Users/sac/chicago-tdd-tools"
+    },
+    {
+      "path": "/Users/sac/chicago-tdd-tools/playground",
+      "language": "rust",
+      "root": "/Users/sac/chicago-tdd-tools/playground"
+    },
+    {
+      "path": "/Users/sac/chicago-tdd-tools/proc_macros",
+      "language": "rust",
+      "root": "/Users/sac/chicago-tdd-tools/proc_macros"
+    },
+    {
+      "path": "/Users/sac/chicago-tdd-tools/registry",
+      "language": "node",
+      "root": "/Users/sac/chicago-tdd-tools/registry"
+    },
+    {
+      "path": "/Users/sac/chicago-tdd-tools/spec-harness",
+      "language": "rust",
+      "root": "/Users/sac/chicago-tdd-tools/spec-harness"
+    },
+    {
+      "path": "/Users/sac/citty-test-utils",
+      "language": "node",
+      "root": "/Users/sac/citty-test-utils"
+    },
+    {
+      "path": "/Users/sac/citty-test-utils/playground",
+      "language": "node",
+      "root": "/Users/sac/citty-test-utils/playground"
+    },
+    {
+      "path": "/Users/sac/clap-noun-verb",
+      "language": "rust",
+      "root": "/Users/sac/clap-noun-verb"
+    },
+    {
+      "path": "/Users/sac/clap-noun-verb",
+      "language": "node",
+      "root": "/Users/sac/clap-noun-verb"
+    },
+    {
+      "path": "/Users/sac/clap-noun-verb/clap-noun-verb-macros",
+      "language": "rust",
+      "root": "/Users/sac/clap-noun-verb/clap-noun-verb-macros"
+    },
+    {
+      "path": "/Users/sac/clap-noun-verb/fuzz",
+      "language": "rust",
+      "root": "/Users/sac/clap-noun-verb/fuzz"
+    },
+    {
+      "path": "/Users/sac/clap-noun-verb/playground",
+      "language": "rust",
+      "root": "/Users/sac/clap-noun-verb/playground"
+    },
+    {
+      "path": "/Users/sac/clap-noun-verb/speckit-ralph",
+      "language": "rust",
+      "root": "/Users/sac/clap-noun-verb/speckit-ralph"
+    },
+    {
+      "path": "/Users/sac/clap-noun-verb/unibit-cli",
+      "language": "rust",
+      "root": "/Users/sac/clap-noun-verb/unibit-cli"
+    },
+    {
+      "path": "/Users/sac/claude-desktop-context/automation",
+      "language": "python",
+      "root": "/Users/sac/claude-desktop-context/automation"
+    },
+    {
+      "path": "/Users/sac/claude-desktop-context/nuxt",
+      "language": "node",
+      "root": "/Users/sac/claude-desktop-context/nuxt"
+    },
+    {
+      "path": "/Users/sac/claude-desktop-context/semantic-chat-ui",
+      "language": "node",
+      "root": "/Users/sac/claude-desktop-context/semantic-chat-ui"
+    },
+    {
+      "path": "/Users/sac/claude-desktop-context/web-ui",
+      "language": "node",
+      "root": "/Users/sac/claude-desktop-context/web-ui"
+    },
+    {
+      "path": "/Users/sac/clawdbot",
+      "language": "node",
+      "root": "/Users/sac/clawdbot"
+    },
+    {
+      "path": "/Users/sac/clawdbot/ui",
+      "language": "node",
+      "root": "/Users/sac/clawdbot/ui"
+    },
+    {
+      "path": "/Users/sac/clnrm",
+      "language": "rust",
+      "root": "/Users/sac/clnrm"
+    },
+    {
+      "path": "/Users/sac/clnrm-backup-20251015-224552",
+      "language": "rust",
+      "root": "/Users/sac/clnrm-backup-20251015-224552"
+    },
+    {
+      "path": "/Users/sac/clnrm-backup-20251015-233810",
+      "language": "rust",
+      "root": "/Users/sac/clnrm-backup-20251015-233810"
+    },
+    {
+      "path": "/Users/sac/clnrm-dogfood-innovations",
+      "language": "rust",
+      "root": "/Users/sac/clnrm-dogfood-innovations"
+    },
+    {
+      "path": "/Users/sac/clnrm.bak",
+      "language": "rust",
+      "root": "/Users/sac/clnrm.bak"
+    },
+    {
+      "path": "/Users/sac/clnrm.bak/cleanroom",
+      "language": "rust",
+      "root": "/Users/sac/clnrm.bak/cleanroom"
+    },
+    {
+      "path": "/Users/sac/clnrm.bak/clnrm-cli",
+      "language": "rust",
+      "root": "/Users/sac/clnrm.bak/clnrm-cli"
+    },
+    {
+      "path": "/Users/sac/clnrm.bak/clnrm-core",
+      "language": "rust",
+      "root": "/Users/sac/clnrm.bak/clnrm-core"
+    },
+    {
+      "path": "/Users/sac/clnrm.bak/clnrm-lifecycle",
+      "language": "rust",
+      "root": "/Users/sac/clnrm.bak/clnrm-lifecycle"
+    },
+    {
+      "path": "/Users/sac/clnrm.bak/clnrm-market",
+      "language": "rust",
+      "root": "/Users/sac/clnrm.bak/clnrm-market"
+    },
+    {
+      "path": "/Users/sac/clnrm.bak/clnrm-tests",
+      "language": "rust",
+      "root": "/Users/sac/clnrm.bak/clnrm-tests"
+    },
+    {
+      "path": "/Users/sac/clnrm.bak/clnrm-ultra-deploy",
+      "language": "rust",
+      "root": "/Users/sac/clnrm.bak/clnrm-ultra-deploy"
+    },
+    {
+      "path": "/Users/sac/cns",
+      "language": "node",
+      "root": "/Users/sac/cns"
+    },
+    {
+      "path": "/Users/sac/cns",
+      "language": "python",
+      "root": "/Users/sac/cns"
+    },
+    {
+      "path": "/Users/sac/cns/aegis-nuxt",
+      "language": "node",
+      "root": "/Users/sac/cns/aegis-nuxt"
+    },
+    {
+      "path": "/Users/sac/cns/bitcore",
+      "language": "node",
+      "root": "/Users/sac/cns/bitcore"
+    },
+    {
+      "path": "/Users/sac/cns/bitflow",
+      "language": "python",
+      "root": "/Users/sac/cns/bitflow"
+    },
+    {
+      "path": "/Users/sac/cns/bitflow-operator",
+      "language": "go",
+      "root": "/Users/sac/cns/bitflow-operator"
+    },
+    {
+      "path": "/Users/sac/cns/bitjob",
+      "language": "node",
+      "root": "/Users/sac/cns/bitjob"
+    },
+    {
+      "path": "/Users/sac/cns/bitstar-saas",
+      "language": "node",
+      "root": "/Users/sac/cns/bitstar-saas"
+    },
+    {
+      "path": "/Users/sac/cns/book-ecosystem-exchange",
+      "language": "node",
+      "root": "/Users/sac/cns/book-ecosystem-exchange"
+    },
+    {
+      "path": "/Users/sac/cns/byzantine-consensus-tests",
+      "language": "node",
+      "root": "/Users/sac/cns/byzantine-consensus-tests"
+    },
+    {
+      "path": "/Users/sac/cns/concurrent-coordination",
+      "language": "go",
+      "root": "/Users/sac/cns/concurrent-coordination"
+    },
+    {
+      "path": "/Users/sac/cns/cypress_pipeline_tests",
+      "language": "node",
+      "root": "/Users/sac/cns/cypress_pipeline_tests"
+    },
+    {
+      "path": "/Users/sac/cns/evidence-system",
+      "language": "python",
+      "root": "/Users/sac/cns/evidence-system"
+    },
+    {
+      "path": "/Users/sac/cns/federal-rights-platform",
+      "language": "node",
+      "root": "/Users/sac/cns/federal-rights-platform"
+    },
+    {
+      "path": "/Users/sac/cns/generators",
+      "language": "python",
+      "root": "/Users/sac/cns/generators"
+    },
+    {
+      "path": "/Users/sac/cns/nuxt-bit-supa",
+      "language": "node",
+      "root": "/Users/sac/cns/nuxt-bit-supa"
+    },
+    {
+      "path": "/Users/sac/cns/nuxt-ecosystem-dashboard",
+      "language": "node",
+      "root": "/Users/sac/cns/nuxt-ecosystem-dashboard"
+    },
+    {
+      "path": "/Users/sac/cns/nuxt-unified-layer",
+      "language": "node",
+      "root": "/Users/sac/cns/nuxt-unified-layer"
+    },
+    {
+      "path": "/Users/sac/cns/parallel-coordination",
+      "language": "go",
+      "root": "/Users/sac/cns/parallel-coordination"
+    },
+    {
+      "path": "/Users/sac/cns/permutation_variants",
+      "language": "node",
+      "root": "/Users/sac/cns/permutation_variants"
+    },
+    {
+      "path": "/Users/sac/cns/sean-chatman-hyperswarm",
+      "language": "node",
+      "root": "/Users/sac/cns/sean-chatman-hyperswarm"
+    },
+    {
+      "path": "/Users/sac/cns/simulations",
+      "language": "node",
+      "root": "/Users/sac/cns/simulations"
+    },
+    {
+      "path": "/Users/sac/cns/state-monitor",
+      "language": "node",
+      "root": "/Users/sac/cns/state-monitor"
+    },
+    {
+      "path": "/Users/sac/cns/stress-testing-framework",
+      "language": "node",
+      "root": "/Users/sac/cns/stress-testing-framework"
+    },
+    {
+      "path": "/Users/sac/cns/task-handoff",
+      "language": "go",
+      "root": "/Users/sac/cns/task-handoff"
+    },
+    {
+      "path": "/Users/sac/cns/trialbase",
+      "language": "node",
+      "root": "/Users/sac/cns/trialbase"
+    },
+    {
+      "path": "/Users/sac/cns/ultrathink-ecosystem-dashboard",
+      "language": "node",
+      "root": "/Users/sac/cns/ultrathink-ecosystem-dashboard"
+    },
+    {
+      "path": "/Users/sac/compiled-cognition-hub",
+      "language": "rust",
+      "root": "/Users/sac/compiled-cognition-hub"
+    },
+    {
+      "path": "/Users/sac/dashboard.bak",
+      "language": "node",
+      "root": "/Users/sac/dashboard.bak"
+    },
+    {
+      "path": "/Users/sac/dev/.ostar-proto.bak",
+      "language": "node",
+      "root": "/Users/sac/dev/.ostar-proto.bak"
+    },
+    {
+      "path": "/Users/sac/dev/afmkt",
+      "language": "node",
+      "root": "/Users/sac/dev/afmkt"
+    },
+    {
+      "path": "/Users/sac/dev/apps",
+      "language": "node",
+      "root": "/Users/sac/dev/apps"
+    },
+    {
+      "path": "/Users/sac/dev/backstage",
+      "language": "node",
+      "root": "/Users/sac/dev/backstage"
+    },
+    {
+      "path": "/Users/sac/dev/baif",
+      "language": "node",
+      "root": "/Users/sac/dev/baif"
+    },
+    {
+      "path": "/Users/sac/dev/chat",
+      "language": "node",
+      "root": "/Users/sac/dev/chat"
+    },
+    {
+      "path": "/Users/sac/dev/chatui",
+      "language": "node",
+      "root": "/Users/sac/dev/chatui"
+    },
+    {
+      "path": "/Users/sac/dev/codemotion",
+      "language": "node",
+      "root": "/Users/sac/dev/codemotion"
+    },
+    {
+      "path": "/Users/sac/dev/content-app",
+      "language": "node",
+      "root": "/Users/sac/dev/content-app"
+    },
+    {
+      "path": "/Users/sac/dev/cracking-coding-platform",
+      "language": "node",
+      "root": "/Users/sac/dev/cracking-coding-platform"
+    },
+    {
+      "path": "/Users/sac/dev/crewai",
+      "language": "node",
+      "root": "/Users/sac/dev/crewai"
+    },
+    {
+      "path": "/Users/sac/dev/daltoken",
+      "language": "node",
+      "root": "/Users/sac/dev/daltoken"
+    },
+    {
+      "path": "/Users/sac/dev/dash",
+      "language": "node",
+      "root": "/Users/sac/dev/dash"
+    },
+    {
+      "path": "/Users/sac/dev/dora",
+      "language": "node",
+      "root": "/Users/sac/dev/dora"
+    },
+    {
+      "path": "/Users/sac/dev/eod_2025_3_3",
+      "language": "node",
+      "root": "/Users/sac/dev/eod_2025_3_3"
+    },
+    {
+      "path": "/Users/sac/dev/gitvan",
+      "language": "node",
+      "root": "/Users/sac/dev/gitvan"
+    },
+    {
+      "path": "/Users/sac/dev/hello-slidev",
+      "language": "node",
+      "root": "/Users/sac/dev/hello-slidev"
+    },
+    {
+      "path": "/Users/sac/dev/hygen-nuxt-module",
+      "language": "node",
+      "root": "/Users/sac/dev/hygen-nuxt-module"
+    },
+    {
+      "path": "/Users/sac/dev/hygen-playground",
+      "language": "node",
+      "root": "/Users/sac/dev/hygen-playground"
+    },
+    {
+      "path": "/Users/sac/dev/igp-comps",
+      "language": "node",
+      "root": "/Users/sac/dev/igp-comps"
+    },
+    {
+      "path": "/Users/sac/dev/kv-python-project",
+      "language": "python",
+      "root": "/Users/sac/dev/kv-python-project"
+    },
+    {
+      "path": "/Users/sac/dev/legal",
+      "language": "node",
+      "root": "/Users/sac/dev/legal"
+    },
+    {
+      "path": "/Users/sac/dev/lexi",
+      "language": "node",
+      "root": "/Users/sac/dev/lexi"
+    },
+    {
+      "path": "/Users/sac/dev/marcus-campbell-landing",
+      "language": "node",
+      "root": "/Users/sac/dev/marcus-campbell-landing"
+    },
+    {
+      "path": "/Users/sac/dev/marcus-campbell-web",
+      "language": "node",
+      "root": "/Users/sac/dev/marcus-campbell-web"
+    },
+    {
+      "path": "/Users/sac/dev/mq6",
+      "language": "node",
+      "root": "/Users/sac/dev/mq6"
+    },
+    {
+      "path": "/Users/sac/dev/my-app",
+      "language": "node",
+      "root": "/Users/sac/dev/my-app"
+    },
+    {
+      "path": "/Users/sac/dev/my-dashboard",
+      "language": "node",
+      "root": "/Users/sac/dev/my-dashboard"
+    },
+    {
+      "path": "/Users/sac/dev/my-workspace",
+      "language": "node",
+      "root": "/Users/sac/dev/my-workspace"
+    },
+    {
+      "path": "/Users/sac/dev/mybe",
+      "language": "node",
+      "root": "/Users/sac/dev/mybe"
+    },
+    {
+      "path": "/Users/sac/dev/neuromancer-matrix",
+      "language": "node",
+      "root": "/Users/sac/dev/neuromancer-matrix"
+    },
+    {
+      "path": "/Users/sac/dev/npilot",
+      "language": "node",
+      "root": "/Users/sac/dev/npilot"
+    },
+    {
+      "path": "/Users/sac/dev/nuxt-helpdesk",
+      "language": "node",
+      "root": "/Users/sac/dev/nuxt-helpdesk"
+    },
+    {
+      "path": "/Users/sac/dev/nuxt-json-server",
+      "language": "node",
+      "root": "/Users/sac/dev/nuxt-json-server"
+    },
+    {
+      "path": "/Users/sac/dev/nuxt-phoenix",
+      "language": "node",
+      "root": "/Users/sac/dev/nuxt-phoenix"
+    },
+    {
+      "path": "/Users/sac/dev/nuxt-py",
+      "language": "node",
+      "root": "/Users/sac/dev/nuxt-py"
+    },
+    {
+      "path": "/Users/sac/dev/nuxtgen",
+      "language": "node",
+      "root": "/Users/sac/dev/nuxtgen"
+    },
+    {
+      "path": "/Users/sac/dev/oas-cli",
+      "language": "node",
+      "root": "/Users/sac/dev/oas-cli"
+    },
+    {
+      "path": "/Users/sac/dev/ocr-demo",
+      "language": "node",
+      "root": "/Users/sac/dev/ocr-demo"
+    },
+    {
+      "path": "/Users/sac/dev/org",
+      "language": "node",
+      "root": "/Users/sac/dev/org"
+    },
+    {
+      "path": "/Users/sac/dev/petstore",
+      "language": "node",
+      "root": "/Users/sac/dev/petstore"
+    },
+    {
+      "path": "/Users/sac/dev/phoenix-vue",
+      "language": "node",
+      "root": "/Users/sac/dev/phoenix-vue"
+    },
+    {
+      "path": "/Users/sac/dev/rag",
+      "language": "node",
+      "root": "/Users/sac/dev/rag"
+    },
+    {
+      "path": "/Users/sac/dev/render",
+      "language": "node",
+      "root": "/Users/sac/dev/render"
+    },
+    {
+      "path": "/Users/sac/dev/rrnuxt",
+      "language": "node",
+      "root": "/Users/sac/dev/rrnuxt"
+    },
+    {
+      "path": "/Users/sac/dev/test",
+      "language": "node",
+      "root": "/Users/sac/dev/test"
+    },
+    {
+      "path": "/Users/sac/dev/testbed",
+      "language": "node",
+      "root": "/Users/sac/dev/testbed"
+    },
+    {
+      "path": "/Users/sac/dev/trialbase.bak",
+      "language": "node",
+      "root": "/Users/sac/dev/trialbase.bak"
+    },
+    {
+      "path": "/Users/sac/dev/web",
+      "language": "node",
+      "root": "/Users/sac/dev/web"
+    },
+    {
+      "path": "/Users/sac/dev/wkflo-module",
+      "language": "node",
+      "root": "/Users/sac/dev/wkflo-module"
+    },
+    {
+      "path": "/Users/sac/dev/yawl-web-admin-develop",
+      "language": "node",
+      "root": "/Users/sac/dev/yawl-web-admin-develop"
+    },
+    {
+      "path": "/Users/sac/dis/astro",
+      "language": "node",
+      "root": "/Users/sac/dis/astro"
+    },
+    {
+      "path": "/Users/sac/dis/astro-mock",
+      "language": "node",
+      "root": "/Users/sac/dis/astro-mock"
+    },
+    {
+      "path": "/Users/sac/dis/figex",
+      "language": "node",
+      "root": "/Users/sac/dis/figex"
+    },
+    {
+      "path": "/Users/sac/doctester",
+      "language": "java",
+      "root": "/Users/sac/doctester"
+    },
+    {
+      "path": "/Users/sac/doctester/doctester-core",
+      "language": "java",
+      "root": "/Users/sac/doctester/doctester-core"
+    },
+    {
+      "path": "/Users/sac/doctester/doctester-integration-test",
+      "language": "java",
+      "root": "/Users/sac/doctester/doctester-integration-test"
+    },
+    {
+      "path": "/Users/sac/dogturk",
+      "language": "node",
+      "root": "/Users/sac/dogturk"
+    },
+    {
+      "path": "/Users/sac/dteam",
+      "language": "rust",
+      "root": "/Users/sac/dteam"
+    },
+    {
+      "path": "/Users/sac/dteam/dev-worktree",
+      "language": "rust",
+      "root": "/Users/sac/dteam/dev-worktree"
+    },
+    {
+      "path": "/Users/sac/dteam/dteam-universe-paas",
+      "language": "node",
+      "root": "/Users/sac/dteam/dteam-universe-paas"
+    },
+    {
+      "path": "/Users/sac/dteam/unibit-nightly-smoke",
+      "language": "rust",
+      "root": "/Users/sac/dteam/unibit-nightly-smoke"
+    },
+    {
+      "path": "/Users/sac/dtr",
+      "language": "java",
+      "root": "/Users/sac/dtr"
+    },
+    {
+      "path": "/Users/sac/dtr/dtr-benchmarks",
+      "language": "java",
+      "root": "/Users/sac/dtr/dtr-benchmarks"
+    },
+    {
+      "path": "/Users/sac/dtr/dtr-core",
+      "language": "java",
+      "root": "/Users/sac/dtr/dtr-core"
+    },
+    {
+      "path": "/Users/sac/dtr/dtr-integration-test",
+      "language": "java",
+      "root": "/Users/sac/dtr/dtr-integration-test"
+    },
+    {
+      "path": "/Users/sac/erlmcp/vscode-extension",
+      "language": "node",
+      "root": "/Users/sac/erlmcp/vscode-extension"
+    },
+    {
+      "path": "/Users/sac/full-stack-rubric",
+      "language": "node",
+      "root": "/Users/sac/full-stack-rubric"
+    },
+    {
+      "path": "/Users/sac/full-stack-rubric/my-app",
+      "language": "node",
+      "root": "/Users/sac/full-stack-rubric/my-app"
+    },
+    {
+      "path": "/Users/sac/ggen",
+      "language": "rust",
+      "root": "/Users/sac/ggen"
+    },
+    {
+      "path": "/Users/sac/ggen-mcp",
+      "language": "rust",
+      "root": "/Users/sac/ggen-mcp"
+    },
+    {
+      "path": "/Users/sac/ggen-mcp/chicago-tdd-tools",
+      "language": "rust",
+      "root": "/Users/sac/ggen-mcp/chicago-tdd-tools"
+    },
+    {
+      "path": "/Users/sac/ggen-mcp/ggen",
+      "language": "rust",
+      "root": "/Users/sac/ggen-mcp/ggen"
+    },
+    {
+      "path": "/Users/sac/ggen/my-ontology-project",
+      "language": "node",
+      "root": "/Users/sac/ggen/my-ontology-project"
+    },
+    {
+      "path": "/Users/sac/ggen/playground",
+      "language": "rust",
+      "root": "/Users/sac/ggen/playground"
+    },
+    {
+      "path": "/Users/sac/gitvan",
+      "language": "node",
+      "root": "/Users/sac/gitvan"
+    },
+    {
+      "path": "/Users/sac/gitvan-backup-20250919-084758/package",
+      "language": "node",
+      "root": "/Users/sac/gitvan-backup-20250919-084758/package"
+    },
+    {
+      "path": "/Users/sac/gitvan-backup-20250919-084758/playground",
+      "language": "node",
+      "root": "/Users/sac/gitvan-backup-20250919-084758/playground"
+    },
+    {
+      "path": "/Users/sac/gitvan-recent-changes-backup-20250919-091930",
+      "language": "node",
+      "root": "/Users/sac/gitvan-recent-changes-backup-20250919-091930"
+    },
+    {
+      "path": "/Users/sac/gitvan-recent-changes-backup-20250919-091930/package",
+      "language": "node",
+      "root": "/Users/sac/gitvan-recent-changes-backup-20250919-091930/package"
+    },
+    {
+      "path": "/Users/sac/gitvan-recent-changes-backup-20250919-091930/playground",
+      "language": "node",
+      "root": "/Users/sac/gitvan-recent-changes-backup-20250919-091930/playground"
+    },
+    {
+      "path": "/Users/sac/gitvan/playground",
+      "language": "node",
+      "root": "/Users/sac/gitvan/playground"
+    },
+    {
+      "path": "/Users/sac/gitvan/test-hooks-validation",
+      "language": "node",
+      "root": "/Users/sac/gitvan/test-hooks-validation"
+    },
+    {
+      "path": "/Users/sac/gitvan/workflow-inspection",
+      "language": "node",
+      "root": "/Users/sac/gitvan/workflow-inspection"
+    },
+    {
+      "path": "/Users/sac/helloworld",
+      "language": "node",
+      "root": "/Users/sac/helloworld"
+    },
+    {
+      "path": "/Users/sac/hive-mind-monorepo",
+      "language": "go",
+      "root": "/Users/sac/hive-mind-monorepo"
+    },
+    {
+      "path": "/Users/sac/hive-queen",
+      "language": "node",
+      "root": "/Users/sac/hive-queen"
+    },
+    {
+      "path": "/Users/sac/insa",
+      "language": "rust",
+      "root": "/Users/sac/insa"
+    },
+    {
+      "path": "/Users/sac/insa/insa-bench",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-bench"
+    },
+    {
+      "path": "/Users/sac/insa/insa-cli",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-cli"
+    },
+    {
+      "path": "/Users/sac/insa/insa-cog8",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-cog8"
+    },
+    {
+      "path": "/Users/sac/insa/insa-construct",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-construct"
+    },
+    {
+      "path": "/Users/sac/insa/insa-doctor",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-doctor"
+    },
+    {
+      "path": "/Users/sac/insa/insa-field",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-field"
+    },
+    {
+      "path": "/Users/sac/insa/insa-generated",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-generated"
+    },
+    {
+      "path": "/Users/sac/insa/insa-hotpath",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-hotpath"
+    },
+    {
+      "path": "/Users/sac/insa/insa-instinct",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-instinct"
+    },
+    {
+      "path": "/Users/sac/insa/insa-kappa8",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-kappa8"
+    },
+    {
+      "path": "/Users/sac/insa/insa-motion",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-motion"
+    },
+    {
+      "path": "/Users/sac/insa/insa-pack",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-pack"
+    },
+    {
+      "path": "/Users/sac/insa/insa-powl64",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-powl64"
+    },
+    {
+      "path": "/Users/sac/insa/insa-projection",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-projection"
+    },
+    {
+      "path": "/Users/sac/insa/insa-proof",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-proof"
+    },
+    {
+      "path": "/Users/sac/insa/insa-release",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-release"
+    },
+    {
+      "path": "/Users/sac/insa/insa-replaw",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-replaw"
+    },
+    {
+      "path": "/Users/sac/insa/insa-replay",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-replay"
+    },
+    {
+      "path": "/Users/sac/insa/insa-security",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-security"
+    },
+    {
+      "path": "/Users/sac/insa/insa-telco",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-telco"
+    },
+    {
+      "path": "/Users/sac/insa/insa-truthforge",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-truthforge"
+    },
+    {
+      "path": "/Users/sac/insa/insa-types",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-types"
+    },
+    {
+      "path": "/Users/sac/insa/insa-wizard",
+      "language": "rust",
+      "root": "/Users/sac/insa/insa-wizard"
+    },
+    {
+      "path": "/Users/sac/insa/xtask",
+      "language": "rust",
+      "root": "/Users/sac/insa/xtask"
+    },
+    {
+      "path": "/Users/sac/interview",
+      "language": "node",
+      "root": "/Users/sac/interview"
+    },
+    {
+      "path": "/Users/sac/intvw",
+      "language": "node",
+      "root": "/Users/sac/intvw"
+    },
+    {
+      "path": "/Users/sac/java-maven-template",
+      "language": "java",
+      "root": "/Users/sac/java-maven-template"
+    },
+    {
+      "path": "/Users/sac/java-maven-template/guard-system",
+      "language": "rust",
+      "root": "/Users/sac/java-maven-template/guard-system"
+    },
+    {
+      "path": "/Users/sac/java-maven-template/yawl",
+      "language": "java",
+      "root": "/Users/sac/java-maven-template/yawl"
+    },
+    {
+      "path": "/Users/sac/jotp",
+      "language": "java",
+      "root": "/Users/sac/jotp"
+    },
+    {
+      "path": "/Users/sac/jotp/benchmark-site",
+      "language": "node",
+      "root": "/Users/sac/jotp/benchmark-site"
+    },
+    {
+      "path": "/Users/sac/jotp/guard-system",
+      "language": "rust",
+      "root": "/Users/sac/jotp/guard-system"
+    },
+    {
+      "path": "/Users/sac/jotp/spring-boot-integration",
+      "language": "java",
+      "root": "/Users/sac/jotp/spring-boot-integration"
+    },
+    {
+      "path": "/Users/sac/kgc-sidecar",
+      "language": "node",
+      "root": "/Users/sac/kgc-sidecar"
+    },
+    {
+      "path": "/Users/sac/kgn",
+      "language": "node",
+      "root": "/Users/sac/kgn"
+    },
+    {
+      "path": "/Users/sac/knhk",
+      "language": "rust",
+      "root": "/Users/sac/knhk"
+    },
+    {
+      "path": "/Users/sac/knhk/load-test-suite",
+      "language": "rust",
+      "root": "/Users/sac/knhk/load-test-suite"
+    },
+    {
+      "path": "/Users/sac/knhk/rust",
+      "language": "rust",
+      "root": "/Users/sac/knhk/rust"
+    },
+    {
+      "path": "/Users/sac/knhk/v2",
+      "language": "rust",
+      "root": "/Users/sac/knhk/v2"
+    },
+    {
+      "path": "/Users/sac/knowd",
+      "language": "go",
+      "root": "/Users/sac/knowd"
+    },
+    {
+      "path": "/Users/sac/knowd/examples",
+      "language": "go",
+      "root": "/Users/sac/knowd/examples"
+    },
+    {
+      "path": "/Users/sac/knowd/go-plane",
+      "language": "go",
+      "root": "/Users/sac/knowd/go-plane"
+    },
+    {
+      "path": "/Users/sac/knowd/knowledge_core",
+      "language": "rust",
+      "root": "/Users/sac/knowd/knowledge_core"
+    },
+    {
+      "path": "/Users/sac/knowtro",
+      "language": "node",
+      "root": "/Users/sac/knowtro"
+    },
+    {
+      "path": "/Users/sac/knowtro/docs",
+      "language": "node",
+      "root": "/Users/sac/knowtro/docs"
+    },
+    {
+      "path": "/Users/sac/knowtro/playground",
+      "language": "node",
+      "root": "/Users/sac/knowtro/playground"
+    },
+    {
+      "path": "/Users/sac/ktemp/knowledge_core",
+      "language": "rust",
+      "root": "/Users/sac/ktemp/knowledge_core"
+    },
+    {
+      "path": "/Users/sac/mac-artifact-cleaner",
+      "language": "rust",
+      "root": "/Users/sac/mac-artifact-cleaner"
+    },
+    {
+      "path": "/Users/sac/mcpp",
+      "language": "rust",
+      "root": "/Users/sac/mcpp"
+    },
+    {
+      "path": "/Users/sac/mcpp/vscode-mcpp",
+      "language": "node",
+      "root": "/Users/sac/mcpp/vscode-mcpp"
+    },
+    {
+      "path": "/Users/sac/neako",
+      "language": "node",
+      "root": "/Users/sac/neako"
+    },
+    {
+      "path": "/Users/sac/nuxt-layer",
+      "language": "node",
+      "root": "/Users/sac/nuxt-layer"
+    },
+    {
+      "path": "/Users/sac/nuxt-ui-pro-landing",
+      "language": "node",
+      "root": "/Users/sac/nuxt-ui-pro-landing"
+    },
+    {
+      "path": "/Users/sac/obsr",
+      "language": "rust",
+      "root": "/Users/sac/obsr"
+    },
+    {
+      "path": "/Users/sac/open-ontologies",
+      "language": "rust",
+      "root": "/Users/sac/open-ontologies"
+    },
+    {
+      "path": "/Users/sac/open-ontologies",
+      "language": "node",
+      "root": "/Users/sac/open-ontologies"
+    },
+    {
+      "path": "/Users/sac/open-ontologies/studio",
+      "language": "node",
+      "root": "/Users/sac/open-ontologies/studio"
+    },
+    {
+      "path": "/Users/sac/optimus",
+      "language": "node",
+      "root": "/Users/sac/optimus"
+    },
+    {
+      "path": "/Users/sac/optimus/cli",
+      "language": "node",
+      "root": "/Users/sac/optimus/cli"
+    },
+    {
+      "path": "/Users/sac/optimus/otel-clean",
+      "language": "node",
+      "root": "/Users/sac/optimus/otel-clean"
+    },
+    {
+      "path": "/Users/sac/optimus/tests",
+      "language": "node",
+      "root": "/Users/sac/optimus/tests"
+    },
+    {
+      "path": "/Users/sac/pigsty-supabase-osx/supabase",
+      "language": "node",
+      "root": "/Users/sac/pigsty-supabase-osx/supabase"
+    },
+    {
+      "path": "/Users/sac/powlv2lsp",
+      "language": "node",
+      "root": "/Users/sac/powlv2lsp"
+    },
+    {
+      "path": "/Users/sac/powlv2lsp",
+      "language": "python",
+      "root": "/Users/sac/powlv2lsp"
+    },
+    {
+      "path": "/Users/sac/practice",
+      "language": "node",
+      "root": "/Users/sac/practice"
+    },
+    {
+      "path": "/Users/sac/remo",
+      "language": "go",
+      "root": "/Users/sac/remo"
+    },
+    {
+      "path": "/Users/sac/remo",
+      "language": "node",
+      "root": "/Users/sac/remo"
+    },
+    {
+      "path": "/Users/sac/remo/backend",
+      "language": "go",
+      "root": "/Users/sac/remo/backend"
+    },
+    {
+      "path": "/Users/sac/remo/cypress",
+      "language": "node",
+      "root": "/Users/sac/remo/cypress"
+    },
+    {
+      "path": "/Users/sac/remo/dashboard",
+      "language": "node",
+      "root": "/Users/sac/remo/dashboard"
+    },
+    {
+      "path": "/Users/sac/remo/docs",
+      "language": "node",
+      "root": "/Users/sac/remo/docs"
+    },
+    {
+      "path": "/Users/sac/remo/emergency-demo",
+      "language": "go",
+      "root": "/Users/sac/remo/emergency-demo"
+    },
+    {
+      "path": "/Users/sac/remo/frontend",
+      "language": "node",
+      "root": "/Users/sac/remo/frontend"
+    },
+    {
+      "path": "/Users/sac/remo/generated-cli",
+      "language": "go",
+      "root": "/Users/sac/remo/generated-cli"
+    },
+    {
+      "path": "/Users/sac/remo/generated-cli-demo",
+      "language": "go",
+      "root": "/Users/sac/remo/generated-cli-demo"
+    },
+    {
+      "path": "/Users/sac/remo/rflow",
+      "language": "go",
+      "root": "/Users/sac/remo/rflow"
+    },
+    {
+      "path": "/Users/sac/remo/rforge",
+      "language": "go",
+      "root": "/Users/sac/remo/rforge"
+    },
+    {
+      "path": "/Users/sac/remo/src",
+      "language": "go",
+      "root": "/Users/sac/remo/src"
+    },
+    {
+      "path": "/Users/sac/remo/tests",
+      "language": "go",
+      "root": "/Users/sac/remo/tests"
+    },
+    {
+      "path": "/Users/sac/remo/yc-presentation",
+      "language": "node",
+      "root": "/Users/sac/remo/yc-presentation"
+    },
+    {
+      "path": "/Users/sac/semantic_bit",
+      "language": "rust",
+      "root": "/Users/sac/semantic_bit"
+    },
+    {
+      "path": "/Users/sac/seth/neako-web",
+      "language": "node",
+      "root": "/Users/sac/seth/neako-web"
+    },
+    {
+      "path": "/Users/sac/seth/vue-storybook-test",
+      "language": "node",
+      "root": "/Users/sac/seth/vue-storybook-test"
+    },
+    {
+      "path": "/Users/sac/sos",
+      "language": "rust",
+      "root": "/Users/sac/sos"
+    },
+    {
+      "path": "/Users/sac/sos/fuzz",
+      "language": "rust",
+      "root": "/Users/sac/sos/fuzz"
+    },
+    {
+      "path": "/Users/sac/speckit-ralph",
+      "language": "rust",
+      "root": "/Users/sac/speckit-ralph"
+    },
+    {
+      "path": "/Users/sac/speckit-ralph/semantic-bit-core",
+      "language": "rust",
+      "root": "/Users/sac/speckit-ralph/semantic-bit-core"
+    },
+    {
+      "path": "/Users/sac/speckit-ralph/semantic-bit-doctor",
+      "language": "rust",
+      "root": "/Users/sac/speckit-ralph/semantic-bit-doctor"
+    },
+    {
+      "path": "/Users/sac/speckit-ralph/semantic-bit-fields",
+      "language": "rust",
+      "root": "/Users/sac/speckit-ralph/semantic-bit-fields"
+    },
+    {
+      "path": "/Users/sac/speckit-ralph/semantic-bit-machines",
+      "language": "rust",
+      "root": "/Users/sac/speckit-ralph/semantic-bit-machines"
+    },
+    {
+      "path": "/Users/sac/speckit-ralph/semantic-bit-mainframe",
+      "language": "rust",
+      "root": "/Users/sac/speckit-ralph/semantic-bit-mainframe"
+    },
+    {
+      "path": "/Users/sac/speckit-ralph/semantic_bit",
+      "language": "rust",
+      "root": "/Users/sac/speckit-ralph/semantic_bit"
+    },
+    {
+      "path": "/Users/sac/speckit-ralph/sos",
+      "language": "rust",
+      "root": "/Users/sac/speckit-ralph/sos"
+    },
+    {
+      "path": "/Users/sac/speckit-ralph/sos-boundary",
+      "language": "rust",
+      "root": "/Users/sac/speckit-ralph/sos-boundary"
+    },
+    {
+      "path": "/Users/sac/speckit-ralph/sos-core",
+      "language": "rust",
+      "root": "/Users/sac/speckit-ralph/sos-core"
+    },
+    {
+      "path": "/Users/sac/speckit-ralph/sos-doctor",
+      "language": "rust",
+      "root": "/Users/sac/speckit-ralph/sos-doctor"
+    },
+    {
+      "path": "/Users/sac/speckit-ralph/sos-instinct",
+      "language": "rust",
+      "root": "/Users/sac/speckit-ralph/sos-instinct"
+    },
+    {
+      "path": "/Users/sac/speckit-ralph/sos-powl8",
+      "language": "rust",
+      "root": "/Users/sac/speckit-ralph/sos-powl8"
+    },
+    {
+      "path": "/Users/sac/speckit-ralph/sos-receipt",
+      "language": "rust",
+      "root": "/Users/sac/speckit-ralph/sos-receipt"
+    },
+    {
+      "path": "/Users/sac/speckit-ralph/sos-replay",
+      "language": "rust",
+      "root": "/Users/sac/speckit-ralph/sos-replay"
+    },
+    {
+      "path": "/Users/sac/speckit-ralph/sos-truthforge",
+      "language": "rust",
+      "root": "/Users/sac/speckit-ralph/sos-truthforge"
+    },
+    {
+      "path": "/Users/sac/stpnt",
+      "language": "rust",
+      "root": "/Users/sac/stpnt"
+    },
+    {
+      "path": "/Users/sac/teamwork_projects/storehouse_gleaning_pilot",
+      "language": "node",
+      "root": "/Users/sac/teamwork_projects/storehouse_gleaning_pilot"
+    },
+    {
+      "path": "/Users/sac/teamwork_projects/storehouse_stewardship_os",
+      "language": "rust",
+      "root": "/Users/sac/teamwork_projects/storehouse_stewardship_os"
+    },
+    {
+      "path": "/Users/sac/teamwork_projects/stpnt",
+      "language": "rust",
+      "root": "/Users/sac/teamwork_projects/stpnt"
+    },
+    {
+      "path": "/Users/sac/teleport/ggen",
+      "language": "rust",
+      "root": "/Users/sac/teleport/ggen"
+    },
+    {
+      "path": "/Users/sac/test-unjucks-nuxt4",
+      "language": "node",
+      "root": "/Users/sac/test-unjucks-nuxt4"
+    },
+    {
+      "path": "/Users/sac/test-unjucks-nuxt4/nuxt4-project",
+      "language": "node",
+      "root": "/Users/sac/test-unjucks-nuxt4/nuxt4-project"
+    },
+    {
+      "path": "/Users/sac/test-unjucks-nuxt4/unjucks-source",
+      "language": "node",
+      "root": "/Users/sac/test-unjucks-nuxt4/unjucks-source"
+    },
+    {
+      "path": "/Users/sac/truex",
+      "language": "rust",
+      "root": "/Users/sac/truex"
+    },
+    {
+      "path": "/Users/sac/truex",
+      "language": "node",
+      "root": "/Users/sac/truex"
+    },
+    {
+      "path": "/Users/sac/unibit",
+      "language": "rust",
+      "root": "/Users/sac/unibit"
+    },
+    {
+      "path": "/Users/sac/unibit/xtask",
+      "language": "rust",
+      "root": "/Users/sac/unibit/xtask"
+    },
+    {
+      "path": "/Users/sac/universe-chain",
+      "language": "rust",
+      "root": "/Users/sac/universe-chain"
+    },
+    {
+      "path": "/Users/sac/unjucks",
+      "language": "node",
+      "root": "/Users/sac/unjucks"
+    },
+    {
+      "path": "/Users/sac/unjucks/packages",
+      "language": "node",
+      "root": "/Users/sac/unjucks/packages"
+    },
+    {
+      "path": "/Users/sac/unjucks/src",
+      "language": "node",
+      "root": "/Users/sac/unjucks/src"
+    },
+    {
+      "path": "/Users/sac/unjucks/tests",
+      "language": "node",
+      "root": "/Users/sac/unjucks/tests"
+    },
+    {
+      "path": "/Users/sac/unjucks/vscode-extension",
+      "language": "node",
+      "root": "/Users/sac/unjucks/vscode-extension"
+    },
+    {
+      "path": "/Users/sac/unrdf",
+      "language": "node",
+      "root": "/Users/sac/unrdf"
+    },
+    {
+      "path": "/Users/sac/unrdf-clean",
+      "language": "node",
+      "root": "/Users/sac/unrdf-clean"
+    },
+    {
+      "path": "/Users/sac/unrdf-clean/benchmarks",
+      "language": "node",
+      "root": "/Users/sac/unrdf-clean/benchmarks"
+    },
+    {
+      "path": "/Users/sac/unrdf-clean/examples",
+      "language": "node",
+      "root": "/Users/sac/unrdf-clean/examples"
+    },
+    {
+      "path": "/Users/sac/unrdf-clean/playground",
+      "language": "node",
+      "root": "/Users/sac/unrdf-clean/playground"
+    },
+    {
+      "path": "/Users/sac/unrdf-clean/sidecar",
+      "language": "node",
+      "root": "/Users/sac/unrdf-clean/sidecar"
+    },
+    {
+      "path": "/Users/sac/unrdf-clean/src",
+      "language": "node",
+      "root": "/Users/sac/unrdf-clean/src"
+    },
+    {
+      "path": "/Users/sac/unrdf/benchmarks",
+      "language": "node",
+      "root": "/Users/sac/unrdf/benchmarks"
+    },
+    {
+      "path": "/Users/sac/unrdf/examples",
+      "language": "node",
+      "root": "/Users/sac/unrdf/examples"
+    },
+    {
+      "path": "/Users/sac/unrdf/open-ontologies",
+      "language": "rust",
+      "root": "/Users/sac/unrdf/open-ontologies"
+    },
+    {
+      "path": "/Users/sac/unrdf/playground",
+      "language": "node",
+      "root": "/Users/sac/unrdf/playground"
+    },
+    {
+      "path": "/Users/sac/unrdf/scripts",
+      "language": "node",
+      "root": "/Users/sac/unrdf/scripts"
+    },
+    {
+      "path": "/Users/sac/unrdf/sidecar",
+      "language": "node",
+      "root": "/Users/sac/unrdf/sidecar"
+    },
+    {
+      "path": "/Users/sac/unrdf/src",
+      "language": "node",
+      "root": "/Users/sac/unrdf/src"
+    },
+    {
+      "path": "/Users/sac/upscale/Real-ESRGAN",
+      "language": "python",
+      "root": "/Users/sac/upscale/Real-ESRGAN"
+    },
+    {
+      "path": "/Users/sac/wasm4pm",
+      "language": "rust",
+      "root": "/Users/sac/wasm4pm"
+    },
+    {
+      "path": "/Users/sac/wasm4pm",
+      "language": "node",
+      "root": "/Users/sac/wasm4pm"
+    },
+    {
+      "path": "/Users/sac/wasm4pm/lab",
+      "language": "node",
+      "root": "/Users/sac/wasm4pm/lab"
+    },
+    {
+      "path": "/Users/sac/wasm4pm/lifecycle",
+      "language": "rust",
+      "root": "/Users/sac/wasm4pm/lifecycle"
+    },
+    {
+      "path": "/Users/sac/wasm4pm/playground",
+      "language": "node",
+      "root": "/Users/sac/wasm4pm/playground"
+    },
+    {
+      "path": "/Users/sac/wasm4pm/tps-metrics",
+      "language": "rust",
+      "root": "/Users/sac/wasm4pm/tps-metrics"
+    },
+    {
+      "path": "/Users/sac/wasm4pm/wasm4pm",
+      "language": "rust",
+      "root": "/Users/sac/wasm4pm/wasm4pm"
+    },
+    {
+      "path": "/Users/sac/wasm4pm/wasm4pm",
+      "language": "node",
+      "root": "/Users/sac/wasm4pm/wasm4pm"
+    },
+    {
+      "path": "/Users/sac/wf",
+      "language": "go",
+      "root": "/Users/sac/wf"
+    },
+    {
+      "path": "/Users/sac/wf/src",
+      "language": "go",
+      "root": "/Users/sac/wf/src"
+    },
+    {
+      "path": "/Users/sac/wf/yaml-cloud",
+      "language": "go",
+      "root": "/Users/sac/wf/yaml-cloud"
+    },
+    {
+      "path": "/Users/sac/yawl",
+      "language": "java",
+      "root": "/Users/sac/yawl"
+    },
+    {
+      "path": "/Users/sac/yawl/cli",
+      "language": "python",
+      "root": "/Users/sac/yawl/cli"
+    },
+    {
+      "path": "/Users/sac/yawl/rust",
+      "language": "rust",
+      "root": "/Users/sac/yawl/rust"
+    },
+    {
+      "path": "/Users/sac/yawl/stress-test",
+      "language": "java",
+      "root": "/Users/sac/yawl/stress-test"
+    },
+    {
+      "path": "/Users/sac/yawl/vendors",
+      "language": "java",
+      "root": "/Users/sac/yawl/vendors"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-authentication",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-authentication"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-benchmark",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-benchmark"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-control-panel",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-control-panel"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-data-modelling",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-data-modelling"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-dspy",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-dspy"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-elements",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-elements"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-engine",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-engine"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-erlang",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-erlang"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-exceptions",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-exceptions"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-ggen",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-ggen"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-hooks",
+      "language": "rust",
+      "root": "/Users/sac/yawl/yawl-hooks"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-integration",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-integration"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-mcp-a2a-app",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-mcp-a2a-app"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-ml-bridge",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-ml-bridge"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-ml-bridge",
+      "language": "python",
+      "root": "/Users/sac/yawl/yawl-ml-bridge"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-monitoring",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-monitoring"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-native-bridge",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-native-bridge"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-pi",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-pi"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-qlever",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-qlever"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-resourcing",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-resourcing"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-rust4pm",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-rust4pm"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-scheduling",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-scheduling"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-security",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-security"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-stateless",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-stateless"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-tpot2",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-tpot2"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-utilities",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-utilities"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-webapps",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-webapps"
+    },
+    {
+      "path": "/Users/sac/yawl/yawl-worklet",
+      "language": "java",
+      "root": "/Users/sac/yawl/yawl-worklet"
+    },
+    {
+      "path": "/Users/sac/yawlv6",
+      "language": "java",
+      "root": "/Users/sac/yawlv6"
+    },
+    {
+      "path": "/Users/sac/yawlv6/services",
+      "language": "java",
+      "root": "/Users/sac/yawlv6/services"
+    },
+    {
+      "path": "/Users/sac/yawlv6/yawl-core",
+      "language": "java",
+      "root": "/Users/sac/yawlv6/yawl-core"
+    },
+    {
+      "path": "/Users/sac/yawlv6/yawl-embedded-server",
+      "language": "java",
+      "root": "/Users/sac/yawlv6/yawl-embedded-server"
+    },
+    {
+      "path": "/Users/sac/zod-to-from",
+      "language": "node",
+      "root": "/Users/sac/zod-to-from"
+    },
+    {
+      "path": "/Users/sac/zoeapp",
+      "language": "node",
+      "root": "/Users/sac/zoeapp"
+    },
+    {
+      "path": "/Users/sac/zoela",
+      "language": "node",
+      "root": "/Users/sac/zoela"
+    }
+  ]
+}

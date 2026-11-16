@@ -1,0 +1,677 @@
+id = "607d1317-79ea-457f-a468-8663953a13d8"
+timestamp = "2026-05-28T05:19:52.885144+00:00"
+root_hash = "5a06feaac962d89dd9f0f4151154aaf9d30135cce06cdaeb06a985f9b1c99894"
+file_count = 112
+total_bytes = 748710
+
+[[files]]
+path = "/Users/sac/ai-chatbot/app/favicon.ico"
+hash = "17937a2e497790de39dadb9b2534127347c942e3b8d76379545933a01e7798b0"
+size = 25931
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/app/layout.tsx"
+hash = "e1266d2bb3f7d98d68a67dccd2e2ad7647ad537f05456b7d425ce48568773114"
+size = 689
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/app/page.tsx"
+hash = "450fd3fe6d1e58c6ff07f993778ca534876bea9f9b9faf05c40cb5cc2d3a2c8f"
+size = 2885
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/app/globals.css"
+hash = "569e68a79746a9181fad49b2444e1cead836831c796b7e4c385146c98175781f"
+size = 4168
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/postcss.config.mjs"
+hash = "28a2e2028ed86bc42f1b4af4ea55278d0b89c5984c27c52fe738d8d0dd326085"
+size = 94
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/README.md"
+hash = "516b4567b54983fef95143c2886d6e208838827596bab651a8bdabdfd1abb325"
+size = 1450
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ui/card.tsx"
+hash = "05e72423917c1c78f4b19ea28abe8eb82e54cdcc95fd9c24d92e7d09da6029ba"
+size = 1987
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ui/input-group.tsx"
+hash = "f95176bf3e935a661c8bece74ed22a0e453d443942a0beab1cd4171b66bf997a"
+size = 5065
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ui/progress.tsx"
+hash = "27df48fab202edd405fffa15194add47202edee01a06befb8a9bc58e5c5496a9"
+size = 740
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ui/hover-card.tsx"
+hash = "cbed98947204374fe9c856ff4635c1ea7b36e2d69d3dbc3e4f0b55e6e92e0f68"
+size = 1532
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ui/scroll-area.tsx"
+hash = "5006d8e16c80c0278d0be19bb45a104257d0dd68dd93f31942b41663e7281b3a"
+size = 1645
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ui/tooltip.tsx"
+hash = "713952d7a6c4ab55cd6cc7b708f7eddc071754d496de5dd8ecffe0193ce3def9"
+size = 1892
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ui/alert.tsx"
+hash = "3d5497c60cbf1918143607788f6664573a0ef4339b9e24d8781e8d8946dd3c7a"
+size = 1614
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ui/command.tsx"
+hash = "46247d9f0a512d0378e1958659359e14a1a01ecc92dbb76c9d5448c11f7b80d1"
+size = 4818
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ui/avatar.tsx"
+hash = "dcc2029c218acbe4c784db4e99fba789910bcd2b8d1fa2c569288c01433aa401"
+size = 1097
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ui/dialog.tsx"
+hash = "9a8b684d84b4389e74f5a084406890dfea99c9a84fdc40fbd1a7d815389e7f82"
+size = 3982
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ui/badge.tsx"
+hash = "36ad2222b171cc819a3af7e1a0c0e2e92eefe79a76e7c94f00437623c337652a"
+size = 1633
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ui/button.tsx"
+hash = "8f6967726b8762e7601a409d95ec30b7effda0d30197bd457f47d802aba879b1"
+size = 2142
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ui/collapsible.tsx"
+hash = "e643b9697613b6849c0d93fdd4583c80e8694930e81fb10e5c753467a490e7a8"
+size = 800
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ui/dropdown-menu.tsx"
+hash = "ce2f8088f3a62cd816fd7b03eee264683bbb42e16ef800770b7dc6a71fe89933"
+size = 8424
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ui/select.tsx"
+hash = "3d62ea4732199d5c1d9984c21cbe4b4a54892b45e96426ba57956f8a0980d656"
+size = 6295
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ui/textarea.tsx"
+hash = "ef1ca627fdfd46657b79b15ebbecc9d19d081fe2dc5fd003b1f2f5ff3b1761e9"
+size = 759
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ui/input.tsx"
+hash = "6050a0a413efed7fa68677292dd1990cd0a119a0d0ac759f2539bb34e4a72f6e"
+size = 962
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ui/carousel.tsx"
+hash = "4597719c54ff914a2674e03da69539ae6ac5ad828ae1416937290ff9feef2b7e"
+size = 5556
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/sources.tsx"
+hash = "e86743f32775fde9f37c05129340041f5037c917a74f8870477b73b51857b441"
+size = 1858
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/actions.tsx"
+hash = "81700844b6023b37da755c76a9bef6feedc6d0e01c9affec5dafd5afc7a7c2d3"
+size = 1350
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/edge.tsx"
+hash = "afa067cfc14a7f4cff46cca26037457b7ecbff4e1c6c8f082ecb3369433cbab1"
+size = 3167
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/reasoning.tsx"
+hash = "d8e9b1d58dc60e886af7072f6e39395593d17ab61e3680eec20210d69ccaec89"
+size = 5067
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/tool.tsx"
+hash = "9514e784fc2b3852755bd3c67a8e95fef4cc76f5be83844afc49a13c50fc0bf8"
+size = 4727
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/inline-citation.tsx"
+hash = "bd200e62a347cdb572d1d37a786d56a9d3afa7fe032e9b969fd4eeb374ce096c"
+size = 6503
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/connection.tsx"
+hash = "6b0d3a23a12ffc465ad7def92618e64be733059194e2459400652db02c6cc8eb"
+size = 570
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/loader.tsx"
+hash = "aa1315bc334ded97b84b39c343931df9e107bff2f7d806987af00fb1faecf6a7"
+size = 2201
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/confirmation.tsx"
+hash = "91251e978ce19b77e1e6e972d799752c586f85da8401b993e9cdfc284737d7d1"
+size = 3362
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/toolbar.tsx"
+hash = "e2ab8742969d191af0d264946ebc155189bbb1dc254555c921d0512c5ed38413"
+size = 442
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/task.tsx"
+hash = "6320d6df0a879436268bac0518b3b6af71a430e597df852780a8418e95c80e28"
+size = 2345
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/suggestion.tsx"
+hash = "0ca4eb61f9697d7df63af05bc8080c627b2773df8f017031d9eb94e2db617d76"
+size = 1269
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/queue.tsx"
+hash = "af56225b4ac26e0ef6c146407832adee6ebb429e8f85c7cabc57a8b2ec97d325"
+size = 6232
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/shimmer.tsx"
+hash = "3f65ae5fdd4505144b63e2db1e4677b264b0470ba05d9dcc3e7babd3f4d7ecc4"
+size = 1548
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/response.tsx"
+hash = "062fc8f5dd4d0c14f2da69ce79c3c15e4a18f9a4e2d57e4892e56ac60d779755"
+size = 545
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/prompt-input.tsx"
+hash = "76de7b91f8de15597b2d4d017ace25ed30bd6e12266e1440a74044b4d953be81"
+size = 36186
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/panel.tsx"
+hash = "00999efa4052ff81e510a15b68b59dab9a7cffed77766ae940f4ab0be0c9ceb0"
+size = 401
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/conversation.tsx"
+hash = "157e5d6b1e8af06de8deb67eacff8448dcbe29638afbc4ff2a8e4541e3815a16"
+size = 2467
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/node.tsx"
+hash = "50a828fc101c6be12e4615ee97975658d1e738e9bc1680e87f03ef545b636073"
+size = 1976
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/web-preview.tsx"
+hash = "f88149b6216e69c4108c517845c91f180fc62297e7d0f31dd9dd78c314255130"
+size = 6703
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/artifact.tsx"
+hash = "74ac94e14826557bf8b60248ca7b9142e225a9de3b62dd93768a6d6a475897a8"
+size = 3331
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/context.tsx"
+hash = "8f61e955b03512dd8df5d8a901a9d33a4ee74134063e798c717bc1d316a732ce"
+size = 9760
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/chain-of-thought.tsx"
+hash = "24d44b9f5437592603e86addee2a2dd6acc97e08e0f2cd787f64d721e366b26f"
+size = 6250
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/open-in-chat.tsx"
+hash = "e81950c7eeb11004c31371d4c339630164e6475854bdc162d9ce24d146de4764"
+size = 16483
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/branch.tsx"
+hash = "6496892b39b095777eabbf570f510228c5bfeb34043fc3672413ae15af059914"
+size = 5206
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/code-block.tsx"
+hash = "9d55a753fe4c9e9531e724da909c4669d8aaa79c6d6f76fe3c94190e585f340a"
+size = 4504
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/plan.tsx"
+hash = "a91a544bae459e55901619c75876088b586020c0f39abc888f4a19f431980381"
+size = 3436
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/message.tsx"
+hash = "da2f3dae7e1fad1feae3c64da98eddeef5a5b4707bc5af0bd3587c00669274ac"
+size = 2119
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/canvas.tsx"
+hash = "4dee289cb64b6d50e5b537dd3b75e54572da729be8119e2f5674bf443d406604"
+size = 603
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/image.tsx"
+hash = "8d6f7ca5baa55f1e0ef9f28572238e3b330ba1f4abe4e4535d975c46df7a164f"
+size = 480
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components/ai-elements/controls.tsx"
+hash = "a2a261c0b95715b04b7c06d49bfeb8fe65f53cda0c3d7e226cdb6dee628592d7"
+size = 573
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/public/file.svg"
+hash = "1fdb97c3121990dec46e3b522721f53e5ac4b6ec1b7416c3ea8fed11e2099dc7"
+size = 391
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/public/vercel.svg"
+hash = "bcad5f0d811587a2f12b6774acc6b73017e2b5c8d42e00d58e2d0bfcdd5e7bb8"
+size = 128
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/public/next.svg"
+hash = "e3b3a22e1602686c634aece1fa6025d3fcb38c5aef558227bfb7b4f8c2335512"
+size = 1375
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/public/globe.svg"
+hash = "3d253d85af1b85441c5209b5b2b711c57f7c870a4a7b8d86232a3cfed180aebd"
+size = 1035
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/public/window.svg"
+hash = "a7c216b765d88ad2a106375d203444dec7a7533db79ea8301323c7bf36a57565"
+size = 385
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.gitignore"
+hash = "4479a78b2b8ee64bd61c9903ab1f4b69ef09779c2a24376639de277b0c013a36"
+size = 480
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/package-lock.json"
+hash = "882895d0a2af40f61a26f17458a957727530b2653501aa01eb88227fe0abd1a1"
+size = 412535
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/package.json"
+hash = "4539c4beedd588a420efb2815f3a2aab6f8dbb122295c7e74148c9092aa89305"
+size = 1456
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/lib/utils.ts"
+hash = "cb488a6352482fc7a7ded88a7d5312a953f7113b0ca3598e60979a44f75fb3f5"
+size = 166
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/components.json"
+hash = "95fa5ba6490fbd315b6b5ff2ee53465eb2ac1ce00edaa407152b82e0d0642b95"
+size = 447
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/tsconfig.json"
+hash = "e5a81cabada1e04120730def5b84a595bb6a1251f1707b3937b40bcd33e4a606"
+size = 666
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/config"
+hash = "9b40815db246e2803d97492144c792bfb8b33e7a3f5864595986f747eba9955a"
+size = 137
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/61/e36849cf7cfa9f1f71b4a3964a4953e3e243d3"
+hash = "be76e876a5aad3af654f1a8ef7fc7ac4e6638f168fc9f89e7ba908b3024b2c46"
+size = 94
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/61/1bab71b33926aa9f368179b99f99b7b175a58a"
+hash = "a13cf56b47804ddb9e34c900e18b9e4c00de275e2fd1badfde584bee66185ca4"
+size = 254
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/0d/c81879abd208013cd36d19bebe48aa19631997"
+hash = "d949c725fbea8fff739eddce829dc0829ce3e441ccbe4a5b5ebe8c309de3ab9d"
+size = 56856
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/56/7f17b0d7c7fb662c16d4357dd74830caf2dccb"
+hash = "25e22ba9ed5b4c8ac6cc311d980787f9f41444df096014028dc74e38372dae33"
+size = 554
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/51/74b28c565c285e3e312ec5178be64fbeca8398"
+hash = "12f4242b604485c39cc7326bec0ae1c1c9aa8ee9df8d7e1313af3f26a0f86970"
+size = 738
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/5f/aabd80f9d7ef19114e95d8269d8d0605069f20"
+hash = "74d8c15f89f304eff0b0ea5a1b3ecb5e51bec01c06bf64afd3514d11f92a81df"
+size = 169
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/05/e726d1b4201bc8c7716d2b058279676582e8c0"
+hash = "f3c5a98b0e1fef783a748c81a80228003df84f4dcd5a4469aacbc91c52aea036"
+size = 239
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/b2/b2a44f6ebc70c450043c05a002e7a93ba5d651"
+hash = "d7a36c401d9087ee34c221bde16acc84b9f983aa510fe513a2580a4635b4ce8f"
+size = 224
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/a2/dc41ecee5ec435200fe7cba2bde4107f823774"
+hash = "f6bface45a2ab2d360c0ee55ec6d892e5399e8ef83fac0c4493106a83351ecdc"
+size = 246
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/e2/15bc4ccf138bbc38ad58ad57e92135484b3c0f"
+hash = "c4bf95cb953b97a61b244b4ebd5563202440db82b7b4a5c54e5253261766e477"
+size = 744
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/c8/8f389de09f418da376598c42e8788d4fb6d172"
+hash = "56fe46b7405ac9224a45c0fa541f94530f77a109834b1cc56b44f2c1e6b18a46"
+size = 174
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/29/5f8fdf14fcfe6cccaa832133037157521b1890"
+hash = "c2e2342f78e849fabc81ddfbe3d6cee119e3100a1015d75f1e4aba60937bba08"
+size = 982
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/00/4145cddf3f9db91b57b9cb596683c8eb420862"
+hash = "03b7aeb4f428aff5367b970fc3dfc6a466d931c380677d30bea81c5e6c9c5bd9"
+size = 264
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/3a/13f90a773b0facb675bf5b1a8239c8f33d36f5"
+hash = "20135e9bc72f360006ae2f0df28cba63420fe8801e02596281efcbfe0bb68aa3"
+size = 332
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/5e/f6a520780202a1d6addd833d800ccb1ecac0bb"
+hash = "b8d082e7b12e325db683bd8550f76f6b53d905638feffbc736a23499c773733a"
+size = 297
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/aa/ad6f9e6e9b2262b043340091540f96d909e849"
+hash = "c06f80e82ca711b88aecd64c96b0b680a8fb8ee867e37ab3237c8c204e89b820"
+size = 153
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/f7/fa87eb875260ed98651bc419c8139b5119e554"
+hash = "816922cdcf31c392aafbf7ae3c9e0276288111501fe1b2960b0eac69ea4b3b9a"
+size = 378
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/e9/ffa3083ad279ecf95fd8eae59cb253e9a539c4"
+hash = "4c2499f3cb42c0783ae0ab2890fbe8078e61cfd61a49950fa5377ec6ad3b3472"
+size = 114
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/f8/bfcf7e96ef4e9605ce1a4e901e695b4da2db0f"
+hash = "37b2f98fdf42820c6fc2c26a0c43d9ad80d7af498e4e86ebe313c0e48f1dcc68"
+size = 349
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/77/053960334e2e34dc584dea8019925c3b4ccca9"
+hash = "ee28dc1f3e303ab98010888157bc4b8c237fa127b9ef788e4e47140c53f0a806"
+size = 126
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/objects/71/8d6fea4835ec2d246af9800eddb7ffb276240c"
+hash = "f31f3f64a9910526f033dfdc39643b2cc31b89931a75b1b66e41a9a386e3a2e5"
+size = 9641
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/HEAD"
+hash = "fe290f1e844d70e47e1a7bb695d33b7de29b9993de7151c78496c72912eff2dd"
+size = 21
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/info/exclude"
+hash = "f68918fb205539919bf24e1ead62cbe27287716ce96576e332a63b32f251e20e"
+size = 240
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/logs/HEAD"
+hash = "1838efaf2828c078aaa60a57f56c5e3f1841579316e50ca77cbb60d0dd5445d3"
+size = 218
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/logs/refs/heads/main"
+hash = "1838efaf2828c078aaa60a57f56c5e3f1841579316e50ca77cbb60d0dd5445d3"
+size = 218
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/description"
+hash = "6be58b34ccef43af2d3a9ee6bbae8865c947cf89ea9799e9012ec30a1b2b7df0"
+size = 73
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/hooks/commit-msg.sample"
+hash = "2916fb1a35f3a2a754ffaea461d4ad46a7f0da0317e22e7f6d748c19949c8953"
+size = 896
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/hooks/pre-rebase.sample"
+hash = "835104a2b89a3641f948adb1f742bf5a3092918da7e39cc336e1c49e557c8cfb"
+size = 4898
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/hooks/sendemail-validate.sample"
+hash = "e07d7b9375ac5a17bb7c8442e32a300710b29c550fe000451668e10c5fc1fed4"
+size = 2308
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/hooks/pre-commit.sample"
+hash = "8478f305d4ce3140994fdd77bed03a9910f8a1dc681a3583ab52633386464f18"
+size = 1649
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/hooks/applypatch-msg.sample"
+hash = "b3c40deed0a5a457431cf0c7c16611fd5bc3a07398393a108d3d234529c2770e"
+size = 478
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/hooks/fsmonitor-watchman.sample"
+hash = "930bf1c7f1731ff8fa12cf76eb30d4c79953e5e8c7adadea0d83df4362e1d520"
+size = 4726
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/hooks/pre-receive.sample"
+hash = "a81c361d5bca20e01ec23432873485fa288789b43215deded7be4a04e33d91ca"
+size = 544
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/hooks/prepare-commit-msg.sample"
+hash = "2584d6af1323f941bd6b539600c230028e41e8447be97c93f2a5f1729b1468a3"
+size = 1492
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/hooks/post-update.sample"
+hash = "992f105ba569baffc065e18972630438c1242d6b5bb69cefe01f598428fee987"
+size = 189
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/hooks/pre-merge-commit.sample"
+hash = "b5935999ae5116c0bd8eb3eab71cd3eb135a5ba9c34883d2f4a8743a19b2e4ea"
+size = 416
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/hooks/pre-applypatch.sample"
+hash = "92d9302b5f429f5b48c5f923e998d4e9b38996a7136065bfd8124b10151c81f8"
+size = 424
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/hooks/pre-push.sample"
+hash = "9995042fdc515df6c335b560d88334f5fce224acd0458809de0f976ccfec33a0"
+size = 1374
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/hooks/update.sample"
+hash = "c6b8b77a4b49f6b6554ff4b437c2735757e0998aa4e3c3e3f8cf278a04555e9d"
+size = 3650
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/hooks/push-to-checkout.sample"
+hash = "3aa6abcd20b772fb2d5fd41ed0094446537cc914b3fc5a3a8d8435bc5cf9383a"
+size = 2783
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/refs/heads/main"
+hash = "122f21e4d79e943f24b500549b5efe2eb1eb9b7cb41688b5579cf273edec1f93"
+size = 41
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/index"
+hash = "b4b0ceaeca2017b751989718896c452c19159371a1a360b65d49a4d1ab98589f"
+size = 1485
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/.git/COMMIT_EDITMSG"
+hash = "45943109de3da1771660fddca13c2f88d3db74cf6283a7e8cf769a6327ae7067"
+size = 36
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/eslint.config.mjs"
+hash = "214e03d17a468b58d09463ddafcc0453219000dcd341624eb67a53d9bd71ea4f"
+size = 465
+language = ""
+
+[[files]]
+path = "/Users/sac/ai-chatbot/next.config.ts"
+hash = "cffa485cc39e35da1ff735d42c7a4e13fddb619d7d284a6ecced9e971a1e7f12"
+size = 133
+language = ""

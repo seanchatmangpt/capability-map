@@ -1,0 +1,23 @@
+id = "3e0f5a94-a62a-41e2-9bda-4af3bc4603d0"
+timestamp = "2026-05-28T05:19:49.871635+00:00"
+root_hash = "46b9a75acce56230bb665a5aa02f817f9952329eb70bbf906e947fa706cff6f3"
+file_count = 3
+total_bytes = 30815
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-ap2/Cargo.toml"
+hash = "28297db15cae380e958ad85156c2abbc098a108eddbc95c2302d9a5df93caee6"
+size = 78
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-ap2/AP2_IMPLEMENTATION_PLAN.md"
+hash = "16e5a366dc97516a7f153bb1c430e85e700dea8693374d3d0518cad731ce03d3"
+size = 30692
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-ap2/src/main.rs"
+hash = "fb5ce9dcd79490ba25a70004070b11e62e7fca85c1f650cb443e4dd045bc9fd9"
+size = 45
+language = ""

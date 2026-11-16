@@ -1,0 +1,275 @@
+id = "9b6fd1df-8504-499b-b9d6-6fa5f85b13b4"
+timestamp = "2026-05-28T05:19:49.923786+00:00"
+root_hash = "885bb1a01f8f46337b471bf5cc0a989b428fa4acd72a30b0160625321cb91fb1"
+file_count = 45
+total_bytes = 247374
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/Cargo.toml"
+hash = "221677b410df6d296d7599445e2cc9e5f4c34af7adca698596c50e2520587de8"
+size = 1248
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/IMPLEMENTATION_SUMMARY.md"
+hash = "654e07c12aff3be830151f1c1b1ff5965b193b6bc97a8e465d0b25d1a03d22aa"
+size = 3918
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/MCP_TASKS.md"
+hash = "8dae8026f74caa42ac7710d64ff50cc209ed30d527f00c0c6d398baea37dc505"
+size = 10376
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/tests/session_manager_integration_test.rs"
+hash = "d85bfb359b26e8f0de4b42cd4249c11ec74eb39a32e630ab7df08402ab68fec1"
+size = 5820
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/docs/STREAMABLE_HTTP_SERVER.md"
+hash = "50a2d2134c7438eaa8abd29623555091f87e655d76af06b477e13dc0167e81d9"
+size = 10730
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/docs/streamable-http.md"
+hash = "9cf8bffbaa4ed4ba3eb14e6f33538fb488c7674a97e1c769720bbfa290e94914"
+size = 9208
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/README.md"
+hash = "a27e248ceb07d39a4fd4e6d42214af6011647364098979b414ab37d9317a2471"
+size = 1595
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/examples/streamable_http_demo.rs"
+hash = "c13a4af16df4694e667403e7b79339048b6e6f91e217fec9df3de71e8264c3b5"
+size = 4169
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/examples/sse_streaming.rs"
+hash = "22c825650f3871b66f94708e38b9338da9f47f07ebf9a5f9dd847949e83fb93a"
+size = 4501
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/examples/http_session_handling.rs"
+hash = "d2346fc13cd1bf8a0dfc9c5d1ef991f0d051a849b68324575a521fefcf01b6df"
+size = 6698
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/examples/mcp_tasks_example.rs"
+hash = "97dc922632298b515557821432d9a38d04c6bcf00c288d7ce43c8d4a48989184"
+size = 6239
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/examples/minimal_example.rs"
+hash = "7d6611f41f36711f65549fbc7c2ac94a9666dfae26a79b88a9d6942b95e1a53b"
+size = 3397
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/examples/streamable_http_server_demo.rs"
+hash = "51943bf4fa1708fc0406e2fd89609dfa69b0975870616952217ebc95a196c9fa"
+size = 2162
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/examples/session_management_demo.rs"
+hash = "03a10426527dd42941f3a8cc0854397462a742c0b832ec4f8bbca6f09d114814"
+size = 5004
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/STREAMABLE_HTTP_IMPLEMENTATION.md"
+hash = "c37e268c38c15245fe2a8ed244af88bb9ee1c00b5f1957bf72c9a7ab340d776b"
+size = 10525
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/SESSION_MANAGEMENT.md"
+hash = "5e09206d617bd5706d3bef5a4de7e4cbffbbe24c25ff5fe16ec06d4bee24e6ad"
+size = 8344
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/message.rs"
+hash = "a1068303dac689078652b272caba2530edd6d62e7a05695b8e715e09e966d634"
+size = 2400
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/transport/mod.rs"
+hash = "6fb65dc5bc55bf335e33613232d587443617ead6e2964e466b31b1e119887407"
+size = 377
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/transport/a2a_to_rmcp.rs"
+hash = "77a8e020d65c6924855a554b59b3002b0c7e64e229824c335dad0032a429af7c"
+size = 1914
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/transport/streamable_http.rs"
+hash = "4ab9c53cf0343a6e693845224658ecfffbe7c04b238d7aa9f034f8bea58b0e7b"
+size = 17483
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/transport/rmcp_to_a2a.rs"
+hash = "c67255ab36c964f8bf99eafbe90183ea936d42bb6e52e0247df79a2e24d01719"
+size = 1764
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/util.rs"
+hash = "9d0067440bd7b196d0e4cc0857bd7a82fd07579b9bc6859c0d602886b043e317"
+size = 1332
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/client.rs"
+hash = "90bdfd5d07652ab32d8936cd48b6ae56321e2dad1e90a6952f27235996608435"
+size = 3670
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/error.rs"
+hash = "039e16bcfa739458327492279542bdeb3e260b2e19412f2b5800b3b487cb3b6d"
+size = 2951
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/lib.rs"
+hash = "6078244ecb1a26463f31dc0032ec10d48136e34fd633c21c5a9c6ee1a4527a96"
+size = 2664
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/tests/mod.rs"
+hash = "e279409af42d255dae5e9737461c453d6d2c153e5b858b10462b8e50dcf6b61d"
+size = 7647
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/server/mod.rs"
+hash = "c59c4175913c8dc087bf8838c6ab1bc48f8f92988a7a7ca9e908bfa22e54dfcb"
+size = 368
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/server/streamable_http_server.rs"
+hash = "b00edff7f8d655dbb1c56a274510a4c93e442f3545ee12168c01078a06147371"
+size = 14853
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/server/rmcp_a2a_server.rs"
+hash = "9930786f419d3fc92fb2aedb744e98783cdb9ff5ed5567cc7363b45399874b57"
+size = 18639
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/adapter/tool_to_agent.rs"
+hash = "7df78c50bfc3fdf8e32ecf6cea09729cb7161ac82f5e65500dddf83e6b132b49"
+size = 4488
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/adapter/origin_guard.rs"
+hash = "8715d17749a4bddffd9ec22bbe663733eff949e1f2ec966ffbf44c6ae94eb6b9"
+size = 7617
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/adapter/session_manager.rs"
+hash = "16e41100d324de35b136650f91cd0318514dcd87d073deed67c27582766e205c"
+size = 10303
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/adapter/sse_manager.rs"
+hash = "cdd81bd5ee2d9dd1cfb9166addd386b76ed2efc6fb4bbc671fe27b02a32afd69"
+size = 13995
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/adapter/task_wrapper.rs"
+hash = "e951f464fab9f193e5068d13187a41fe1fa3a1fd8e90ea05a6c7456f43aa3dd5"
+size = 11898
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/adapter/mod.rs"
+hash = "d3ab5e378767703ad2f60435799d8182aa5cc781e922013e1adebd7f9cea0558"
+size = 547
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/adapter/agent_to_tool.rs"
+hash = "3070c3800f673f6670cb85d4d15c0a11043e9b356d7959769c49aa6bf11ca406"
+size = 3836
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/application/mcp_task_handlers.rs"
+hash = "c7aa5b43ebf6ac13972e6855b946cc68b043fa0c3e788a805451d915e6e7650e"
+size = 9760
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/application/mod.rs"
+hash = "6a066ceea742ba784dbafff0c5fe3caddebd54ca0cd5b62ee7ba6aca76b129ae"
+size = 188
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/port/session_manager.rs"
+hash = "6e15e27e407ed336fc96e43f71149473bf64a737f1972700e6a535d8a7fd602c"
+size = 3160
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/port/mod.rs"
+hash = "0f427c85b4838ebd077b738f22235dd2ba81237a7d93df23635e73431323c5a7"
+size = 514
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/port/mcp_task_manager.rs"
+hash = "40331d1e3072bd36a9b7b7e362933c9c4d62246501cacc8ec2f55541938589ee"
+size = 2745
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/port/origin_validator.rs"
+hash = "b060abee3a0b97d2a8bee2b65e8f6e7ab66246c737da36cf33853de04ac73691"
+size = 857
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/domain/session.rs"
+hash = "8ed5476262cb1da68e9b0b7e6efd5905158c99fdc61330d31ca46ed90f3302f1"
+size = 3114
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/domain/mcp_task.rs"
+hash = "49588bf6c843543e66d784315895d7fc384020b6023ae79ca85db85c2f1ece40"
+size = 4068
+language = ""
+
+[[files]]
+path = "/Users/sac/a2a-rs/a2a-mcp/src/domain/mod.rs"
+hash = "fbfd9f96f9267f4404a76dabb5e297c5795305b6c9addcdfe71b2cd2210cdc30"
+size = 288
+language = ""
